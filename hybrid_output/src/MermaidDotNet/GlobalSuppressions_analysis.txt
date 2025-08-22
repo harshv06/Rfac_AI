@@ -1,0 +1,236 @@
+Original File: src/MermaidDotNet/GlobalSuppressions.cs
+==================================================
+
+=== Code Structure Analysis ===
+
+
+EXPRESSIONS:
+  - compilation_unit (node_0)
+  - comment (node_1)
+  - comment (node_2)
+  - comment (node_3)
+  - comment (node_4)
+  - using (node_6)
+  - qualified_name (node_7)
+  - qualified_name (node_8)
+  - stem.D (node_9)
+  - . (node_10)
+  - agnostics.C (node_11)
+  - . (node_12)
+  - deAnalysis;
+ (node_13)
+  - ; (node_14)
+  - global_attribute (node_15)
+  - [ (node_16)
+  - assembly (node_17)
+  - : (node_18)
+  - attribute (node_19)
+  - ppressMessage(" (node_20)
+  - attribute_argument_list (node_21)
+  - ( (node_22)
+  - attribute_argument (node_23)
+  - string_literal (node_24)
+  - " (node_25)
+  - string_literal_content (node_26)
+  - " (node_27)
+  - , (node_28)
+  - attribute_argument (node_29)
+  - string_literal (node_30)
+  - " (node_31)
+  - string_literal_content (node_32)
+  - " (node_33)
+  - , (node_34)
+  - attribute_argument (node_35)
+  - stification = (node_37)
+  - = (node_38)
+  - string_literal (node_39)
+  - " (node_40)
+  - string_literal_content (node_41)
+  - " (node_42)
+  - , (node_43)
+  - attribute_argument (node_44)
+  - ope = (node_46)
+  - = (node_47)
+  - string_literal (node_48)
+  - " (node_49)
+  - string_literal_content (node_50)
+  - " (node_51)
+  - , (node_52)
+  - attribute_argument (node_53)
+  - rget = (node_55)
+  - = (node_56)
+  - string_literal (node_57)
+  - " (node_58)
+  - string_literal_content (node_59)
+  - " (node_60)
+  - ) (node_61)
+  - ] (node_62)
+  - global_attribute (node_63)
+  - [ (node_64)
+  - assembly (node_65)
+  - : (node_66)
+  - attribute (node_67)
+  - ppressMessage(" (node_68)
+  - attribute_argument_list (node_69)
+  - ( (node_70)
+  - attribute_argument (node_71)
+  - string_literal (node_72)
+  - " (node_73)
+  - string_literal_content (node_74)
+  - " (node_75)
+  - , (node_76)
+  - attribute_argument (node_77)
+  - string_literal (node_78)
+  - " (node_79)
+  - string_literal_content (node_80)
+  - " (node_81)
+  - , (node_82)
+  - attribute_argument (node_83)
+  - stification = (node_85)
+  - = (node_86)
+  - string_literal (node_87)
+  - " (node_88)
+  - string_literal_content (node_89)
+  - " (node_90)
+  - , (node_91)
+  - attribute_argument (node_92)
+  - ope = (node_94)
+  - = (node_95)
+  - string_literal (node_96)
+  - " (node_97)
+  - string_literal_content (node_98)
+  - " (node_99)
+  - , (node_100)
+  - attribute_argument (node_101)
+  - rget = (node_103)
+  - = (node_104)
+  - string_literal (node_105)
+  - " (node_106)
+  - string_literal_content (node_107)
+  - " (node_108)
+  - ) (node_109)
+  - ] (node_110)
+
+USINGS:
+  - using_directive (node_5)
+
+STATEMENTS:
+  - assignment_expression (node_36)
+  - assignment_expression (node_45)
+  - assignment_expression (node_54)
+  - assignment_expression (node_84)
+  - assignment_expression (node_93)
+  - assignment_expression (node_102)
+
+RELATIONSHIPS:
+  compilation_unit parent_child comment
+  compilation_unit parent_child comment
+  compilation_unit parent_child comment
+  compilation_unit parent_child comment
+  compilation_unit parent_child using_directive
+  compilation_unit parent_child global_attribute
+  compilation_unit parent_child global_attribute
+  using_directive parent_child using
+  using_directive parent_child qualified_name
+  using_directive parent_child ;
+  qualified_name parent_child qualified_name
+  qualified_name parent_child .
+  qualified_name parent_child deAnalysis;
+
+  qualified_name parent_child stem.D
+  qualified_name parent_child .
+  qualified_name parent_child agnostics.C
+  global_attribute parent_child [
+  global_attribute parent_child assembly
+  global_attribute parent_child :
+  global_attribute parent_child attribute
+  global_attribute parent_child ]
+  attribute parent_child ppressMessage("
+  attribute parent_child attribute_argument_list
+  attribute_argument_list parent_child (
+  attribute_argument_list parent_child attribute_argument
+  attribute_argument_list parent_child ,
+  attribute_argument_list parent_child attribute_argument
+  attribute_argument_list parent_child ,
+  attribute_argument_list parent_child attribute_argument
+  attribute_argument_list parent_child ,
+  attribute_argument_list parent_child attribute_argument
+  attribute_argument_list parent_child ,
+  attribute_argument_list parent_child attribute_argument
+  attribute_argument_list parent_child )
+  attribute_argument parent_child string_literal
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  attribute_argument parent_child string_literal
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  attribute_argument parent_child assignment_expression
+  assignment_expression parent_child stification =
+  assignment_expression parent_child =
+  assignment_expression parent_child string_literal
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  attribute_argument parent_child assignment_expression
+  assignment_expression parent_child ope =
+  assignment_expression parent_child =
+  assignment_expression parent_child string_literal
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  attribute_argument parent_child assignment_expression
+  assignment_expression parent_child rget =
+  assignment_expression parent_child =
+  assignment_expression parent_child string_literal
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  global_attribute parent_child [
+  global_attribute parent_child assembly
+  global_attribute parent_child :
+  global_attribute parent_child attribute
+  global_attribute parent_child ]
+  attribute parent_child ppressMessage("
+  attribute parent_child attribute_argument_list
+  attribute_argument_list parent_child (
+  attribute_argument_list parent_child attribute_argument
+  attribute_argument_list parent_child ,
+  attribute_argument_list parent_child attribute_argument
+  attribute_argument_list parent_child ,
+  attribute_argument_list parent_child attribute_argument
+  attribute_argument_list parent_child ,
+  attribute_argument_list parent_child attribute_argument
+  attribute_argument_list parent_child ,
+  attribute_argument_list parent_child attribute_argument
+  attribute_argument_list parent_child )
+  attribute_argument parent_child string_literal
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  attribute_argument parent_child string_literal
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  attribute_argument parent_child assignment_expression
+  assignment_expression parent_child stification =
+  assignment_expression parent_child =
+  assignment_expression parent_child string_literal
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  attribute_argument parent_child assignment_expression
+  assignment_expression parent_child ope =
+  assignment_expression parent_child =
+  assignment_expression parent_child string_literal
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  attribute_argument parent_child assignment_expression
+  assignment_expression parent_child rget =
+  assignment_expression parent_child =
+  assignment_expression parent_child string_literal
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "

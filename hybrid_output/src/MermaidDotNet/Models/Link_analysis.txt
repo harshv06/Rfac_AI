@@ -1,0 +1,649 @@
+Original File: src/MermaidDotNet/Models/Link.cs
+==================================================
+
+=== Code Structure Analysis ===
+
+
+EXPRESSIONS:
+  - compilation_unit (node_0)
+  - namespace (node_2)
+  - qualified_name (node_3)
+  - rmaidDotNet.M (node_4)
+  - . (node_5)
+  - dels
+{ (node_6)
+  - declaration_list (node_7)
+  - { (node_8)
+  - modifier (node_10)
+  - public (node_11)
+  - class (node_12)
+  - nk
+  (node_13)
+  - declaration_list (node_14)
+  - { (node_15)
+  - modifier (node_17)
+  - public (node_18)
+  - nk(s (node_19)
+  - parameter_list (node_20)
+  - ( (node_21)
+  - predefined_type (node_23)
+  - urceNode,  (node_24)
+  - , (node_25)
+  - predefined_type (node_27)
+  - stinationNode,  (node_28)
+  - , (node_29)
+  - nullable_type (node_31)
+  - predefined_type (node_32)
+  - ? (node_33)
+  - xt = (node_34)
+  - = (node_35)
+  - null_literal (node_36)
+  - , (node_37)
+  - nullable_type (node_39)
+  - predefined_type (node_40)
+  - ? (node_41)
+  - nkstyle = (node_42)
+  - = (node_43)
+  - null_literal (node_44)
+  - , (node_45)
+  - predefined_type (node_47)
+  - Bidirectional = (node_48)
+  - = (node_49)
+  - boolean_literal (node_50)
+  - false (node_51)
+  - , (node_52)
+  - nkType l (node_54)
+  - nkType = (node_55)
+  - = (node_56)
+  - member_access_expression (node_57)
+  - nkType.N (node_58)
+  - . (node_59)
+  - rmal,  (node_60)
+  - , (node_61)
+  - rowType a (node_63)
+  - rowType = (node_64)
+  - = (node_65)
+  - member_access_expression (node_66)
+  - rowType.N (node_67)
+  - . (node_68)
+  - rmal)
+ (node_69)
+  - ) (node_70)
+  - block (node_71)
+  - { (node_72)
+  - urceNode = (node_75)
+  - = (node_76)
+  - member_access_expression (node_78)
+  - urceNode.R (node_79)
+  - . (node_80)
+  - place(" (node_81)
+  - argument_list (node_82)
+  - ( (node_83)
+  - argument (node_84)
+  - string_literal (node_85)
+  - " (node_86)
+  - string_literal_content (node_87)
+  - " (node_88)
+  - , (node_89)
+  - argument (node_90)
+  - string_literal (node_91)
+  - " (node_92)
+  - " (node_93)
+  - ) (node_94)
+  - ; (node_95)
+  - stinationNode = (node_98)
+  - = (node_99)
+  - member_access_expression (node_101)
+  - stinationNode.R (node_102)
+  - . (node_103)
+  - place(" (node_104)
+  - argument_list (node_105)
+  - ( (node_106)
+  - argument (node_107)
+  - string_literal (node_108)
+  - " (node_109)
+  - string_literal_content (node_110)
+  - " (node_111)
+  - , (node_112)
+  - argument (node_113)
+  - string_literal (node_114)
+  - " (node_115)
+  - " (node_116)
+  - ) (node_117)
+  - ; (node_118)
+  - xt = (node_121)
+  - = (node_122)
+  - xt;
+ (node_123)
+  - ; (node_124)
+  - Bidirectional = (node_127)
+  - = (node_128)
+  - Bidirectional;
+ (node_129)
+  - ; (node_130)
+  - nkStyle = (node_133)
+  - = (node_134)
+  - nkstyle;
+ (node_135)
+  - ; (node_136)
+  - pe = (node_139)
+  - = (node_140)
+  - nkType;
+ (node_141)
+  - ; (node_142)
+  - row = (node_145)
+  - = (node_146)
+  - rowType;
+ (node_147)
+  - ; (node_148)
+  - } (node_149)
+  - modifier (node_151)
+  - public (node_152)
+  - predefined_type (node_153)
+  - urceNode { (node_154)
+  - accessor_list (node_155)
+  - { (node_156)
+  - accessor_declaration (node_157)
+  - get (node_158)
+  - ; (node_159)
+  - accessor_declaration (node_160)
+  - set (node_161)
+  - ; (node_162)
+  - } (node_163)
+  - modifier (node_165)
+  - public (node_166)
+  - predefined_type (node_167)
+  - stinationNode { (node_168)
+  - accessor_list (node_169)
+  - { (node_170)
+  - accessor_declaration (node_171)
+  - get (node_172)
+  - ; (node_173)
+  - accessor_declaration (node_174)
+  - set (node_175)
+  - ; (node_176)
+  - } (node_177)
+  - modifier (node_179)
+  - public (node_180)
+  - nullable_type (node_181)
+  - predefined_type (node_182)
+  - ? (node_183)
+  - xt { (node_184)
+  - accessor_list (node_185)
+  - { (node_186)
+  - accessor_declaration (node_187)
+  - get (node_188)
+  - ; (node_189)
+  - accessor_declaration (node_190)
+  - set (node_191)
+  - ; (node_192)
+  - } (node_193)
+  - modifier (node_195)
+  - public (node_196)
+  - nullable_type (node_197)
+  - predefined_type (node_198)
+  - ? (node_199)
+  - nkStyle { (node_200)
+  - accessor_list (node_201)
+  - { (node_202)
+  - accessor_declaration (node_203)
+  - get (node_204)
+  - ; (node_205)
+  - accessor_declaration (node_206)
+  - set (node_207)
+  - ; (node_208)
+  - } (node_209)
+  - modifier (node_211)
+  - public (node_212)
+  - predefined_type (node_213)
+  - Bidirectional { (node_214)
+  - accessor_list (node_215)
+  - { (node_216)
+  - accessor_declaration (node_217)
+  - get (node_218)
+  - ; (node_219)
+  - } (node_220)
+  - modifier (node_222)
+  - public (node_223)
+  - nkType T (node_224)
+  - pe { (node_225)
+  - accessor_list (node_226)
+  - { (node_227)
+  - accessor_declaration (node_228)
+  - get (node_229)
+  - ; (node_230)
+  - accessor_declaration (node_231)
+  - set (node_232)
+  - ; (node_233)
+  - } (node_234)
+  - modifier (node_236)
+  - public (node_237)
+  - rowType A (node_238)
+  - row { (node_239)
+  - accessor_list (node_240)
+  - { (node_241)
+  - accessor_declaration (node_242)
+  - get (node_243)
+  - ; (node_244)
+  - accessor_declaration (node_245)
+  - set (node_246)
+  - ; (node_247)
+  - } (node_248)
+  - enum_declaration (node_249)
+  - modifier (node_250)
+  - public (node_251)
+  - enum (node_252)
+  - nkType
+  (node_253)
+  - enum_member_declaration_list (node_254)
+  - { (node_255)
+  - enum_member_declaration (node_256)
+  - rmal,
+ (node_257)
+  - , (node_258)
+  - enum_member_declaration (node_259)
+  - tted,
+ (node_260)
+  - , (node_261)
+  - enum_member_declaration (node_262)
+  - ick,
+ (node_263)
+  - , (node_264)
+  - enum_member_declaration (node_265)
+  - visible
+  (node_266)
+  - } (node_267)
+  - enum_declaration (node_268)
+  - modifier (node_269)
+  - public (node_270)
+  - enum (node_271)
+  - rowType
+  (node_272)
+  - enum_member_declaration_list (node_273)
+  - { (node_274)
+  - enum_member_declaration (node_275)
+  - rmal,
+ (node_276)
+  - , (node_277)
+  - enum_member_declaration (node_278)
+  - rcle,
+ (node_279)
+  - , (node_280)
+  - enum_member_declaration (node_281)
+  - oss,
+ (node_282)
+  - , (node_283)
+  - enum_member_declaration (node_284)
+  - en
+  (node_285)
+  - } (node_286)
+  - } (node_287)
+  - } (node_288)
+
+NAMESPACES:
+  - rmaidDotNet.Models
+{ (node_1)
+
+CLASSS:
+  - nk
+  (node_9)
+    modifiers: ['blic c']
+    base_classes: []
+
+METHODS:
+  - nk(s (node_16)
+
+PARAMETERS:
+  - parameter (node_22)
+  - parameter (node_26)
+  - parameter (node_30)
+  - parameter (node_38)
+  - parameter (node_46)
+  - parameter (node_53)
+  - parameter (node_62)
+
+STATEMENTS:
+  - expression_statement (node_73)
+  - assignment_expression (node_74)
+  - expression_statement (node_96)
+  - assignment_expression (node_97)
+  - expression_statement (node_119)
+  - assignment_expression (node_120)
+  - expression_statement (node_125)
+  - assignment_expression (node_126)
+  - expression_statement (node_131)
+  - assignment_expression (node_132)
+  - expression_statement (node_137)
+  - assignment_expression (node_138)
+  - expression_statement (node_143)
+  - assignment_expression (node_144)
+
+METHOD_CALLS:
+  - invocation_expression (node_77)
+  - invocation_expression (node_100)
+
+PROPERTYS:
+  - property_declaration (node_150)
+  - property_declaration (node_164)
+  - property_declaration (node_178)
+  - property_declaration (node_194)
+  - property_declaration (node_210)
+  - property_declaration (node_221)
+  - property_declaration (node_235)
+
+RELATIONSHIPS:
+  compilation_unit parent_child rmaidDotNet.Models
+{
+  rmaidDotNet.Models
+{ parent_child namespace
+  rmaidDotNet.Models
+{ parent_child qualified_name
+  rmaidDotNet.Models
+{ parent_child declaration_list
+  qualified_name parent_child rmaidDotNet.M
+  qualified_name parent_child .
+  qualified_name parent_child dels
+{
+  declaration_list parent_child {
+  declaration_list parent_child nk
+ 
+  declaration_list parent_child }
+  nk
+  parent_child modifier
+  nk
+  parent_child class
+  nk
+  parent_child nk
+ 
+  nk
+  parent_child declaration_list
+  modifier parent_child public
+  declaration_list parent_child {
+  declaration_list parent_child nk(s
+  declaration_list parent_child property_declaration
+  declaration_list parent_child property_declaration
+  declaration_list parent_child property_declaration
+  declaration_list parent_child property_declaration
+  declaration_list parent_child property_declaration
+  declaration_list parent_child property_declaration
+  declaration_list parent_child property_declaration
+  declaration_list parent_child enum_declaration
+  declaration_list parent_child enum_declaration
+  declaration_list parent_child }
+  nk(s parent_child modifier
+  nk(s parent_child nk(s
+  nk(s parent_child parameter_list
+  nk(s parent_child block
+  modifier parent_child public
+  parameter_list parent_child (
+  parameter_list parent_child parameter
+  parameter_list parent_child ,
+  parameter_list parent_child parameter
+  parameter_list parent_child ,
+  parameter_list parent_child parameter
+  parameter_list parent_child ,
+  parameter_list parent_child parameter
+  parameter_list parent_child ,
+  parameter_list parent_child parameter
+  parameter_list parent_child ,
+  parameter_list parent_child parameter
+  parameter_list parent_child ,
+  parameter_list parent_child parameter
+  parameter_list parent_child )
+  parameter parent_child predefined_type
+  parameter parent_child urceNode, 
+  parameter parent_child predefined_type
+  parameter parent_child stinationNode, 
+  parameter parent_child nullable_type
+  parameter parent_child xt =
+  parameter parent_child =
+  parameter parent_child null_literal
+  nullable_type parent_child predefined_type
+  nullable_type parent_child ?
+  parameter parent_child nullable_type
+  parameter parent_child nkstyle =
+  parameter parent_child =
+  parameter parent_child null_literal
+  nullable_type parent_child predefined_type
+  nullable_type parent_child ?
+  parameter parent_child predefined_type
+  parameter parent_child Bidirectional =
+  parameter parent_child =
+  parameter parent_child boolean_literal
+  boolean_literal parent_child false
+  parameter parent_child nkType l
+  parameter parent_child nkType =
+  parameter parent_child =
+  parameter parent_child member_access_expression
+  member_access_expression parent_child nkType.N
+  member_access_expression parent_child .
+  member_access_expression parent_child rmal, 
+  parameter parent_child rowType a
+  parameter parent_child rowType =
+  parameter parent_child =
+  parameter parent_child member_access_expression
+  member_access_expression parent_child rowType.N
+  member_access_expression parent_child .
+  member_access_expression parent_child rmal)
+
+  block parent_child {
+  block parent_child expression_statement
+  block parent_child expression_statement
+  block parent_child expression_statement
+  block parent_child expression_statement
+  block parent_child expression_statement
+  block parent_child expression_statement
+  block parent_child expression_statement
+  block parent_child }
+  expression_statement parent_child assignment_expression
+  expression_statement parent_child ;
+  assignment_expression parent_child urceNode =
+  assignment_expression parent_child =
+  assignment_expression parent_child invocation_expression
+  invocation_expression parent_child member_access_expression
+  invocation_expression parent_child argument_list
+  member_access_expression parent_child urceNode.R
+  member_access_expression parent_child .
+  member_access_expression parent_child place("
+  argument_list parent_child (
+  argument_list parent_child argument
+  argument_list parent_child ,
+  argument_list parent_child argument
+  argument_list parent_child )
+  argument parent_child string_literal
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  argument parent_child string_literal
+  string_literal parent_child "
+  string_literal parent_child "
+  expression_statement parent_child assignment_expression
+  expression_statement parent_child ;
+  assignment_expression parent_child stinationNode =
+  assignment_expression parent_child =
+  assignment_expression parent_child invocation_expression
+  invocation_expression parent_child member_access_expression
+  invocation_expression parent_child argument_list
+  member_access_expression parent_child stinationNode.R
+  member_access_expression parent_child .
+  member_access_expression parent_child place("
+  argument_list parent_child (
+  argument_list parent_child argument
+  argument_list parent_child ,
+  argument_list parent_child argument
+  argument_list parent_child )
+  argument parent_child string_literal
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  argument parent_child string_literal
+  string_literal parent_child "
+  string_literal parent_child "
+  expression_statement parent_child assignment_expression
+  expression_statement parent_child ;
+  assignment_expression parent_child xt =
+  assignment_expression parent_child =
+  assignment_expression parent_child xt;
+
+  expression_statement parent_child assignment_expression
+  expression_statement parent_child ;
+  assignment_expression parent_child Bidirectional =
+  assignment_expression parent_child =
+  assignment_expression parent_child Bidirectional;
+
+  expression_statement parent_child assignment_expression
+  expression_statement parent_child ;
+  assignment_expression parent_child nkStyle =
+  assignment_expression parent_child =
+  assignment_expression parent_child nkstyle;
+
+  expression_statement parent_child assignment_expression
+  expression_statement parent_child ;
+  assignment_expression parent_child pe =
+  assignment_expression parent_child =
+  assignment_expression parent_child nkType;
+
+  expression_statement parent_child assignment_expression
+  expression_statement parent_child ;
+  assignment_expression parent_child row =
+  assignment_expression parent_child =
+  assignment_expression parent_child rowType;
+
+  property_declaration parent_child modifier
+  property_declaration parent_child predefined_type
+  property_declaration parent_child urceNode {
+  property_declaration parent_child accessor_list
+  modifier parent_child public
+  accessor_list parent_child {
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child }
+  accessor_declaration parent_child get
+  accessor_declaration parent_child ;
+  accessor_declaration parent_child set
+  accessor_declaration parent_child ;
+  property_declaration parent_child modifier
+  property_declaration parent_child predefined_type
+  property_declaration parent_child stinationNode {
+  property_declaration parent_child accessor_list
+  modifier parent_child public
+  accessor_list parent_child {
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child }
+  accessor_declaration parent_child get
+  accessor_declaration parent_child ;
+  accessor_declaration parent_child set
+  accessor_declaration parent_child ;
+  property_declaration parent_child modifier
+  property_declaration parent_child nullable_type
+  property_declaration parent_child xt {
+  property_declaration parent_child accessor_list
+  modifier parent_child public
+  nullable_type parent_child predefined_type
+  nullable_type parent_child ?
+  accessor_list parent_child {
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child }
+  accessor_declaration parent_child get
+  accessor_declaration parent_child ;
+  accessor_declaration parent_child set
+  accessor_declaration parent_child ;
+  property_declaration parent_child modifier
+  property_declaration parent_child nullable_type
+  property_declaration parent_child nkStyle {
+  property_declaration parent_child accessor_list
+  modifier parent_child public
+  nullable_type parent_child predefined_type
+  nullable_type parent_child ?
+  accessor_list parent_child {
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child }
+  accessor_declaration parent_child get
+  accessor_declaration parent_child ;
+  accessor_declaration parent_child set
+  accessor_declaration parent_child ;
+  property_declaration parent_child modifier
+  property_declaration parent_child predefined_type
+  property_declaration parent_child Bidirectional {
+  property_declaration parent_child accessor_list
+  modifier parent_child public
+  accessor_list parent_child {
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child }
+  accessor_declaration parent_child get
+  accessor_declaration parent_child ;
+  property_declaration parent_child modifier
+  property_declaration parent_child nkType T
+  property_declaration parent_child pe {
+  property_declaration parent_child accessor_list
+  modifier parent_child public
+  accessor_list parent_child {
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child }
+  accessor_declaration parent_child get
+  accessor_declaration parent_child ;
+  accessor_declaration parent_child set
+  accessor_declaration parent_child ;
+  property_declaration parent_child modifier
+  property_declaration parent_child rowType A
+  property_declaration parent_child row {
+  property_declaration parent_child accessor_list
+  modifier parent_child public
+  accessor_list parent_child {
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child }
+  accessor_declaration parent_child get
+  accessor_declaration parent_child ;
+  accessor_declaration parent_child set
+  accessor_declaration parent_child ;
+  enum_declaration parent_child modifier
+  enum_declaration parent_child enum
+  enum_declaration parent_child nkType
+ 
+  enum_declaration parent_child enum_member_declaration_list
+  modifier parent_child public
+  enum_member_declaration_list parent_child {
+  enum_member_declaration_list parent_child enum_member_declaration
+  enum_member_declaration_list parent_child ,
+  enum_member_declaration_list parent_child enum_member_declaration
+  enum_member_declaration_list parent_child ,
+  enum_member_declaration_list parent_child enum_member_declaration
+  enum_member_declaration_list parent_child ,
+  enum_member_declaration_list parent_child enum_member_declaration
+  enum_member_declaration_list parent_child }
+  enum_member_declaration parent_child rmal,
+
+  enum_member_declaration parent_child tted,
+
+  enum_member_declaration parent_child ick,
+
+  enum_member_declaration parent_child visible
+ 
+  enum_declaration parent_child modifier
+  enum_declaration parent_child enum
+  enum_declaration parent_child rowType
+ 
+  enum_declaration parent_child enum_member_declaration_list
+  modifier parent_child public
+  enum_member_declaration_list parent_child {
+  enum_member_declaration_list parent_child enum_member_declaration
+  enum_member_declaration_list parent_child ,
+  enum_member_declaration_list parent_child enum_member_declaration
+  enum_member_declaration_list parent_child ,
+  enum_member_declaration_list parent_child enum_member_declaration
+  enum_member_declaration_list parent_child ,
+  enum_member_declaration_list parent_child enum_member_declaration
+  enum_member_declaration_list parent_child }
+  enum_member_declaration parent_child rmal,
+
+  enum_member_declaration parent_child rcle,
+
+  enum_member_declaration parent_child oss,
+
+  enum_member_declaration parent_child en
+ 

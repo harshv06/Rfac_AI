@@ -1,0 +1,21 @@
+{
+  "routes": [],
+  "models": [],
+  "actions": [],
+  "controllers": [],
+  "services": [],
+  "configuration": {
+    "authorization_enabled": true
+  },
+  "dependencies": {
+    "Program": []
+  },
+  "middleware_pipeline": [
+    "UseHttpsRedirection",
+    "UseAuthorization",
+    "UseRouting"
+  ],
+  "authentication_schemes": [],
+  "api_versioning": {},
+  "swagger_config": {}
+}

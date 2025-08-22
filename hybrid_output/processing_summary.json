@@ -1,0 +1,8 @@
+{
+  "total_files_found": 16,
+  "successfully_processed": 16,
+  "failed_files": 0,
+  "webapi_files": 3,
+  "semantic_files": 16,
+  "output_directory": "hybrid_output"
+}

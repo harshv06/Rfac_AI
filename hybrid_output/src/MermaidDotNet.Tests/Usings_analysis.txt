@@ -1,0 +1,40 @@
+Original File: src/MermaidDotNet.Tests/Usings.cs
+==================================================
+
+=== Code Structure Analysis ===
+
+
+EXPRESSIONS:
+  - compilation_unit (node_0)
+  - global (node_2)
+  - using (node_3)
+  - qualified_name (node_4)
+  - qualified_name (node_5)
+  - qualified_name (node_6)
+  - Microsoft (node_7)
+  - . (node_8)
+  - VisualStudio (node_9)
+  - . (node_10)
+  - TestTools (node_11)
+  - . (node_12)
+  - UnitTesting (node_13)
+  - ; (node_14)
+
+USINGS:
+  - using_directive (node_1)
+
+RELATIONSHIPS:
+  compilation_unit parent_child using_directive
+  using_directive parent_child global
+  using_directive parent_child using
+  using_directive parent_child qualified_name
+  using_directive parent_child ;
+  qualified_name parent_child qualified_name
+  qualified_name parent_child .
+  qualified_name parent_child UnitTesting
+  qualified_name parent_child qualified_name
+  qualified_name parent_child .
+  qualified_name parent_child TestTools
+  qualified_name parent_child Microsoft
+  qualified_name parent_child .
+  qualified_name parent_child VisualStudio

@@ -1,0 +1,17 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+bin
+build
+build1
+build2
+build3
+cobolrepo
+conversion_prompts
+dot_net
+etc
+hybrid_analysis_output
+hybrid_output
+include
+lib
+llm_conversion_prompts
+share
+tree-spitter

@@ -1,0 +1,5269 @@
+{
+  "nodes": [
+    {
+      "id": "node_0",
+      "node_type": "expression",
+      "name": "compilation_unit",
+      "text": "using Microsoft.AspNetCore.Components.Web;\nusing Microsoft.AspNetCore.Components.WebAssembly.Hosting;\n\nnamespace MermaidDotNet.BlazorApp\n{\n    public class Program\n    {\n        public static async Task Main(string[] args)\n        {\n            var builder = WebAssemblyHostBuilder.CreateDefault(args);\n            builder.RootComponents.Add<App>(\"#app\");\n            builder.RootComponents.Add<HeadOutlet>(\"head::after\");\n\n            builder.Services.AddScoped(sp => new HttpClient { BaseAddress = new Uri(builder.HostEnvironment.BaseAddress) });\n\n            await builder.Build().RunAsync();\n        }\n    }\n}",
+      "start_point": [
+        0,
+        0
+      ],
+      "end_point": [
+        19,
+        0
+      ],
+      "parent_id": null,
+      "children_ids": [
+        "node_1",
+        "node_14",
+        "node_30"
+      ],
+      "metadata": {
+        "tree_sitter_type": "compilation_unit",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_1",
+      "node_type": "using",
+      "name": "using_directive",
+      "text": "using Microsoft.AspNetCore.Components.Web;",
+      "start_point": [
+        0,
+        0
+      ],
+      "end_point": [
+        0,
+        42
+      ],
+      "parent_id": "node_0",
+      "children_ids": [
+        "node_2",
+        "node_3",
+        "node_13"
+      ],
+      "metadata": {
+        "tree_sitter_type": "using_directive",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_2",
+      "node_type": "expression",
+      "name": "using",
+      "text": "using",
+      "start_point": [
+        0,
+        0
+      ],
+      "end_point": [
+        0,
+        5
+      ],
+      "parent_id": "node_1",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "using",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_3",
+      "node_type": "expression",
+      "name": "qualified_name",
+      "text": "Microsoft.AspNetCore.Components.Web",
+      "start_point": [
+        0,
+        6
+      ],
+      "end_point": [
+        0,
+        41
+      ],
+      "parent_id": "node_1",
+      "children_ids": [
+        "node_4",
+        "node_11",
+        "node_12"
+      ],
+      "metadata": {
+        "tree_sitter_type": "qualified_name",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_4",
+      "node_type": "expression",
+      "name": "qualified_name",
+      "text": "Microsoft.AspNetCore.Components",
+      "start_point": [
+        0,
+        6
+      ],
+      "end_point": [
+        0,
+        37
+      ],
+      "parent_id": "node_3",
+      "children_ids": [
+        "node_5",
+        "node_9",
+        "node_10"
+      ],
+      "metadata": {
+        "tree_sitter_type": "qualified_name",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_5",
+      "node_type": "expression",
+      "name": "qualified_name",
+      "text": "Microsoft.AspNetCore",
+      "start_point": [
+        0,
+        6
+      ],
+      "end_point": [
+        0,
+        26
+      ],
+      "parent_id": "node_4",
+      "children_ids": [
+        "node_6",
+        "node_7",
+        "node_8"
+      ],
+      "metadata": {
+        "tree_sitter_type": "qualified_name",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_6",
+      "node_type": "expression",
+      "name": "Microsoft",
+      "text": "Microsoft",
+      "start_point": [
+        0,
+        6
+      ],
+      "end_point": [
+        0,
+        15
+      ],
+      "parent_id": "node_5",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_7",
+      "node_type": "expression",
+      "name": ".",
+      "text": ".",
+      "start_point": [
+        0,
+        15
+      ],
+      "end_point": [
+        0,
+        16
+      ],
+      "parent_id": "node_5",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ".",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_8",
+      "node_type": "expression",
+      "name": "AspNetCore",
+      "text": "AspNetCore",
+      "start_point": [
+        0,
+        16
+      ],
+      "end_point": [
+        0,
+        26
+      ],
+      "parent_id": "node_5",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_9",
+      "node_type": "expression",
+      "name": ".",
+      "text": ".",
+      "start_point": [
+        0,
+        26
+      ],
+      "end_point": [
+        0,
+        27
+      ],
+      "parent_id": "node_4",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ".",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_10",
+      "node_type": "expression",
+      "name": "Components",
+      "text": "Components",
+      "start_point": [
+        0,
+        27
+      ],
+      "end_point": [
+        0,
+        37
+      ],
+      "parent_id": "node_4",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_11",
+      "node_type": "expression",
+      "name": ".",
+      "text": ".",
+      "start_point": [
+        0,
+        37
+      ],
+      "end_point": [
+        0,
+        38
+      ],
+      "parent_id": "node_3",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ".",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_12",
+      "node_type": "expression",
+      "name": "Web",
+      "text": "Web",
+      "start_point": [
+        0,
+        38
+      ],
+      "end_point": [
+        0,
+        41
+      ],
+      "parent_id": "node_3",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_13",
+      "node_type": "expression",
+      "name": ";",
+      "text": ";",
+      "start_point": [
+        0,
+        41
+      ],
+      "end_point": [
+        0,
+        42
+      ],
+      "parent_id": "node_1",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ";",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_14",
+      "node_type": "using",
+      "name": "using_directive",
+      "text": "using Microsoft.AspNetCore.Components.WebAssembly.Hosting;",
+      "start_point": [
+        1,
+        0
+      ],
+      "end_point": [
+        1,
+        58
+      ],
+      "parent_id": "node_0",
+      "children_ids": [
+        "node_15",
+        "node_16",
+        "node_29"
+      ],
+      "metadata": {
+        "tree_sitter_type": "using_directive",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_15",
+      "node_type": "expression",
+      "name": "using",
+      "text": "using",
+      "start_point": [
+        1,
+        0
+      ],
+      "end_point": [
+        1,
+        5
+      ],
+      "parent_id": "node_14",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "using",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_16",
+      "node_type": "expression",
+      "name": "qualified_name",
+      "text": "Microsoft.AspNetCore.Components.WebAssembly.Hosting",
+      "start_point": [
+        1,
+        6
+      ],
+      "end_point": [
+        1,
+        57
+      ],
+      "parent_id": "node_14",
+      "children_ids": [
+        "node_17",
+        "node_27",
+        "node_28"
+      ],
+      "metadata": {
+        "tree_sitter_type": "qualified_name",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_17",
+      "node_type": "expression",
+      "name": "qualified_name",
+      "text": "Microsoft.AspNetCore.Components.WebAssembly",
+      "start_point": [
+        1,
+        6
+      ],
+      "end_point": [
+        1,
+        49
+      ],
+      "parent_id": "node_16",
+      "children_ids": [
+        "node_18",
+        "node_25",
+        "node_26"
+      ],
+      "metadata": {
+        "tree_sitter_type": "qualified_name",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_18",
+      "node_type": "expression",
+      "name": "qualified_name",
+      "text": "Microsoft.AspNetCore.Components",
+      "start_point": [
+        1,
+        6
+      ],
+      "end_point": [
+        1,
+        37
+      ],
+      "parent_id": "node_17",
+      "children_ids": [
+        "node_19",
+        "node_23",
+        "node_24"
+      ],
+      "metadata": {
+        "tree_sitter_type": "qualified_name",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_19",
+      "node_type": "expression",
+      "name": "qualified_name",
+      "text": "Microsoft.AspNetCore",
+      "start_point": [
+        1,
+        6
+      ],
+      "end_point": [
+        1,
+        26
+      ],
+      "parent_id": "node_18",
+      "children_ids": [
+        "node_20",
+        "node_21",
+        "node_22"
+      ],
+      "metadata": {
+        "tree_sitter_type": "qualified_name",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_20",
+      "node_type": "expression",
+      "name": "Microsoft",
+      "text": "Microsoft",
+      "start_point": [
+        1,
+        6
+      ],
+      "end_point": [
+        1,
+        15
+      ],
+      "parent_id": "node_19",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_21",
+      "node_type": "expression",
+      "name": ".",
+      "text": ".",
+      "start_point": [
+        1,
+        15
+      ],
+      "end_point": [
+        1,
+        16
+      ],
+      "parent_id": "node_19",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ".",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_22",
+      "node_type": "expression",
+      "name": "AspNetCore",
+      "text": "AspNetCore",
+      "start_point": [
+        1,
+        16
+      ],
+      "end_point": [
+        1,
+        26
+      ],
+      "parent_id": "node_19",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_23",
+      "node_type": "expression",
+      "name": ".",
+      "text": ".",
+      "start_point": [
+        1,
+        26
+      ],
+      "end_point": [
+        1,
+        27
+      ],
+      "parent_id": "node_18",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ".",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_24",
+      "node_type": "expression",
+      "name": "Components",
+      "text": "Components",
+      "start_point": [
+        1,
+        27
+      ],
+      "end_point": [
+        1,
+        37
+      ],
+      "parent_id": "node_18",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_25",
+      "node_type": "expression",
+      "name": ".",
+      "text": ".",
+      "start_point": [
+        1,
+        37
+      ],
+      "end_point": [
+        1,
+        38
+      ],
+      "parent_id": "node_17",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ".",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_26",
+      "node_type": "expression",
+      "name": "WebAssembly",
+      "text": "WebAssembly",
+      "start_point": [
+        1,
+        38
+      ],
+      "end_point": [
+        1,
+        49
+      ],
+      "parent_id": "node_17",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_27",
+      "node_type": "expression",
+      "name": ".",
+      "text": ".",
+      "start_point": [
+        1,
+        49
+      ],
+      "end_point": [
+        1,
+        50
+      ],
+      "parent_id": "node_16",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ".",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_28",
+      "node_type": "expression",
+      "name": "Hosting",
+      "text": "Hosting",
+      "start_point": [
+        1,
+        50
+      ],
+      "end_point": [
+        1,
+        57
+      ],
+      "parent_id": "node_16",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_29",
+      "node_type": "expression",
+      "name": ";",
+      "text": ";",
+      "start_point": [
+        1,
+        57
+      ],
+      "end_point": [
+        1,
+        58
+      ],
+      "parent_id": "node_14",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ";",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_30",
+      "node_type": "namespace",
+      "name": "MermaidDotNet.BlazorApp",
+      "text": "namespace MermaidDotNet.BlazorApp\n{\n    public class Program\n    {\n        public static async Task Main(string[] args)\n        {\n            var builder = WebAssemblyHostBuilder.CreateDefault(args);\n            builder.RootComponents.Add<App>(\"#app\");\n            builder.RootComponents.Add<HeadOutlet>(\"head::after\");\n\n            builder.Services.AddScoped(sp => new HttpClient { BaseAddress = new Uri(builder.HostEnvironment.BaseAddress) });\n\n            await builder.Build().RunAsync();\n        }\n    }\n}",
+      "start_point": [
+        3,
+        0
+      ],
+      "end_point": [
+        18,
+        1
+      ],
+      "parent_id": "node_0",
+      "children_ids": [
+        "node_31",
+        "node_32",
+        "node_36"
+      ],
+      "metadata": {
+        "tree_sitter_type": "namespace_declaration",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_31",
+      "node_type": "expression",
+      "name": "namespace",
+      "text": "namespace",
+      "start_point": [
+        3,
+        0
+      ],
+      "end_point": [
+        3,
+        9
+      ],
+      "parent_id": "node_30",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "namespace",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_32",
+      "node_type": "expression",
+      "name": "qualified_name",
+      "text": "MermaidDotNet.BlazorApp",
+      "start_point": [
+        3,
+        10
+      ],
+      "end_point": [
+        3,
+        33
+      ],
+      "parent_id": "node_30",
+      "children_ids": [
+        "node_33",
+        "node_34",
+        "node_35"
+      ],
+      "metadata": {
+        "tree_sitter_type": "qualified_name",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_33",
+      "node_type": "expression",
+      "name": "MermaidDotNet",
+      "text": "MermaidDotNet",
+      "start_point": [
+        3,
+        10
+      ],
+      "end_point": [
+        3,
+        23
+      ],
+      "parent_id": "node_32",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_34",
+      "node_type": "expression",
+      "name": ".",
+      "text": ".",
+      "start_point": [
+        3,
+        23
+      ],
+      "end_point": [
+        3,
+        24
+      ],
+      "parent_id": "node_32",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ".",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_35",
+      "node_type": "expression",
+      "name": "BlazorApp",
+      "text": "BlazorApp",
+      "start_point": [
+        3,
+        24
+      ],
+      "end_point": [
+        3,
+        33
+      ],
+      "parent_id": "node_32",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_36",
+      "node_type": "expression",
+      "name": "declaration_list",
+      "text": "{\n    public class Program\n    {\n        public static async Task Main(string[] args)\n        {\n            var builder = WebAssemblyHostBuilder.CreateDefault(args);\n            builder.RootComponents.Add<App>(\"#app\");\n            builder.RootComponents.Add<HeadOutlet>(\"head::after\");\n\n            builder.Services.AddScoped(sp => new HttpClient { BaseAddress = new Uri(builder.HostEnvironment.BaseAddress) });\n\n            await builder.Build().RunAsync();\n        }\n    }\n}",
+      "start_point": [
+        4,
+        0
+      ],
+      "end_point": [
+        18,
+        1
+      ],
+      "parent_id": "node_30",
+      "children_ids": [
+        "node_37",
+        "node_38",
+        "node_191"
+      ],
+      "metadata": {
+        "tree_sitter_type": "declaration_list",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_37",
+      "node_type": "expression",
+      "name": "{",
+      "text": "{",
+      "start_point": [
+        4,
+        0
+      ],
+      "end_point": [
+        4,
+        1
+      ],
+      "parent_id": "node_36",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "{",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_38",
+      "node_type": "class",
+      "name": "Program",
+      "text": "public class Program\n    {\n        public static async Task Main(string[] args)\n        {\n            var builder = WebAssemblyHostBuilder.CreateDefault(args);\n            builder.RootComponents.Add<App>(\"#app\");\n            builder.RootComponents.Add<HeadOutlet>(\"head::after\");\n\n            builder.Services.AddScoped(sp => new HttpClient { BaseAddress = new Uri(builder.HostEnvironment.BaseAddress) });\n\n            await builder.Build().RunAsync();\n        }\n    }",
+      "start_point": [
+        5,
+        4
+      ],
+      "end_point": [
+        17,
+        5
+      ],
+      "parent_id": "node_36",
+      "children_ids": [
+        "node_39",
+        "node_41",
+        "node_42",
+        "node_43"
+      ],
+      "metadata": {
+        "tree_sitter_type": "class_declaration",
+        "has_children": true,
+        "child_count": 4,
+        "modifiers": [
+          "public"
+        ],
+        "base_classes": []
+      }
+    },
+    {
+      "id": "node_39",
+      "node_type": "expression",
+      "name": "modifier",
+      "text": "public",
+      "start_point": [
+        5,
+        4
+      ],
+      "end_point": [
+        5,
+        10
+      ],
+      "parent_id": "node_38",
+      "children_ids": [
+        "node_40"
+      ],
+      "metadata": {
+        "tree_sitter_type": "modifier",
+        "has_children": true,
+        "child_count": 1
+      }
+    },
+    {
+      "id": "node_40",
+      "node_type": "expression",
+      "name": "public",
+      "text": "public",
+      "start_point": [
+        5,
+        4
+      ],
+      "end_point": [
+        5,
+        10
+      ],
+      "parent_id": "node_39",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "public",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_41",
+      "node_type": "expression",
+      "name": "class",
+      "text": "class",
+      "start_point": [
+        5,
+        11
+      ],
+      "end_point": [
+        5,
+        16
+      ],
+      "parent_id": "node_38",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "class",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_42",
+      "node_type": "expression",
+      "name": "Program",
+      "text": "Program",
+      "start_point": [
+        5,
+        17
+      ],
+      "end_point": [
+        5,
+        24
+      ],
+      "parent_id": "node_38",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_43",
+      "node_type": "expression",
+      "name": "declaration_list",
+      "text": "{\n        public static async Task Main(string[] args)\n        {\n            var builder = WebAssemblyHostBuilder.CreateDefault(args);\n            builder.RootComponents.Add<App>(\"#app\");\n            builder.RootComponents.Add<HeadOutlet>(\"head::after\");\n\n            builder.Services.AddScoped(sp => new HttpClient { BaseAddress = new Uri(builder.HostEnvironment.BaseAddress) });\n\n            await builder.Build().RunAsync();\n        }\n    }",
+      "start_point": [
+        6,
+        4
+      ],
+      "end_point": [
+        17,
+        5
+      ],
+      "parent_id": "node_38",
+      "children_ids": [
+        "node_44",
+        "node_45",
+        "node_190"
+      ],
+      "metadata": {
+        "tree_sitter_type": "declaration_list",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_44",
+      "node_type": "expression",
+      "name": "{",
+      "text": "{",
+      "start_point": [
+        6,
+        4
+      ],
+      "end_point": [
+        6,
+        5
+      ],
+      "parent_id": "node_43",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "{",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_45",
+      "node_type": "method",
+      "name": "Task",
+      "text": "public static async Task Main(string[] args)\n        {\n            var builder = WebAssemblyHostBuilder.CreateDefault(args);\n            builder.RootComponents.Add<App>(\"#app\");\n            builder.RootComponents.Add<HeadOutlet>(\"head::after\");\n\n            builder.Services.AddScoped(sp => new HttpClient { BaseAddress = new Uri(builder.HostEnvironment.BaseAddress) });\n\n            await builder.Build().RunAsync();\n        }",
+      "start_point": [
+        7,
+        8
+      ],
+      "end_point": [
+        16,
+        9
+      ],
+      "parent_id": "node_43",
+      "children_ids": [
+        "node_46",
+        "node_48",
+        "node_50",
+        "node_52",
+        "node_53",
+        "node_54",
+        "node_64"
+      ],
+      "metadata": {
+        "tree_sitter_type": "method_declaration",
+        "has_children": true,
+        "child_count": 7,
+        "modifiers": [
+          "public",
+          "static",
+          "async"
+        ],
+        "return_type": "Task",
+        "parameters": []
+      }
+    },
+    {
+      "id": "node_46",
+      "node_type": "expression",
+      "name": "modifier",
+      "text": "public",
+      "start_point": [
+        7,
+        8
+      ],
+      "end_point": [
+        7,
+        14
+      ],
+      "parent_id": "node_45",
+      "children_ids": [
+        "node_47"
+      ],
+      "metadata": {
+        "tree_sitter_type": "modifier",
+        "has_children": true,
+        "child_count": 1
+      }
+    },
+    {
+      "id": "node_47",
+      "node_type": "expression",
+      "name": "public",
+      "text": "public",
+      "start_point": [
+        7,
+        8
+      ],
+      "end_point": [
+        7,
+        14
+      ],
+      "parent_id": "node_46",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "public",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_48",
+      "node_type": "expression",
+      "name": "modifier",
+      "text": "static",
+      "start_point": [
+        7,
+        15
+      ],
+      "end_point": [
+        7,
+        21
+      ],
+      "parent_id": "node_45",
+      "children_ids": [
+        "node_49"
+      ],
+      "metadata": {
+        "tree_sitter_type": "modifier",
+        "has_children": true,
+        "child_count": 1
+      }
+    },
+    {
+      "id": "node_49",
+      "node_type": "expression",
+      "name": "static",
+      "text": "static",
+      "start_point": [
+        7,
+        15
+      ],
+      "end_point": [
+        7,
+        21
+      ],
+      "parent_id": "node_48",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "static",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_50",
+      "node_type": "expression",
+      "name": "modifier",
+      "text": "async",
+      "start_point": [
+        7,
+        22
+      ],
+      "end_point": [
+        7,
+        27
+      ],
+      "parent_id": "node_45",
+      "children_ids": [
+        "node_51"
+      ],
+      "metadata": {
+        "tree_sitter_type": "modifier",
+        "has_children": true,
+        "child_count": 1
+      }
+    },
+    {
+      "id": "node_51",
+      "node_type": "expression",
+      "name": "async",
+      "text": "async",
+      "start_point": [
+        7,
+        22
+      ],
+      "end_point": [
+        7,
+        27
+      ],
+      "parent_id": "node_50",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "async",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_52",
+      "node_type": "expression",
+      "name": "Task",
+      "text": "Task",
+      "start_point": [
+        7,
+        28
+      ],
+      "end_point": [
+        7,
+        32
+      ],
+      "parent_id": "node_45",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_53",
+      "node_type": "expression",
+      "name": "Main",
+      "text": "Main",
+      "start_point": [
+        7,
+        33
+      ],
+      "end_point": [
+        7,
+        37
+      ],
+      "parent_id": "node_45",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_54",
+      "node_type": "expression",
+      "name": "parameter_list",
+      "text": "(string[] args)",
+      "start_point": [
+        7,
+        37
+      ],
+      "end_point": [
+        7,
+        52
+      ],
+      "parent_id": "node_45",
+      "children_ids": [
+        "node_55",
+        "node_56",
+        "node_63"
+      ],
+      "metadata": {
+        "tree_sitter_type": "parameter_list",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_55",
+      "node_type": "expression",
+      "name": "(",
+      "text": "(",
+      "start_point": [
+        7,
+        37
+      ],
+      "end_point": [
+        7,
+        38
+      ],
+      "parent_id": "node_54",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "(",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_56",
+      "node_type": "parameter",
+      "name": "parameter",
+      "text": "string[] args",
+      "start_point": [
+        7,
+        38
+      ],
+      "end_point": [
+        7,
+        51
+      ],
+      "parent_id": "node_54",
+      "children_ids": [
+        "node_57",
+        "node_62"
+      ],
+      "metadata": {
+        "tree_sitter_type": "parameter",
+        "has_children": true,
+        "child_count": 2
+      }
+    },
+    {
+      "id": "node_57",
+      "node_type": "expression",
+      "name": "array_type",
+      "text": "string[]",
+      "start_point": [
+        7,
+        38
+      ],
+      "end_point": [
+        7,
+        46
+      ],
+      "parent_id": "node_56",
+      "children_ids": [
+        "node_58",
+        "node_59"
+      ],
+      "metadata": {
+        "tree_sitter_type": "array_type",
+        "has_children": true,
+        "child_count": 2
+      }
+    },
+    {
+      "id": "node_58",
+      "node_type": "expression",
+      "name": "predefined_type",
+      "text": "string",
+      "start_point": [
+        7,
+        38
+      ],
+      "end_point": [
+        7,
+        44
+      ],
+      "parent_id": "node_57",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "predefined_type",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_59",
+      "node_type": "expression",
+      "name": "array_rank_specifier",
+      "text": "[]",
+      "start_point": [
+        7,
+        44
+      ],
+      "end_point": [
+        7,
+        46
+      ],
+      "parent_id": "node_57",
+      "children_ids": [
+        "node_60",
+        "node_61"
+      ],
+      "metadata": {
+        "tree_sitter_type": "array_rank_specifier",
+        "has_children": true,
+        "child_count": 2
+      }
+    },
+    {
+      "id": "node_60",
+      "node_type": "expression",
+      "name": "[",
+      "text": "[",
+      "start_point": [
+        7,
+        44
+      ],
+      "end_point": [
+        7,
+        45
+      ],
+      "parent_id": "node_59",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "[",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_61",
+      "node_type": "expression",
+      "name": "]",
+      "text": "]",
+      "start_point": [
+        7,
+        45
+      ],
+      "end_point": [
+        7,
+        46
+      ],
+      "parent_id": "node_59",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "]",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_62",
+      "node_type": "expression",
+      "name": "args",
+      "text": "args",
+      "start_point": [
+        7,
+        47
+      ],
+      "end_point": [
+        7,
+        51
+      ],
+      "parent_id": "node_56",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_63",
+      "node_type": "expression",
+      "name": ")",
+      "text": ")",
+      "start_point": [
+        7,
+        51
+      ],
+      "end_point": [
+        7,
+        52
+      ],
+      "parent_id": "node_54",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ")",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_64",
+      "node_type": "expression",
+      "name": "block",
+      "text": "{\n            var builder = WebAssemblyHostBuilder.CreateDefault(args);\n            builder.RootComponents.Add<App>(\"#app\");\n            builder.RootComponents.Add<HeadOutlet>(\"head::after\");\n\n            builder.Services.AddScoped(sp => new HttpClient { BaseAddress = new Uri(builder.HostEnvironment.BaseAddress) });\n\n            await builder.Build().RunAsync();\n        }",
+      "start_point": [
+        8,
+        8
+      ],
+      "end_point": [
+        16,
+        9
+      ],
+      "parent_id": "node_45",
+      "children_ids": [
+        "node_65",
+        "node_66",
+        "node_84",
+        "node_107",
+        "node_130",
+        "node_170",
+        "node_189"
+      ],
+      "metadata": {
+        "tree_sitter_type": "block",
+        "has_children": true,
+        "child_count": 7
+      }
+    },
+    {
+      "id": "node_65",
+      "node_type": "expression",
+      "name": "{",
+      "text": "{",
+      "start_point": [
+        8,
+        8
+      ],
+      "end_point": [
+        8,
+        9
+      ],
+      "parent_id": "node_64",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "{",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_66",
+      "node_type": "expression",
+      "name": "local_declaration_statement",
+      "text": "var builder = WebAssemblyHostBuilder.CreateDefault(args);",
+      "start_point": [
+        9,
+        12
+      ],
+      "end_point": [
+        9,
+        69
+      ],
+      "parent_id": "node_64",
+      "children_ids": [
+        "node_67",
+        "node_83"
+      ],
+      "metadata": {
+        "tree_sitter_type": "local_declaration_statement",
+        "has_children": true,
+        "child_count": 2
+      }
+    },
+    {
+      "id": "node_67",
+      "node_type": "variable",
+      "name": "builder",
+      "text": "var builder = WebAssemblyHostBuilder.CreateDefault(args)",
+      "start_point": [
+        9,
+        12
+      ],
+      "end_point": [
+        9,
+        68
+      ],
+      "parent_id": "node_66",
+      "children_ids": [
+        "node_68",
+        "node_70"
+      ],
+      "metadata": {
+        "tree_sitter_type": "variable_declaration",
+        "has_children": true,
+        "child_count": 2
+      }
+    },
+    {
+      "id": "node_68",
+      "node_type": "expression",
+      "name": "implicit_type",
+      "text": "var",
+      "start_point": [
+        9,
+        12
+      ],
+      "end_point": [
+        9,
+        15
+      ],
+      "parent_id": "node_67",
+      "children_ids": [
+        "node_69"
+      ],
+      "metadata": {
+        "tree_sitter_type": "implicit_type",
+        "has_children": true,
+        "child_count": 1
+      }
+    },
+    {
+      "id": "node_69",
+      "node_type": "expression",
+      "name": "var",
+      "text": "var",
+      "start_point": [
+        9,
+        12
+      ],
+      "end_point": [
+        9,
+        15
+      ],
+      "parent_id": "node_68",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "var",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_70",
+      "node_type": "expression",
+      "name": "variable_declarator",
+      "text": "builder = WebAssemblyHostBuilder.CreateDefault(args)",
+      "start_point": [
+        9,
+        16
+      ],
+      "end_point": [
+        9,
+        68
+      ],
+      "parent_id": "node_67",
+      "children_ids": [
+        "node_71",
+        "node_72",
+        "node_73"
+      ],
+      "metadata": {
+        "tree_sitter_type": "variable_declarator",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_71",
+      "node_type": "expression",
+      "name": "builder",
+      "text": "builder",
+      "start_point": [
+        9,
+        16
+      ],
+      "end_point": [
+        9,
+        23
+      ],
+      "parent_id": "node_70",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_72",
+      "node_type": "expression",
+      "name": "=",
+      "text": "=",
+      "start_point": [
+        9,
+        24
+      ],
+      "end_point": [
+        9,
+        25
+      ],
+      "parent_id": "node_70",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "=",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_73",
+      "node_type": "method_call",
+      "name": "invocation_expression",
+      "text": "WebAssemblyHostBuilder.CreateDefault(args)",
+      "start_point": [
+        9,
+        26
+      ],
+      "end_point": [
+        9,
+        68
+      ],
+      "parent_id": "node_70",
+      "children_ids": [
+        "node_74",
+        "node_78"
+      ],
+      "metadata": {
+        "tree_sitter_type": "invocation_expression",
+        "has_children": true,
+        "child_count": 2
+      }
+    },
+    {
+      "id": "node_74",
+      "node_type": "expression",
+      "name": "member_access_expression",
+      "text": "WebAssemblyHostBuilder.CreateDefault",
+      "start_point": [
+        9,
+        26
+      ],
+      "end_point": [
+        9,
+        62
+      ],
+      "parent_id": "node_73",
+      "children_ids": [
+        "node_75",
+        "node_76",
+        "node_77"
+      ],
+      "metadata": {
+        "tree_sitter_type": "member_access_expression",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_75",
+      "node_type": "expression",
+      "name": "WebAssemblyHostBuilder",
+      "text": "WebAssemblyHostBuilder",
+      "start_point": [
+        9,
+        26
+      ],
+      "end_point": [
+        9,
+        48
+      ],
+      "parent_id": "node_74",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_76",
+      "node_type": "expression",
+      "name": ".",
+      "text": ".",
+      "start_point": [
+        9,
+        48
+      ],
+      "end_point": [
+        9,
+        49
+      ],
+      "parent_id": "node_74",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ".",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_77",
+      "node_type": "expression",
+      "name": "CreateDefault",
+      "text": "CreateDefault",
+      "start_point": [
+        9,
+        49
+      ],
+      "end_point": [
+        9,
+        62
+      ],
+      "parent_id": "node_74",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_78",
+      "node_type": "expression",
+      "name": "argument_list",
+      "text": "(args)",
+      "start_point": [
+        9,
+        62
+      ],
+      "end_point": [
+        9,
+        68
+      ],
+      "parent_id": "node_73",
+      "children_ids": [
+        "node_79",
+        "node_80",
+        "node_82"
+      ],
+      "metadata": {
+        "tree_sitter_type": "argument_list",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_79",
+      "node_type": "expression",
+      "name": "(",
+      "text": "(",
+      "start_point": [
+        9,
+        62
+      ],
+      "end_point": [
+        9,
+        63
+      ],
+      "parent_id": "node_78",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "(",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_80",
+      "node_type": "expression",
+      "name": "argument",
+      "text": "args",
+      "start_point": [
+        9,
+        63
+      ],
+      "end_point": [
+        9,
+        67
+      ],
+      "parent_id": "node_78",
+      "children_ids": [
+        "node_81"
+      ],
+      "metadata": {
+        "tree_sitter_type": "argument",
+        "has_children": true,
+        "child_count": 1
+      }
+    },
+    {
+      "id": "node_81",
+      "node_type": "expression",
+      "name": "args",
+      "text": "args",
+      "start_point": [
+        9,
+        63
+      ],
+      "end_point": [
+        9,
+        67
+      ],
+      "parent_id": "node_80",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_82",
+      "node_type": "expression",
+      "name": ")",
+      "text": ")",
+      "start_point": [
+        9,
+        67
+      ],
+      "end_point": [
+        9,
+        68
+      ],
+      "parent_id": "node_78",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ")",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_83",
+      "node_type": "expression",
+      "name": ";",
+      "text": ";",
+      "start_point": [
+        9,
+        68
+      ],
+      "end_point": [
+        9,
+        69
+      ],
+      "parent_id": "node_66",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ";",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_84",
+      "node_type": "statement",
+      "name": "expression_statement",
+      "text": "builder.RootComponents.Add<App>(\"#app\");",
+      "start_point": [
+        10,
+        12
+      ],
+      "end_point": [
+        10,
+        52
+      ],
+      "parent_id": "node_64",
+      "children_ids": [
+        "node_85",
+        "node_106"
+      ],
+      "metadata": {
+        "tree_sitter_type": "expression_statement",
+        "has_children": true,
+        "child_count": 2
+      }
+    },
+    {
+      "id": "node_85",
+      "node_type": "method_call",
+      "name": "invocation_expression",
+      "text": "builder.RootComponents.Add<App>(\"#app\")",
+      "start_point": [
+        10,
+        12
+      ],
+      "end_point": [
+        10,
+        51
+      ],
+      "parent_id": "node_84",
+      "children_ids": [
+        "node_86",
+        "node_98"
+      ],
+      "metadata": {
+        "tree_sitter_type": "invocation_expression",
+        "has_children": true,
+        "child_count": 2
+      }
+    },
+    {
+      "id": "node_86",
+      "node_type": "expression",
+      "name": "member_access_expression",
+      "text": "builder.RootComponents.Add<App>",
+      "start_point": [
+        10,
+        12
+      ],
+      "end_point": [
+        10,
+        43
+      ],
+      "parent_id": "node_85",
+      "children_ids": [
+        "node_87",
+        "node_91",
+        "node_92"
+      ],
+      "metadata": {
+        "tree_sitter_type": "member_access_expression",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_87",
+      "node_type": "expression",
+      "name": "member_access_expression",
+      "text": "builder.RootComponents",
+      "start_point": [
+        10,
+        12
+      ],
+      "end_point": [
+        10,
+        34
+      ],
+      "parent_id": "node_86",
+      "children_ids": [
+        "node_88",
+        "node_89",
+        "node_90"
+      ],
+      "metadata": {
+        "tree_sitter_type": "member_access_expression",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_88",
+      "node_type": "expression",
+      "name": "builder",
+      "text": "builder",
+      "start_point": [
+        10,
+        12
+      ],
+      "end_point": [
+        10,
+        19
+      ],
+      "parent_id": "node_87",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_89",
+      "node_type": "expression",
+      "name": ".",
+      "text": ".",
+      "start_point": [
+        10,
+        19
+      ],
+      "end_point": [
+        10,
+        20
+      ],
+      "parent_id": "node_87",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ".",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_90",
+      "node_type": "expression",
+      "name": "RootComponents",
+      "text": "RootComponents",
+      "start_point": [
+        10,
+        20
+      ],
+      "end_point": [
+        10,
+        34
+      ],
+      "parent_id": "node_87",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_91",
+      "node_type": "expression",
+      "name": ".",
+      "text": ".",
+      "start_point": [
+        10,
+        34
+      ],
+      "end_point": [
+        10,
+        35
+      ],
+      "parent_id": "node_86",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ".",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_92",
+      "node_type": "expression",
+      "name": "generic_name",
+      "text": "Add<App>",
+      "start_point": [
+        10,
+        35
+      ],
+      "end_point": [
+        10,
+        43
+      ],
+      "parent_id": "node_86",
+      "children_ids": [
+        "node_93",
+        "node_94"
+      ],
+      "metadata": {
+        "tree_sitter_type": "generic_name",
+        "has_children": true,
+        "child_count": 2
+      }
+    },
+    {
+      "id": "node_93",
+      "node_type": "expression",
+      "name": "Add",
+      "text": "Add",
+      "start_point": [
+        10,
+        35
+      ],
+      "end_point": [
+        10,
+        38
+      ],
+      "parent_id": "node_92",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_94",
+      "node_type": "expression",
+      "name": "type_argument_list",
+      "text": "<App>",
+      "start_point": [
+        10,
+        38
+      ],
+      "end_point": [
+        10,
+        43
+      ],
+      "parent_id": "node_92",
+      "children_ids": [
+        "node_95",
+        "node_96",
+        "node_97"
+      ],
+      "metadata": {
+        "tree_sitter_type": "type_argument_list",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_95",
+      "node_type": "expression",
+      "name": "<",
+      "text": "<",
+      "start_point": [
+        10,
+        38
+      ],
+      "end_point": [
+        10,
+        39
+      ],
+      "parent_id": "node_94",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "<",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_96",
+      "node_type": "expression",
+      "name": "App",
+      "text": "App",
+      "start_point": [
+        10,
+        39
+      ],
+      "end_point": [
+        10,
+        42
+      ],
+      "parent_id": "node_94",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_97",
+      "node_type": "expression",
+      "name": ">",
+      "text": ">",
+      "start_point": [
+        10,
+        42
+      ],
+      "end_point": [
+        10,
+        43
+      ],
+      "parent_id": "node_94",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ">",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_98",
+      "node_type": "expression",
+      "name": "argument_list",
+      "text": "(\"#app\")",
+      "start_point": [
+        10,
+        43
+      ],
+      "end_point": [
+        10,
+        51
+      ],
+      "parent_id": "node_85",
+      "children_ids": [
+        "node_99",
+        "node_100",
+        "node_105"
+      ],
+      "metadata": {
+        "tree_sitter_type": "argument_list",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_99",
+      "node_type": "expression",
+      "name": "(",
+      "text": "(",
+      "start_point": [
+        10,
+        43
+      ],
+      "end_point": [
+        10,
+        44
+      ],
+      "parent_id": "node_98",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "(",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_100",
+      "node_type": "expression",
+      "name": "argument",
+      "text": "\"#app\"",
+      "start_point": [
+        10,
+        44
+      ],
+      "end_point": [
+        10,
+        50
+      ],
+      "parent_id": "node_98",
+      "children_ids": [
+        "node_101"
+      ],
+      "metadata": {
+        "tree_sitter_type": "argument",
+        "has_children": true,
+        "child_count": 1
+      }
+    },
+    {
+      "id": "node_101",
+      "node_type": "expression",
+      "name": "string_literal",
+      "text": "\"#app\"",
+      "start_point": [
+        10,
+        44
+      ],
+      "end_point": [
+        10,
+        50
+      ],
+      "parent_id": "node_100",
+      "children_ids": [
+        "node_102",
+        "node_103",
+        "node_104"
+      ],
+      "metadata": {
+        "tree_sitter_type": "string_literal",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_102",
+      "node_type": "expression",
+      "name": "\"",
+      "text": "\"",
+      "start_point": [
+        10,
+        44
+      ],
+      "end_point": [
+        10,
+        45
+      ],
+      "parent_id": "node_101",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "\"",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_103",
+      "node_type": "expression",
+      "name": "string_literal_content",
+      "text": "#app",
+      "start_point": [
+        10,
+        45
+      ],
+      "end_point": [
+        10,
+        49
+      ],
+      "parent_id": "node_101",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "string_literal_content",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_104",
+      "node_type": "expression",
+      "name": "\"",
+      "text": "\"",
+      "start_point": [
+        10,
+        49
+      ],
+      "end_point": [
+        10,
+        50
+      ],
+      "parent_id": "node_101",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "\"",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_105",
+      "node_type": "expression",
+      "name": ")",
+      "text": ")",
+      "start_point": [
+        10,
+        50
+      ],
+      "end_point": [
+        10,
+        51
+      ],
+      "parent_id": "node_98",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ")",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_106",
+      "node_type": "expression",
+      "name": ";",
+      "text": ";",
+      "start_point": [
+        10,
+        51
+      ],
+      "end_point": [
+        10,
+        52
+      ],
+      "parent_id": "node_84",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ";",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_107",
+      "node_type": "statement",
+      "name": "expression_statement",
+      "text": "builder.RootComponents.Add<HeadOutlet>(\"head::after\");",
+      "start_point": [
+        11,
+        12
+      ],
+      "end_point": [
+        11,
+        66
+      ],
+      "parent_id": "node_64",
+      "children_ids": [
+        "node_108",
+        "node_129"
+      ],
+      "metadata": {
+        "tree_sitter_type": "expression_statement",
+        "has_children": true,
+        "child_count": 2
+      }
+    },
+    {
+      "id": "node_108",
+      "node_type": "method_call",
+      "name": "invocation_expression",
+      "text": "builder.RootComponents.Add<HeadOutlet>(\"head::after\")",
+      "start_point": [
+        11,
+        12
+      ],
+      "end_point": [
+        11,
+        65
+      ],
+      "parent_id": "node_107",
+      "children_ids": [
+        "node_109",
+        "node_121"
+      ],
+      "metadata": {
+        "tree_sitter_type": "invocation_expression",
+        "has_children": true,
+        "child_count": 2
+      }
+    },
+    {
+      "id": "node_109",
+      "node_type": "expression",
+      "name": "member_access_expression",
+      "text": "builder.RootComponents.Add<HeadOutlet>",
+      "start_point": [
+        11,
+        12
+      ],
+      "end_point": [
+        11,
+        50
+      ],
+      "parent_id": "node_108",
+      "children_ids": [
+        "node_110",
+        "node_114",
+        "node_115"
+      ],
+      "metadata": {
+        "tree_sitter_type": "member_access_expression",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_110",
+      "node_type": "expression",
+      "name": "member_access_expression",
+      "text": "builder.RootComponents",
+      "start_point": [
+        11,
+        12
+      ],
+      "end_point": [
+        11,
+        34
+      ],
+      "parent_id": "node_109",
+      "children_ids": [
+        "node_111",
+        "node_112",
+        "node_113"
+      ],
+      "metadata": {
+        "tree_sitter_type": "member_access_expression",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_111",
+      "node_type": "expression",
+      "name": "builder",
+      "text": "builder",
+      "start_point": [
+        11,
+        12
+      ],
+      "end_point": [
+        11,
+        19
+      ],
+      "parent_id": "node_110",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_112",
+      "node_type": "expression",
+      "name": ".",
+      "text": ".",
+      "start_point": [
+        11,
+        19
+      ],
+      "end_point": [
+        11,
+        20
+      ],
+      "parent_id": "node_110",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ".",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_113",
+      "node_type": "expression",
+      "name": "RootComponents",
+      "text": "RootComponents",
+      "start_point": [
+        11,
+        20
+      ],
+      "end_point": [
+        11,
+        34
+      ],
+      "parent_id": "node_110",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_114",
+      "node_type": "expression",
+      "name": ".",
+      "text": ".",
+      "start_point": [
+        11,
+        34
+      ],
+      "end_point": [
+        11,
+        35
+      ],
+      "parent_id": "node_109",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ".",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_115",
+      "node_type": "expression",
+      "name": "generic_name",
+      "text": "Add<HeadOutlet>",
+      "start_point": [
+        11,
+        35
+      ],
+      "end_point": [
+        11,
+        50
+      ],
+      "parent_id": "node_109",
+      "children_ids": [
+        "node_116",
+        "node_117"
+      ],
+      "metadata": {
+        "tree_sitter_type": "generic_name",
+        "has_children": true,
+        "child_count": 2
+      }
+    },
+    {
+      "id": "node_116",
+      "node_type": "expression",
+      "name": "Add",
+      "text": "Add",
+      "start_point": [
+        11,
+        35
+      ],
+      "end_point": [
+        11,
+        38
+      ],
+      "parent_id": "node_115",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_117",
+      "node_type": "expression",
+      "name": "type_argument_list",
+      "text": "<HeadOutlet>",
+      "start_point": [
+        11,
+        38
+      ],
+      "end_point": [
+        11,
+        50
+      ],
+      "parent_id": "node_115",
+      "children_ids": [
+        "node_118",
+        "node_119",
+        "node_120"
+      ],
+      "metadata": {
+        "tree_sitter_type": "type_argument_list",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_118",
+      "node_type": "expression",
+      "name": "<",
+      "text": "<",
+      "start_point": [
+        11,
+        38
+      ],
+      "end_point": [
+        11,
+        39
+      ],
+      "parent_id": "node_117",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "<",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_119",
+      "node_type": "expression",
+      "name": "HeadOutlet",
+      "text": "HeadOutlet",
+      "start_point": [
+        11,
+        39
+      ],
+      "end_point": [
+        11,
+        49
+      ],
+      "parent_id": "node_117",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_120",
+      "node_type": "expression",
+      "name": ">",
+      "text": ">",
+      "start_point": [
+        11,
+        49
+      ],
+      "end_point": [
+        11,
+        50
+      ],
+      "parent_id": "node_117",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ">",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_121",
+      "node_type": "expression",
+      "name": "argument_list",
+      "text": "(\"head::after\")",
+      "start_point": [
+        11,
+        50
+      ],
+      "end_point": [
+        11,
+        65
+      ],
+      "parent_id": "node_108",
+      "children_ids": [
+        "node_122",
+        "node_123",
+        "node_128"
+      ],
+      "metadata": {
+        "tree_sitter_type": "argument_list",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_122",
+      "node_type": "expression",
+      "name": "(",
+      "text": "(",
+      "start_point": [
+        11,
+        50
+      ],
+      "end_point": [
+        11,
+        51
+      ],
+      "parent_id": "node_121",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "(",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_123",
+      "node_type": "expression",
+      "name": "argument",
+      "text": "\"head::after\"",
+      "start_point": [
+        11,
+        51
+      ],
+      "end_point": [
+        11,
+        64
+      ],
+      "parent_id": "node_121",
+      "children_ids": [
+        "node_124"
+      ],
+      "metadata": {
+        "tree_sitter_type": "argument",
+        "has_children": true,
+        "child_count": 1
+      }
+    },
+    {
+      "id": "node_124",
+      "node_type": "expression",
+      "name": "string_literal",
+      "text": "\"head::after\"",
+      "start_point": [
+        11,
+        51
+      ],
+      "end_point": [
+        11,
+        64
+      ],
+      "parent_id": "node_123",
+      "children_ids": [
+        "node_125",
+        "node_126",
+        "node_127"
+      ],
+      "metadata": {
+        "tree_sitter_type": "string_literal",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_125",
+      "node_type": "expression",
+      "name": "\"",
+      "text": "\"",
+      "start_point": [
+        11,
+        51
+      ],
+      "end_point": [
+        11,
+        52
+      ],
+      "parent_id": "node_124",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "\"",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_126",
+      "node_type": "expression",
+      "name": "string_literal_content",
+      "text": "head::after",
+      "start_point": [
+        11,
+        52
+      ],
+      "end_point": [
+        11,
+        63
+      ],
+      "parent_id": "node_124",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "string_literal_content",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_127",
+      "node_type": "expression",
+      "name": "\"",
+      "text": "\"",
+      "start_point": [
+        11,
+        63
+      ],
+      "end_point": [
+        11,
+        64
+      ],
+      "parent_id": "node_124",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "\"",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_128",
+      "node_type": "expression",
+      "name": ")",
+      "text": ")",
+      "start_point": [
+        11,
+        64
+      ],
+      "end_point": [
+        11,
+        65
+      ],
+      "parent_id": "node_121",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ")",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_129",
+      "node_type": "expression",
+      "name": ";",
+      "text": ";",
+      "start_point": [
+        11,
+        65
+      ],
+      "end_point": [
+        11,
+        66
+      ],
+      "parent_id": "node_107",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ";",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_130",
+      "node_type": "statement",
+      "name": "expression_statement",
+      "text": "builder.Services.AddScoped(sp => new HttpClient { BaseAddress = new Uri(builder.HostEnvironment.BaseAddress) });",
+      "start_point": [
+        13,
+        12
+      ],
+      "end_point": [
+        13,
+        124
+      ],
+      "parent_id": "node_64",
+      "children_ids": [
+        "node_131",
+        "node_169"
+      ],
+      "metadata": {
+        "tree_sitter_type": "expression_statement",
+        "has_children": true,
+        "child_count": 2
+      }
+    },
+    {
+      "id": "node_131",
+      "node_type": "method_call",
+      "name": "invocation_expression",
+      "text": "builder.Services.AddScoped(sp => new HttpClient { BaseAddress = new Uri(builder.HostEnvironment.BaseAddress) })",
+      "start_point": [
+        13,
+        12
+      ],
+      "end_point": [
+        13,
+        123
+      ],
+      "parent_id": "node_130",
+      "children_ids": [
+        "node_132",
+        "node_139"
+      ],
+      "metadata": {
+        "tree_sitter_type": "invocation_expression",
+        "has_children": true,
+        "child_count": 2
+      }
+    },
+    {
+      "id": "node_132",
+      "node_type": "expression",
+      "name": "member_access_expression",
+      "text": "builder.Services.AddScoped",
+      "start_point": [
+        13,
+        12
+      ],
+      "end_point": [
+        13,
+        38
+      ],
+      "parent_id": "node_131",
+      "children_ids": [
+        "node_133",
+        "node_137",
+        "node_138"
+      ],
+      "metadata": {
+        "tree_sitter_type": "member_access_expression",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_133",
+      "node_type": "expression",
+      "name": "member_access_expression",
+      "text": "builder.Services",
+      "start_point": [
+        13,
+        12
+      ],
+      "end_point": [
+        13,
+        28
+      ],
+      "parent_id": "node_132",
+      "children_ids": [
+        "node_134",
+        "node_135",
+        "node_136"
+      ],
+      "metadata": {
+        "tree_sitter_type": "member_access_expression",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_134",
+      "node_type": "expression",
+      "name": "builder",
+      "text": "builder",
+      "start_point": [
+        13,
+        12
+      ],
+      "end_point": [
+        13,
+        19
+      ],
+      "parent_id": "node_133",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_135",
+      "node_type": "expression",
+      "name": ".",
+      "text": ".",
+      "start_point": [
+        13,
+        19
+      ],
+      "end_point": [
+        13,
+        20
+      ],
+      "parent_id": "node_133",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ".",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_136",
+      "node_type": "expression",
+      "name": "Services",
+      "text": "Services",
+      "start_point": [
+        13,
+        20
+      ],
+      "end_point": [
+        13,
+        28
+      ],
+      "parent_id": "node_133",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_137",
+      "node_type": "expression",
+      "name": ".",
+      "text": ".",
+      "start_point": [
+        13,
+        28
+      ],
+      "end_point": [
+        13,
+        29
+      ],
+      "parent_id": "node_132",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ".",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_138",
+      "node_type": "expression",
+      "name": "AddScoped",
+      "text": "AddScoped",
+      "start_point": [
+        13,
+        29
+      ],
+      "end_point": [
+        13,
+        38
+      ],
+      "parent_id": "node_132",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_139",
+      "node_type": "expression",
+      "name": "argument_list",
+      "text": "(sp => new HttpClient { BaseAddress = new Uri(builder.HostEnvironment.BaseAddress) })",
+      "start_point": [
+        13,
+        38
+      ],
+      "end_point": [
+        13,
+        123
+      ],
+      "parent_id": "node_131",
+      "children_ids": [
+        "node_140",
+        "node_141",
+        "node_168"
+      ],
+      "metadata": {
+        "tree_sitter_type": "argument_list",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_140",
+      "node_type": "expression",
+      "name": "(",
+      "text": "(",
+      "start_point": [
+        13,
+        38
+      ],
+      "end_point": [
+        13,
+        39
+      ],
+      "parent_id": "node_139",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "(",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_141",
+      "node_type": "expression",
+      "name": "argument",
+      "text": "sp => new HttpClient { BaseAddress = new Uri(builder.HostEnvironment.BaseAddress) }",
+      "start_point": [
+        13,
+        39
+      ],
+      "end_point": [
+        13,
+        122
+      ],
+      "parent_id": "node_139",
+      "children_ids": [
+        "node_142"
+      ],
+      "metadata": {
+        "tree_sitter_type": "argument",
+        "has_children": true,
+        "child_count": 1
+      }
+    },
+    {
+      "id": "node_142",
+      "node_type": "expression",
+      "name": "lambda_expression",
+      "text": "sp => new HttpClient { BaseAddress = new Uri(builder.HostEnvironment.BaseAddress) }",
+      "start_point": [
+        13,
+        39
+      ],
+      "end_point": [
+        13,
+        122
+      ],
+      "parent_id": "node_141",
+      "children_ids": [
+        "node_143",
+        "node_144",
+        "node_145"
+      ],
+      "metadata": {
+        "tree_sitter_type": "lambda_expression",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_143",
+      "node_type": "expression",
+      "name": "implicit_parameter",
+      "text": "sp",
+      "start_point": [
+        13,
+        39
+      ],
+      "end_point": [
+        13,
+        41
+      ],
+      "parent_id": "node_142",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "implicit_parameter",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_144",
+      "node_type": "expression",
+      "name": "=>",
+      "text": "=>",
+      "start_point": [
+        13,
+        42
+      ],
+      "end_point": [
+        13,
+        44
+      ],
+      "parent_id": "node_142",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "=>",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_145",
+      "node_type": "expression",
+      "name": "object_creation_expression",
+      "text": "new HttpClient { BaseAddress = new Uri(builder.HostEnvironment.BaseAddress) }",
+      "start_point": [
+        13,
+        45
+      ],
+      "end_point": [
+        13,
+        122
+      ],
+      "parent_id": "node_142",
+      "children_ids": [
+        "node_146",
+        "node_147",
+        "node_148"
+      ],
+      "metadata": {
+        "tree_sitter_type": "object_creation_expression",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_146",
+      "node_type": "expression",
+      "name": "new",
+      "text": "new",
+      "start_point": [
+        13,
+        45
+      ],
+      "end_point": [
+        13,
+        48
+      ],
+      "parent_id": "node_145",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "new",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_147",
+      "node_type": "expression",
+      "name": "HttpClient",
+      "text": "HttpClient",
+      "start_point": [
+        13,
+        49
+      ],
+      "end_point": [
+        13,
+        59
+      ],
+      "parent_id": "node_145",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_148",
+      "node_type": "expression",
+      "name": "initializer_expression",
+      "text": "{ BaseAddress = new Uri(builder.HostEnvironment.BaseAddress) }",
+      "start_point": [
+        13,
+        60
+      ],
+      "end_point": [
+        13,
+        122
+      ],
+      "parent_id": "node_145",
+      "children_ids": [
+        "node_149",
+        "node_150",
+        "node_167"
+      ],
+      "metadata": {
+        "tree_sitter_type": "initializer_expression",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_149",
+      "node_type": "expression",
+      "name": "{",
+      "text": "{",
+      "start_point": [
+        13,
+        60
+      ],
+      "end_point": [
+        13,
+        61
+      ],
+      "parent_id": "node_148",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "{",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_150",
+      "node_type": "statement",
+      "name": "assignment_expression",
+      "text": "BaseAddress = new Uri(builder.HostEnvironment.BaseAddress)",
+      "start_point": [
+        13,
+        62
+      ],
+      "end_point": [
+        13,
+        120
+      ],
+      "parent_id": "node_148",
+      "children_ids": [
+        "node_151",
+        "node_152",
+        "node_153"
+      ],
+      "metadata": {
+        "tree_sitter_type": "assignment_expression",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_151",
+      "node_type": "expression",
+      "name": "BaseAddress",
+      "text": "BaseAddress",
+      "start_point": [
+        13,
+        62
+      ],
+      "end_point": [
+        13,
+        73
+      ],
+      "parent_id": "node_150",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_152",
+      "node_type": "expression",
+      "name": "=",
+      "text": "=",
+      "start_point": [
+        13,
+        74
+      ],
+      "end_point": [
+        13,
+        75
+      ],
+      "parent_id": "node_150",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "=",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_153",
+      "node_type": "expression",
+      "name": "object_creation_expression",
+      "text": "new Uri(builder.HostEnvironment.BaseAddress)",
+      "start_point": [
+        13,
+        76
+      ],
+      "end_point": [
+        13,
+        120
+      ],
+      "parent_id": "node_150",
+      "children_ids": [
+        "node_154",
+        "node_155",
+        "node_156"
+      ],
+      "metadata": {
+        "tree_sitter_type": "object_creation_expression",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_154",
+      "node_type": "expression",
+      "name": "new",
+      "text": "new",
+      "start_point": [
+        13,
+        76
+      ],
+      "end_point": [
+        13,
+        79
+      ],
+      "parent_id": "node_153",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "new",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_155",
+      "node_type": "expression",
+      "name": "Uri",
+      "text": "Uri",
+      "start_point": [
+        13,
+        80
+      ],
+      "end_point": [
+        13,
+        83
+      ],
+      "parent_id": "node_153",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_156",
+      "node_type": "expression",
+      "name": "argument_list",
+      "text": "(builder.HostEnvironment.BaseAddress)",
+      "start_point": [
+        13,
+        83
+      ],
+      "end_point": [
+        13,
+        120
+      ],
+      "parent_id": "node_153",
+      "children_ids": [
+        "node_157",
+        "node_158",
+        "node_166"
+      ],
+      "metadata": {
+        "tree_sitter_type": "argument_list",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_157",
+      "node_type": "expression",
+      "name": "(",
+      "text": "(",
+      "start_point": [
+        13,
+        83
+      ],
+      "end_point": [
+        13,
+        84
+      ],
+      "parent_id": "node_156",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "(",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_158",
+      "node_type": "expression",
+      "name": "argument",
+      "text": "builder.HostEnvironment.BaseAddress",
+      "start_point": [
+        13,
+        84
+      ],
+      "end_point": [
+        13,
+        119
+      ],
+      "parent_id": "node_156",
+      "children_ids": [
+        "node_159"
+      ],
+      "metadata": {
+        "tree_sitter_type": "argument",
+        "has_children": true,
+        "child_count": 1
+      }
+    },
+    {
+      "id": "node_159",
+      "node_type": "expression",
+      "name": "member_access_expression",
+      "text": "builder.HostEnvironment.BaseAddress",
+      "start_point": [
+        13,
+        84
+      ],
+      "end_point": [
+        13,
+        119
+      ],
+      "parent_id": "node_158",
+      "children_ids": [
+        "node_160",
+        "node_164",
+        "node_165"
+      ],
+      "metadata": {
+        "tree_sitter_type": "member_access_expression",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_160",
+      "node_type": "expression",
+      "name": "member_access_expression",
+      "text": "builder.HostEnvironment",
+      "start_point": [
+        13,
+        84
+      ],
+      "end_point": [
+        13,
+        107
+      ],
+      "parent_id": "node_159",
+      "children_ids": [
+        "node_161",
+        "node_162",
+        "node_163"
+      ],
+      "metadata": {
+        "tree_sitter_type": "member_access_expression",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_161",
+      "node_type": "expression",
+      "name": "builder",
+      "text": "builder",
+      "start_point": [
+        13,
+        84
+      ],
+      "end_point": [
+        13,
+        91
+      ],
+      "parent_id": "node_160",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_162",
+      "node_type": "expression",
+      "name": ".",
+      "text": ".",
+      "start_point": [
+        13,
+        91
+      ],
+      "end_point": [
+        13,
+        92
+      ],
+      "parent_id": "node_160",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ".",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_163",
+      "node_type": "expression",
+      "name": "HostEnvironment",
+      "text": "HostEnvironment",
+      "start_point": [
+        13,
+        92
+      ],
+      "end_point": [
+        13,
+        107
+      ],
+      "parent_id": "node_160",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_164",
+      "node_type": "expression",
+      "name": ".",
+      "text": ".",
+      "start_point": [
+        13,
+        107
+      ],
+      "end_point": [
+        13,
+        108
+      ],
+      "parent_id": "node_159",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ".",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_165",
+      "node_type": "expression",
+      "name": "BaseAddress",
+      "text": "BaseAddress",
+      "start_point": [
+        13,
+        108
+      ],
+      "end_point": [
+        13,
+        119
+      ],
+      "parent_id": "node_159",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_166",
+      "node_type": "expression",
+      "name": ")",
+      "text": ")",
+      "start_point": [
+        13,
+        119
+      ],
+      "end_point": [
+        13,
+        120
+      ],
+      "parent_id": "node_156",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ")",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_167",
+      "node_type": "expression",
+      "name": "}",
+      "text": "}",
+      "start_point": [
+        13,
+        121
+      ],
+      "end_point": [
+        13,
+        122
+      ],
+      "parent_id": "node_148",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "}",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_168",
+      "node_type": "expression",
+      "name": ")",
+      "text": ")",
+      "start_point": [
+        13,
+        122
+      ],
+      "end_point": [
+        13,
+        123
+      ],
+      "parent_id": "node_139",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ")",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_169",
+      "node_type": "expression",
+      "name": ";",
+      "text": ";",
+      "start_point": [
+        13,
+        123
+      ],
+      "end_point": [
+        13,
+        124
+      ],
+      "parent_id": "node_130",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ";",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_170",
+      "node_type": "statement",
+      "name": "expression_statement",
+      "text": "await builder.Build().RunAsync();",
+      "start_point": [
+        15,
+        12
+      ],
+      "end_point": [
+        15,
+        45
+      ],
+      "parent_id": "node_64",
+      "children_ids": [
+        "node_171",
+        "node_188"
+      ],
+      "metadata": {
+        "tree_sitter_type": "expression_statement",
+        "has_children": true,
+        "child_count": 2
+      }
+    },
+    {
+      "id": "node_171",
+      "node_type": "expression",
+      "name": "await_expression",
+      "text": "await builder.Build().RunAsync()",
+      "start_point": [
+        15,
+        12
+      ],
+      "end_point": [
+        15,
+        44
+      ],
+      "parent_id": "node_170",
+      "children_ids": [
+        "node_172",
+        "node_173"
+      ],
+      "metadata": {
+        "tree_sitter_type": "await_expression",
+        "has_children": true,
+        "child_count": 2
+      }
+    },
+    {
+      "id": "node_172",
+      "node_type": "expression",
+      "name": "await",
+      "text": "await",
+      "start_point": [
+        15,
+        12
+      ],
+      "end_point": [
+        15,
+        17
+      ],
+      "parent_id": "node_171",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "await",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_173",
+      "node_type": "method_call",
+      "name": "invocation_expression",
+      "text": "builder.Build().RunAsync()",
+      "start_point": [
+        15,
+        18
+      ],
+      "end_point": [
+        15,
+        44
+      ],
+      "parent_id": "node_171",
+      "children_ids": [
+        "node_174",
+        "node_185"
+      ],
+      "metadata": {
+        "tree_sitter_type": "invocation_expression",
+        "has_children": true,
+        "child_count": 2
+      }
+    },
+    {
+      "id": "node_174",
+      "node_type": "expression",
+      "name": "member_access_expression",
+      "text": "builder.Build().RunAsync",
+      "start_point": [
+        15,
+        18
+      ],
+      "end_point": [
+        15,
+        42
+      ],
+      "parent_id": "node_173",
+      "children_ids": [
+        "node_175",
+        "node_183",
+        "node_184"
+      ],
+      "metadata": {
+        "tree_sitter_type": "member_access_expression",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_175",
+      "node_type": "method_call",
+      "name": "invocation_expression",
+      "text": "builder.Build()",
+      "start_point": [
+        15,
+        18
+      ],
+      "end_point": [
+        15,
+        33
+      ],
+      "parent_id": "node_174",
+      "children_ids": [
+        "node_176",
+        "node_180"
+      ],
+      "metadata": {
+        "tree_sitter_type": "invocation_expression",
+        "has_children": true,
+        "child_count": 2
+      }
+    },
+    {
+      "id": "node_176",
+      "node_type": "expression",
+      "name": "member_access_expression",
+      "text": "builder.Build",
+      "start_point": [
+        15,
+        18
+      ],
+      "end_point": [
+        15,
+        31
+      ],
+      "parent_id": "node_175",
+      "children_ids": [
+        "node_177",
+        "node_178",
+        "node_179"
+      ],
+      "metadata": {
+        "tree_sitter_type": "member_access_expression",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_177",
+      "node_type": "expression",
+      "name": "builder",
+      "text": "builder",
+      "start_point": [
+        15,
+        18
+      ],
+      "end_point": [
+        15,
+        25
+      ],
+      "parent_id": "node_176",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_178",
+      "node_type": "expression",
+      "name": ".",
+      "text": ".",
+      "start_point": [
+        15,
+        25
+      ],
+      "end_point": [
+        15,
+        26
+      ],
+      "parent_id": "node_176",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ".",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_179",
+      "node_type": "expression",
+      "name": "Build",
+      "text": "Build",
+      "start_point": [
+        15,
+        26
+      ],
+      "end_point": [
+        15,
+        31
+      ],
+      "parent_id": "node_176",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_180",
+      "node_type": "expression",
+      "name": "argument_list",
+      "text": "()",
+      "start_point": [
+        15,
+        31
+      ],
+      "end_point": [
+        15,
+        33
+      ],
+      "parent_id": "node_175",
+      "children_ids": [
+        "node_181",
+        "node_182"
+      ],
+      "metadata": {
+        "tree_sitter_type": "argument_list",
+        "has_children": true,
+        "child_count": 2
+      }
+    },
+    {
+      "id": "node_181",
+      "node_type": "expression",
+      "name": "(",
+      "text": "(",
+      "start_point": [
+        15,
+        31
+      ],
+      "end_point": [
+        15,
+        32
+      ],
+      "parent_id": "node_180",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "(",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_182",
+      "node_type": "expression",
+      "name": ")",
+      "text": ")",
+      "start_point": [
+        15,
+        32
+      ],
+      "end_point": [
+        15,
+        33
+      ],
+      "parent_id": "node_180",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ")",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_183",
+      "node_type": "expression",
+      "name": ".",
+      "text": ".",
+      "start_point": [
+        15,
+        33
+      ],
+      "end_point": [
+        15,
+        34
+      ],
+      "parent_id": "node_174",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ".",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_184",
+      "node_type": "expression",
+      "name": "RunAsync",
+      "text": "RunAsync",
+      "start_point": [
+        15,
+        34
+      ],
+      "end_point": [
+        15,
+        42
+      ],
+      "parent_id": "node_174",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_185",
+      "node_type": "expression",
+      "name": "argument_list",
+      "text": "()",
+      "start_point": [
+        15,
+        42
+      ],
+      "end_point": [
+        15,
+        44
+      ],
+      "parent_id": "node_173",
+      "children_ids": [
+        "node_186",
+        "node_187"
+      ],
+      "metadata": {
+        "tree_sitter_type": "argument_list",
+        "has_children": true,
+        "child_count": 2
+      }
+    },
+    {
+      "id": "node_186",
+      "node_type": "expression",
+      "name": "(",
+      "text": "(",
+      "start_point": [
+        15,
+        42
+      ],
+      "end_point": [
+        15,
+        43
+      ],
+      "parent_id": "node_185",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "(",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_187",
+      "node_type": "expression",
+      "name": ")",
+      "text": ")",
+      "start_point": [
+        15,
+        43
+      ],
+      "end_point": [
+        15,
+        44
+      ],
+      "parent_id": "node_185",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ")",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_188",
+      "node_type": "expression",
+      "name": ";",
+      "text": ";",
+      "start_point": [
+        15,
+        44
+      ],
+      "end_point": [
+        15,
+        45
+      ],
+      "parent_id": "node_170",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ";",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_189",
+      "node_type": "expression",
+      "name": "}",
+      "text": "}",
+      "start_point": [
+        16,
+        8
+      ],
+      "end_point": [
+        16,
+        9
+      ],
+      "parent_id": "node_64",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "}",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_190",
+      "node_type": "expression",
+      "name": "}",
+      "text": "}",
+      "start_point": [
+        17,
+        4
+      ],
+      "end_point": [
+        17,
+        5
+      ],
+      "parent_id": "node_43",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "}",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_191",
+      "node_type": "expression",
+      "name": "}",
+      "text": "}",
+      "start_point": [
+        18,
+        0
+      ],
+      "end_point": [
+        18,
+        1
+      ],
+      "parent_id": "node_36",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "}",
+        "has_children": false,
+        "child_count": 0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "node_0",
+      "target": "node_1",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_0",
+      "target": "node_14",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_0",
+      "target": "node_30",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_1",
+      "target": "node_2",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_1",
+      "target": "node_3",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_1",
+      "target": "node_13",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_3",
+      "target": "node_4",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_3",
+      "target": "node_11",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_3",
+      "target": "node_12",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_4",
+      "target": "node_5",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_4",
+      "target": "node_9",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_4",
+      "target": "node_10",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_5",
+      "target": "node_6",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_5",
+      "target": "node_7",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_5",
+      "target": "node_8",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_14",
+      "target": "node_15",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_14",
+      "target": "node_16",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_14",
+      "target": "node_29",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_16",
+      "target": "node_17",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_16",
+      "target": "node_27",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_16",
+      "target": "node_28",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_17",
+      "target": "node_18",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_17",
+      "target": "node_25",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_17",
+      "target": "node_26",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_18",
+      "target": "node_19",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_18",
+      "target": "node_23",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_18",
+      "target": "node_24",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_19",
+      "target": "node_20",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_19",
+      "target": "node_21",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_19",
+      "target": "node_22",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_30",
+      "target": "node_31",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_30",
+      "target": "node_32",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_30",
+      "target": "node_36",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_32",
+      "target": "node_33",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_32",
+      "target": "node_34",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_32",
+      "target": "node_35",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_36",
+      "target": "node_37",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_36",
+      "target": "node_38",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_36",
+      "target": "node_191",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_38",
+      "target": "node_39",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_38",
+      "target": "node_41",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_38",
+      "target": "node_42",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_38",
+      "target": "node_43",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_39",
+      "target": "node_40",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_43",
+      "target": "node_44",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_43",
+      "target": "node_45",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_43",
+      "target": "node_190",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_45",
+      "target": "node_46",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_45",
+      "target": "node_48",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_45",
+      "target": "node_50",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_45",
+      "target": "node_52",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_45",
+      "target": "node_53",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_45",
+      "target": "node_54",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_45",
+      "target": "node_64",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_46",
+      "target": "node_47",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_48",
+      "target": "node_49",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_50",
+      "target": "node_51",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_54",
+      "target": "node_55",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_54",
+      "target": "node_56",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_54",
+      "target": "node_63",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_56",
+      "target": "node_57",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_56",
+      "target": "node_62",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_57",
+      "target": "node_58",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_57",
+      "target": "node_59",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_59",
+      "target": "node_60",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_59",
+      "target": "node_61",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_64",
+      "target": "node_65",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_64",
+      "target": "node_66",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_64",
+      "target": "node_84",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_64",
+      "target": "node_107",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_64",
+      "target": "node_130",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_64",
+      "target": "node_170",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_64",
+      "target": "node_189",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_66",
+      "target": "node_67",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_66",
+      "target": "node_83",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_67",
+      "target": "node_68",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_67",
+      "target": "node_70",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_68",
+      "target": "node_69",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_70",
+      "target": "node_71",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_70",
+      "target": "node_72",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_70",
+      "target": "node_73",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_73",
+      "target": "node_74",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_73",
+      "target": "node_78",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_74",
+      "target": "node_75",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_74",
+      "target": "node_76",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_74",
+      "target": "node_77",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_78",
+      "target": "node_79",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_78",
+      "target": "node_80",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_78",
+      "target": "node_82",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_80",
+      "target": "node_81",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_84",
+      "target": "node_85",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_84",
+      "target": "node_106",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_85",
+      "target": "node_86",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_85",
+      "target": "node_98",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_86",
+      "target": "node_87",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_86",
+      "target": "node_91",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_86",
+      "target": "node_92",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_87",
+      "target": "node_88",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_87",
+      "target": "node_89",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_87",
+      "target": "node_90",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_92",
+      "target": "node_93",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_92",
+      "target": "node_94",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_94",
+      "target": "node_95",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_94",
+      "target": "node_96",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_94",
+      "target": "node_97",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_98",
+      "target": "node_99",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_98",
+      "target": "node_100",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_98",
+      "target": "node_105",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_100",
+      "target": "node_101",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_101",
+      "target": "node_102",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_101",
+      "target": "node_103",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_101",
+      "target": "node_104",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_107",
+      "target": "node_108",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_107",
+      "target": "node_129",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_108",
+      "target": "node_109",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_108",
+      "target": "node_121",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_109",
+      "target": "node_110",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_109",
+      "target": "node_114",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_109",
+      "target": "node_115",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_110",
+      "target": "node_111",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_110",
+      "target": "node_112",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_110",
+      "target": "node_113",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_115",
+      "target": "node_116",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_115",
+      "target": "node_117",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_117",
+      "target": "node_118",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_117",
+      "target": "node_119",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_117",
+      "target": "node_120",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_121",
+      "target": "node_122",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_121",
+      "target": "node_123",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_121",
+      "target": "node_128",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_123",
+      "target": "node_124",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_124",
+      "target": "node_125",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_124",
+      "target": "node_126",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_124",
+      "target": "node_127",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_130",
+      "target": "node_131",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_130",
+      "target": "node_169",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_131",
+      "target": "node_132",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_131",
+      "target": "node_139",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_132",
+      "target": "node_133",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_132",
+      "target": "node_137",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_132",
+      "target": "node_138",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_133",
+      "target": "node_134",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_133",
+      "target": "node_135",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_133",
+      "target": "node_136",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_139",
+      "target": "node_140",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_139",
+      "target": "node_141",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_139",
+      "target": "node_168",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_141",
+      "target": "node_142",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_142",
+      "target": "node_143",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_142",
+      "target": "node_144",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_142",
+      "target": "node_145",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_145",
+      "target": "node_146",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_145",
+      "target": "node_147",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_145",
+      "target": "node_148",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_148",
+      "target": "node_149",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_148",
+      "target": "node_150",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_148",
+      "target": "node_167",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_150",
+      "target": "node_151",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_150",
+      "target": "node_152",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_150",
+      "target": "node_153",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_153",
+      "target": "node_154",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_153",
+      "target": "node_155",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_153",
+      "target": "node_156",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_156",
+      "target": "node_157",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_156",
+      "target": "node_158",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_156",
+      "target": "node_166",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_158",
+      "target": "node_159",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_159",
+      "target": "node_160",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_159",
+      "target": "node_164",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_159",
+      "target": "node_165",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_160",
+      "target": "node_161",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_160",
+      "target": "node_162",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_160",
+      "target": "node_163",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_170",
+      "target": "node_171",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_170",
+      "target": "node_188",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_171",
+      "target": "node_172",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_171",
+      "target": "node_173",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_173",
+      "target": "node_174",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_173",
+      "target": "node_185",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_174",
+      "target": "node_175",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_174",
+      "target": "node_183",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_174",
+      "target": "node_184",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_175",
+      "target": "node_176",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_175",
+      "target": "node_180",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_176",
+      "target": "node_177",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_176",
+      "target": "node_178",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_176",
+      "target": "node_179",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_180",
+      "target": "node_181",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_180",
+      "target": "node_182",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_185",
+      "target": "node_186",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_185",
+      "target": "node_187",
+      "relationship": "parent_child"
+    }
+  ]
+}

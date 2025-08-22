@@ -1,0 +1,15 @@
+{
+  "routes": [],
+  "models": [],
+  "actions": [],
+  "controllers": [],
+  "services": [],
+  "configuration": {},
+  "dependencies": {
+    "Program": []
+  },
+  "middleware_pipeline": [],
+  "authentication_schemes": [],
+  "api_versioning": {},
+  "swagger_config": {}
+}

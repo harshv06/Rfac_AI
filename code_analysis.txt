@@ -1,0 +1,303 @@
+=== Code Structure Analysis ===
+
+
+EXPRESSIONS:
+  - compilation_unit (node_0)
+  - using (node_2)
+  - System (node_3)
+  - ; (node_4)
+  - namespace (node_6)
+  - MyNamespace (node_7)
+  - declaration_list (node_8)
+  - { (node_9)
+  - modifier (node_11)
+  - public (node_12)
+  - class (node_13)
+  - Calculator (node_14)
+  - declaration_list (node_15)
+  - { (node_16)
+  - modifier (node_18)
+  - private (node_19)
+  - predefined_type (node_21)
+  - variable_declarator (node_22)
+  - result (node_23)
+  - ; (node_24)
+  - modifier (node_26)
+  - public (node_27)
+  - predefined_type (node_28)
+  - Add (node_29)
+  - parameter_list (node_30)
+  - ( (node_31)
+  - predefined_type (node_33)
+  - a (node_34)
+  - , (node_35)
+  - predefined_type (node_37)
+  - b (node_38)
+  - ) (node_39)
+  - block (node_40)
+  - { (node_41)
+  - result (node_44)
+  - = (node_45)
+  - binary_expression (node_46)
+  - a (node_47)
+  - + (node_48)
+  - b (node_49)
+  - ; (node_50)
+  - return (node_52)
+  - result (node_53)
+  - ; (node_54)
+  - } (node_55)
+  - modifier (node_57)
+  - public (node_58)
+  - predefined_type (node_59)
+  - Multiply (node_60)
+  - parameter_list (node_61)
+  - ( (node_62)
+  - predefined_type (node_64)
+  - x (node_65)
+  - , (node_66)
+  - predefined_type (node_68)
+  - y (node_69)
+  - ) (node_70)
+  - block (node_71)
+  - { (node_72)
+  - local_declaration_statement (node_73)
+  - predefined_type (node_75)
+  - variable_declarator (node_76)
+  - temp (node_77)
+  - = (node_78)
+  - Add (node_80)
+  - argument_list (node_81)
+  - ( (node_82)
+  - argument (node_83)
+  - x (node_84)
+  - , (node_85)
+  - argument (node_86)
+  - integer_literal (node_87)
+  - ) (node_88)
+  - ; (node_89)
+  - for (node_91)
+  - ( (node_92)
+  - predefined_type (node_94)
+  - variable_declarator (node_95)
+  - i (node_96)
+  - = (node_97)
+  - integer_literal (node_98)
+  - ; (node_99)
+  - binary_expression (node_100)
+  - i (node_101)
+  - < (node_102)
+  - y (node_103)
+  - ; (node_104)
+  - postfix_unary_expression (node_105)
+  - i (node_106)
+  - ++ (node_107)
+  - ) (node_108)
+  - block (node_109)
+  - { (node_110)
+  - temp (node_113)
+  - = (node_114)
+  - Add (node_116)
+  - argument_list (node_117)
+  - ( (node_118)
+  - argument (node_119)
+  - temp (node_120)
+  - , (node_121)
+  - argument (node_122)
+  - x (node_123)
+  - ) (node_124)
+  - ; (node_125)
+  - } (node_126)
+  - return (node_128)
+  - temp (node_129)
+  - ; (node_130)
+  - } (node_131)
+  - } (node_132)
+  - } (node_133)
+
+USINGS:
+  - using_directive (node_1)
+
+NAMESPACES:
+  - namespace_declaration (node_5)
+
+CLASSS:
+  - Calculator (node_10)
+    modifiers: ['public']
+    base_classes: []
+
+FIELDS:
+  - field_declaration (node_17)
+
+VARIABLES:
+  - result (node_20)
+  - temp (node_74)
+  - i (node_93)
+
+METHODS:
+  - Add (node_25)
+    modifiers: ['public']
+    return_type: int
+    parameters: [{'type': 'int', 'name': 'a'}, {'type': 'int', 'name': 'b'}]
+  - Multiply (node_56)
+    modifiers: ['public']
+    return_type: int
+    parameters: [{'type': 'int', 'name': 'x'}, {'type': 'int', 'name': 'y'}]
+
+PARAMETERS:
+  - parameter (node_32)
+  - parameter (node_36)
+  - parameter (node_63)
+  - parameter (node_67)
+
+STATEMENTS:
+  - expression_statement (node_42)
+  - assignment_expression (node_43)
+  - return_statement (node_51)
+  - expression_statement (node_111)
+  - assignment_expression (node_112)
+  - return_statement (node_127)
+
+METHOD_CALLS:
+  - invocation_expression (node_79)
+  - invocation_expression (node_115)
+
+LOOPS:
+  - for_statement (node_90)
+
+RELATIONSHIPS:
+  compilation_unit parent_child using_directive
+  compilation_unit parent_child namespace_declaration
+  using_directive parent_child using
+  using_directive parent_child System
+  using_directive parent_child ;
+  namespace_declaration parent_child namespace
+  namespace_declaration parent_child MyNamespace
+  namespace_declaration parent_child declaration_list
+  declaration_list parent_child {
+  declaration_list parent_child Calculator
+  declaration_list parent_child }
+  Calculator parent_child modifier
+  Calculator parent_child class
+  Calculator parent_child Calculator
+  Calculator parent_child declaration_list
+  modifier parent_child public
+  declaration_list parent_child {
+  declaration_list parent_child field_declaration
+  declaration_list parent_child Add
+  declaration_list parent_child Multiply
+  declaration_list parent_child }
+  field_declaration parent_child modifier
+  field_declaration parent_child result
+  field_declaration parent_child ;
+  modifier parent_child private
+  result parent_child predefined_type
+  result parent_child variable_declarator
+  variable_declarator parent_child result
+  Add parent_child modifier
+  Add parent_child predefined_type
+  Add parent_child Add
+  Add parent_child parameter_list
+  Add parent_child block
+  modifier parent_child public
+  parameter_list parent_child (
+  parameter_list parent_child parameter
+  parameter_list parent_child ,
+  parameter_list parent_child parameter
+  parameter_list parent_child )
+  parameter parent_child predefined_type
+  parameter parent_child a
+  parameter parent_child predefined_type
+  parameter parent_child b
+  block parent_child {
+  block parent_child expression_statement
+  block parent_child return_statement
+  block parent_child }
+  expression_statement parent_child assignment_expression
+  expression_statement parent_child ;
+  assignment_expression parent_child result
+  assignment_expression parent_child =
+  assignment_expression parent_child binary_expression
+  binary_expression parent_child a
+  binary_expression parent_child +
+  binary_expression parent_child b
+  return_statement parent_child return
+  return_statement parent_child result
+  return_statement parent_child ;
+  Multiply parent_child modifier
+  Multiply parent_child predefined_type
+  Multiply parent_child Multiply
+  Multiply parent_child parameter_list
+  Multiply parent_child block
+  modifier parent_child public
+  parameter_list parent_child (
+  parameter_list parent_child parameter
+  parameter_list parent_child ,
+  parameter_list parent_child parameter
+  parameter_list parent_child )
+  parameter parent_child predefined_type
+  parameter parent_child x
+  parameter parent_child predefined_type
+  parameter parent_child y
+  block parent_child {
+  block parent_child local_declaration_statement
+  block parent_child for_statement
+  block parent_child return_statement
+  block parent_child }
+  local_declaration_statement parent_child temp
+  local_declaration_statement parent_child ;
+  temp parent_child predefined_type
+  temp parent_child variable_declarator
+  variable_declarator parent_child temp
+  variable_declarator parent_child =
+  variable_declarator parent_child invocation_expression
+  invocation_expression parent_child Add
+  invocation_expression parent_child argument_list
+  invocation_expression calls Add
+  argument_list parent_child (
+  argument_list parent_child argument
+  argument_list parent_child ,
+  argument_list parent_child argument
+  argument_list parent_child )
+  argument parent_child x
+  argument parent_child integer_literal
+  for_statement parent_child for
+  for_statement parent_child (
+  for_statement parent_child i
+  for_statement parent_child ;
+  for_statement parent_child binary_expression
+  for_statement parent_child ;
+  for_statement parent_child postfix_unary_expression
+  for_statement parent_child )
+  for_statement parent_child block
+  i parent_child predefined_type
+  i parent_child variable_declarator
+  variable_declarator parent_child i
+  variable_declarator parent_child =
+  variable_declarator parent_child integer_literal
+  binary_expression parent_child i
+  binary_expression parent_child <
+  binary_expression parent_child y
+  postfix_unary_expression parent_child i
+  postfix_unary_expression parent_child ++
+  block parent_child {
+  block parent_child expression_statement
+  block parent_child }
+  expression_statement parent_child assignment_expression
+  expression_statement parent_child ;
+  assignment_expression parent_child temp
+  assignment_expression parent_child =
+  assignment_expression parent_child invocation_expression
+  invocation_expression parent_child Add
+  invocation_expression parent_child argument_list
+  invocation_expression calls Add
+  argument_list parent_child (
+  argument_list parent_child argument
+  argument_list parent_child ,
+  argument_list parent_child argument
+  argument_list parent_child )
+  argument parent_child temp
+  argument parent_child x
+  return_statement parent_child return
+  return_statement parent_child temp
+  return_statement parent_child ;

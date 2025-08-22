@@ -1,0 +1,24 @@
+{
+  "routes": [],
+  "models": [],
+  "actions": [],
+  "controllers": [
+    {
+      "name": "HomeController",
+      "namespace": "MermaidDotNet.MVCWeb.Controllers",
+      "base_controller": "Controller",
+      "attributes": [],
+      "route_prefix": "api/home",
+      "actions": []
+    }
+  ],
+  "services": [],
+  "configuration": {},
+  "dependencies": {
+    "HomeController": []
+  },
+  "middleware_pipeline": [],
+  "authentication_schemes": [],
+  "api_versioning": {},
+  "swagger_config": {}
+}

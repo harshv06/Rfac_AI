@@ -1,0 +1,49 @@
+=== Consolidated Semantic Analysis Summary ===
+
+REPOSITORY OVERVIEW:
+  Total Files: 16
+  Total Classes: 14
+  Total Methods: 62
+  Namespaces: 5
+
+NAMESPACES:
+  - MermaidDotNet.MVCWeb.Models
+  - rmaidDotNet.Models
+{
+  - MermaidDotNet.MVCWeb.Controllers
+  - MermaidDotNet.MVCWeb
+  - MermaidDotNet.BlazorApp
+
+FILE BREAKDOWN:
+  src/MermaidDotNet.Tests/LinkTypeTests.cs
+    Classes: 1, Methods: 6
+  src/MermaidDotNet.Tests/AdvancedFeaturesTests.cs
+    Classes: 1, Methods: 4
+  src/MermaidDotNet.Tests/FlowchartTests.cs
+    Classes: 1, Methods: 9
+  src/MermaidDotNet.Tests/FlowchartCalculationTests.cs
+    Classes: 1, Methods: 19
+  src/MermaidDotNet.Tests/Usings.cs
+    Classes: 0, Methods: 0
+  src/MermaidDotNet.Tests/NodeShapeTests.cs
+    Classes: 1, Methods: 4
+  src/MermaidDotNet.Tests/ComprehensiveFeatureTests.cs
+    Classes: 1, Methods: 1
+  src/MermaidDotNet.BlazorApp/Program.cs [Web API]
+    Classes: 1, Methods: 1
+  src/MermaidDotNet/Flowchart.cs
+    Classes: 1, Methods: 7
+  src/MermaidDotNet/GlobalSuppressions.cs
+    Classes: 0, Methods: 0
+  src/MermaidDotNet.MVCWeb/Program.cs [Web API]
+    Classes: 1, Methods: 1
+  src/MermaidDotNet.MVCWeb/Models/ErrorViewModel.cs
+    Classes: 1, Methods: 0
+  src/MermaidDotNet.MVCWeb/Controllers/HomeController.cs [Web API]
+    Classes: 1, Methods: 4
+  src/MermaidDotNet/Models/Link.cs
+    Classes: 1, Methods: 1
+  src/MermaidDotNet/Models/Node.cs
+    Classes: 1, Methods: 3
+  src/MermaidDotNet/Models/SubGraph.cs
+    Classes: 1, Methods: 2

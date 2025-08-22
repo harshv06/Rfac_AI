@@ -1,0 +1,410 @@
+{
+  "nodes": [
+    {
+      "id": "node_0",
+      "node_type": "expression",
+      "name": "compilation_unit",
+      "text": "global using Microsoft.VisualStudio.TestTools.UnitTesting;",
+      "start_point": [
+        0,
+        0
+      ],
+      "end_point": [
+        0,
+        58
+      ],
+      "parent_id": null,
+      "children_ids": [
+        "node_1"
+      ],
+      "metadata": {
+        "tree_sitter_type": "compilation_unit",
+        "has_children": true,
+        "child_count": 1
+      }
+    },
+    {
+      "id": "node_1",
+      "node_type": "using",
+      "name": "using_directive",
+      "text": "global using Microsoft.VisualStudio.TestTools.UnitTesting;",
+      "start_point": [
+        0,
+        0
+      ],
+      "end_point": [
+        0,
+        58
+      ],
+      "parent_id": "node_0",
+      "children_ids": [
+        "node_2",
+        "node_3",
+        "node_4",
+        "node_14"
+      ],
+      "metadata": {
+        "tree_sitter_type": "using_directive",
+        "has_children": true,
+        "child_count": 4
+      }
+    },
+    {
+      "id": "node_2",
+      "node_type": "expression",
+      "name": "global",
+      "text": "global",
+      "start_point": [
+        0,
+        0
+      ],
+      "end_point": [
+        0,
+        6
+      ],
+      "parent_id": "node_1",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "global",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_3",
+      "node_type": "expression",
+      "name": "using",
+      "text": "using",
+      "start_point": [
+        0,
+        7
+      ],
+      "end_point": [
+        0,
+        12
+      ],
+      "parent_id": "node_1",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "using",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_4",
+      "node_type": "expression",
+      "name": "qualified_name",
+      "text": "Microsoft.VisualStudio.TestTools.UnitTesting",
+      "start_point": [
+        0,
+        13
+      ],
+      "end_point": [
+        0,
+        57
+      ],
+      "parent_id": "node_1",
+      "children_ids": [
+        "node_5",
+        "node_12",
+        "node_13"
+      ],
+      "metadata": {
+        "tree_sitter_type": "qualified_name",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_5",
+      "node_type": "expression",
+      "name": "qualified_name",
+      "text": "Microsoft.VisualStudio.TestTools",
+      "start_point": [
+        0,
+        13
+      ],
+      "end_point": [
+        0,
+        45
+      ],
+      "parent_id": "node_4",
+      "children_ids": [
+        "node_6",
+        "node_10",
+        "node_11"
+      ],
+      "metadata": {
+        "tree_sitter_type": "qualified_name",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_6",
+      "node_type": "expression",
+      "name": "qualified_name",
+      "text": "Microsoft.VisualStudio",
+      "start_point": [
+        0,
+        13
+      ],
+      "end_point": [
+        0,
+        35
+      ],
+      "parent_id": "node_5",
+      "children_ids": [
+        "node_7",
+        "node_8",
+        "node_9"
+      ],
+      "metadata": {
+        "tree_sitter_type": "qualified_name",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_7",
+      "node_type": "expression",
+      "name": "Microsoft",
+      "text": "Microsoft",
+      "start_point": [
+        0,
+        13
+      ],
+      "end_point": [
+        0,
+        22
+      ],
+      "parent_id": "node_6",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_8",
+      "node_type": "expression",
+      "name": ".",
+      "text": ".",
+      "start_point": [
+        0,
+        22
+      ],
+      "end_point": [
+        0,
+        23
+      ],
+      "parent_id": "node_6",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ".",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_9",
+      "node_type": "expression",
+      "name": "VisualStudio",
+      "text": "VisualStudio",
+      "start_point": [
+        0,
+        23
+      ],
+      "end_point": [
+        0,
+        35
+      ],
+      "parent_id": "node_6",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_10",
+      "node_type": "expression",
+      "name": ".",
+      "text": ".",
+      "start_point": [
+        0,
+        35
+      ],
+      "end_point": [
+        0,
+        36
+      ],
+      "parent_id": "node_5",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ".",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_11",
+      "node_type": "expression",
+      "name": "TestTools",
+      "text": "TestTools",
+      "start_point": [
+        0,
+        36
+      ],
+      "end_point": [
+        0,
+        45
+      ],
+      "parent_id": "node_5",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_12",
+      "node_type": "expression",
+      "name": ".",
+      "text": ".",
+      "start_point": [
+        0,
+        45
+      ],
+      "end_point": [
+        0,
+        46
+      ],
+      "parent_id": "node_4",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ".",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_13",
+      "node_type": "expression",
+      "name": "UnitTesting",
+      "text": "UnitTesting",
+      "start_point": [
+        0,
+        46
+      ],
+      "end_point": [
+        0,
+        57
+      ],
+      "parent_id": "node_4",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_14",
+      "node_type": "expression",
+      "name": ";",
+      "text": ";",
+      "start_point": [
+        0,
+        57
+      ],
+      "end_point": [
+        0,
+        58
+      ],
+      "parent_id": "node_1",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ";",
+        "has_children": false,
+        "child_count": 0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "node_0",
+      "target": "node_1",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_1",
+      "target": "node_2",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_1",
+      "target": "node_3",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_1",
+      "target": "node_4",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_1",
+      "target": "node_14",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_4",
+      "target": "node_5",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_4",
+      "target": "node_12",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_4",
+      "target": "node_13",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_5",
+      "target": "node_6",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_5",
+      "target": "node_10",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_5",
+      "target": "node_11",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_6",
+      "target": "node_7",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_6",
+      "target": "node_8",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_6",
+      "target": "node_9",
+      "relationship": "parent_child"
+    }
+  ]
+}

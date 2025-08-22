@@ -1,0 +1,6 @@
+=== Web API Intermediate Representation Summary ===
+
+CONTROLLERS (1):
+  HomeController
+    Actions: 0
+    Route Prefix: api/home

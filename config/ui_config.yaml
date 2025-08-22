@@ -1,0 +1,52 @@
+app:
+  title: "Hybrid C# Code Analyzer"
+  description: "Professional Code Analysis & Conversion Tool"
+  version: "1.0.0"
+
+ui:
+  theme:
+    primary_color: "#1f77b4"
+    background_color: "#ffffff"
+    secondary_background: "#f0f2f6"
+    text_color: "#262730"
+
+  layout:
+    sidebar_width: 300
+    main_width: 1200
+    chart_height: 400
+
+  features:
+    enable_file_upload: true
+    enable_github_integration: true
+    enable_analytics: true
+    enable_code_preview: true
+    max_file_size_mb: 50
+
+analysis:
+  default_target_language: "python"
+  default_output_format: "json+text"
+
+  parser:
+    max_nodes: 50000
+    include_comments: false
+    process_generated_files: false
+    skip_directories:
+      - "bin"
+      - "obj"
+      - "packages"
+      - "node_modules"
+      - ".git"
+      - "Debug"
+      - "Release"
+
+  webapi:
+    extract_routes: true
+    analyze_middleware: true
+    include_dependency_injection: true
+    generate_openapi: true
+
+  output:
+    create_subdirectories: true
+    include_timestamps: true
+    json_indent: 2
+    filename_template: "{filename}_{type}_{timestamp}"

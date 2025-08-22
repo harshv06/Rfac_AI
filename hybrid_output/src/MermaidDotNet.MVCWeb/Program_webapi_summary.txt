@@ -1,0 +1,4 @@
+=== Web API Intermediate Representation Summary ===
+
+CONFIGURATION:
+  authorization_enabled: True

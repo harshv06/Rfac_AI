@@ -1,0 +1,1411 @@
+Original File: src/MermaidDotNet/Models/Node.cs
+==================================================
+
+=== Code Structure Analysis ===
+
+
+EXPRESSIONS:
+  - compilation_unit (node_0)
+  - namespace (node_2)
+  - qualified_name (node_3)
+  - rmaidDotNet.M (node_4)
+  - . (node_5)
+  - dels
+{ (node_6)
+  - declaration_list (node_7)
+  - { (node_8)
+  - modifier (node_10)
+  - public (node_11)
+  - class (node_12)
+  - de
+  (node_13)
+  - declaration_list (node_14)
+  - { (node_15)
+  - modifier (node_17)
+  - public (node_18)
+  - de(s (node_19)
+  - parameter_list (node_20)
+  - ( (node_21)
+  - predefined_type (node_23)
+  - me,  (node_24)
+  - , (node_25)
+  - predefined_type (node_27)
+  - xt,  (node_28)
+  - , (node_29)
+  - apeType s (node_31)
+  - ape = (node_32)
+  - = (node_33)
+  - member_access_expression (node_34)
+  - apeType.R (node_35)
+  - . (node_36)
+  - ctangle,  (node_37)
+  - , (node_38)
+  - nullable_type (node_40)
+  - predefined_type (node_41)
+  - ? (node_42)
+  - sClass = (node_43)
+  - = (node_44)
+  - null_literal (node_45)
+  - , (node_46)
+  - nullable_type (node_48)
+  - predefined_type (node_49)
+  - ? (node_50)
+  - ickAction = (node_51)
+  - = (node_52)
+  - null_literal (node_53)
+  - ) (node_54)
+  - block (node_55)
+  - { (node_56)
+  - me = (node_59)
+  - = (node_60)
+  - member_access_expression (node_62)
+  - me.R (node_63)
+  - . (node_64)
+  - place(" (node_65)
+  - argument_list (node_66)
+  - ( (node_67)
+  - argument (node_68)
+  - string_literal (node_69)
+  - " (node_70)
+  - string_literal_content (node_71)
+  - " (node_72)
+  - , (node_73)
+  - argument (node_74)
+  - string_literal (node_75)
+  - " (node_76)
+  - " (node_77)
+  - ) (node_78)
+  - ; (node_79)
+  - xt = (node_82)
+  - = (node_83)
+  - xt;
+ (node_84)
+  - ; (node_85)
+  - pendencies = (node_88)
+  - = (node_89)
+  - implicit_object_creation_expression (node_90)
+  - new (node_91)
+  - argument_list (node_92)
+  - ( (node_93)
+  - ) (node_94)
+  - ; (node_95)
+  - ape = (node_98)
+  - = (node_99)
+  - ape;
+ (node_100)
+  - ; (node_101)
+  - sClass = (node_104)
+  - = (node_105)
+  - sClass;
+ (node_106)
+  - ; (node_107)
+  - ickAction = (node_110)
+  - = (node_111)
+  - ickAction;
+ (node_112)
+  - ; (node_113)
+  - } (node_114)
+  - modifier (node_116)
+  - public (node_117)
+  - predefined_type (node_118)
+  - me { (node_119)
+  - accessor_list (node_120)
+  - { (node_121)
+  - accessor_declaration (node_122)
+  - get (node_123)
+  - ; (node_124)
+  - accessor_declaration (node_125)
+  - set (node_126)
+  - ; (node_127)
+  - } (node_128)
+  - modifier (node_130)
+  - public (node_131)
+  - predefined_type (node_132)
+  - xt { (node_133)
+  - accessor_list (node_134)
+  - { (node_135)
+  - accessor_declaration (node_136)
+  - get (node_137)
+  - ; (node_138)
+  - accessor_declaration (node_139)
+  - set (node_140)
+  - ; (node_141)
+  - } (node_142)
+  - modifier (node_144)
+  - public (node_145)
+  - generic_name (node_146)
+  - st<N (node_147)
+  - type_argument_list (node_148)
+  - < (node_149)
+  - de>  (node_150)
+  - > (node_151)
+  - pendencies { (node_152)
+  - accessor_list (node_153)
+  - { (node_154)
+  - accessor_declaration (node_155)
+  - get (node_156)
+  - ; (node_157)
+  - accessor_declaration (node_158)
+  - set (node_159)
+  - ; (node_160)
+  - } (node_161)
+  - modifier (node_163)
+  - public (node_164)
+  - apeType S (node_165)
+  - ape { (node_166)
+  - accessor_list (node_167)
+  - { (node_168)
+  - accessor_declaration (node_169)
+  - get (node_170)
+  - ; (node_171)
+  - accessor_declaration (node_172)
+  - set (node_173)
+  - ; (node_174)
+  - } (node_175)
+  - modifier (node_177)
+  - public (node_178)
+  - nullable_type (node_179)
+  - predefined_type (node_180)
+  - ? (node_181)
+  - sClass { (node_182)
+  - accessor_list (node_183)
+  - { (node_184)
+  - accessor_declaration (node_185)
+  - get (node_186)
+  - ; (node_187)
+  - accessor_declaration (node_188)
+  - set (node_189)
+  - ; (node_190)
+  - } (node_191)
+  - modifier (node_193)
+  - public (node_194)
+  - nullable_type (node_195)
+  - predefined_type (node_196)
+  - ? (node_197)
+  - ickAction { (node_198)
+  - accessor_list (node_199)
+  - { (node_200)
+  - accessor_declaration (node_201)
+  - get (node_202)
+  - ; (node_203)
+  - accessor_declaration (node_204)
+  - set (node_205)
+  - ; (node_206)
+  - } (node_207)
+  - enum_declaration (node_208)
+  - modifier (node_209)
+  - public (node_210)
+  - enum (node_211)
+  - apeType
+  (node_212)
+  - enum_member_declaration_list (node_213)
+  - { (node_214)
+  - enum_member_declaration (node_215)
+  - ctangle,
+ (node_216)
+  - , (node_217)
+  - enum_member_declaration (node_218)
+  - unded,
+ (node_219)
+  - , (node_220)
+  - enum_member_declaration (node_221)
+  - adium,
+ (node_222)
+  - , (node_223)
+  - enum_member_declaration (node_224)
+  - linder,
+ (node_225)
+  - , (node_226)
+  - enum_member_declaration (node_227)
+  - rcle,
+ (node_228)
+  - , (node_229)
+  - enum_member_declaration (node_230)
+  - ombus,
+ (node_231)
+  - , (node_232)
+  - enum_member_declaration (node_233)
+  - xagon,
+ (node_234)
+  - , (node_235)
+  - enum_member_declaration (node_236)
+  - rallelogram,
+ (node_237)
+  - , (node_238)
+  - enum_member_declaration (node_239)
+  - apezoid,
+ (node_240)
+  - , (node_241)
+  - enum_member_declaration (node_242)
+  - apezoidAlt,
+ (node_243)
+  - , (node_244)
+  - enum_member_declaration (node_245)
+  - broutine
+  (node_246)
+  - } (node_247)
+  - modifier (node_249)
+  - public (node_250)
+  - predefined_type (node_251)
+  - enShape() (node_252)
+  - parameter_list (node_253)
+  - ( (node_254)
+  - ) (node_255)
+  - block (node_256)
+  - { (node_257)
+  - switch_statement (node_258)
+  - switch (node_259)
+  - ( (node_260)
+  - ape)
+ (node_261)
+  - ) (node_262)
+  - switch_body (node_263)
+  - { (node_264)
+  - switch_section (node_265)
+  - case (node_266)
+  - constant_pattern (node_267)
+  - member_access_expression (node_268)
+  - apeType.R (node_269)
+  - . (node_270)
+  - ctangle:
+ (node_271)
+  - : (node_272)
+  - return (node_274)
+  - string_literal (node_275)
+  - " (node_276)
+  - string_literal_content (node_277)
+  - " (node_278)
+  - ; (node_279)
+  - switch_section (node_280)
+  - case (node_281)
+  - constant_pattern (node_282)
+  - member_access_expression (node_283)
+  - apeType.R (node_284)
+  - . (node_285)
+  - unded:
+ (node_286)
+  - : (node_287)
+  - return (node_289)
+  - string_literal (node_290)
+  - " (node_291)
+  - string_literal_content (node_292)
+  - " (node_293)
+  - ; (node_294)
+  - switch_section (node_295)
+  - case (node_296)
+  - constant_pattern (node_297)
+  - member_access_expression (node_298)
+  - apeType.S (node_299)
+  - . (node_300)
+  - adium:
+ (node_301)
+  - : (node_302)
+  - return (node_304)
+  - string_literal (node_305)
+  - " (node_306)
+  - string_literal_content (node_307)
+  - " (node_308)
+  - ; (node_309)
+  - switch_section (node_310)
+  - case (node_311)
+  - constant_pattern (node_312)
+  - member_access_expression (node_313)
+  - apeType.C (node_314)
+  - . (node_315)
+  - linder:
+ (node_316)
+  - : (node_317)
+  - return (node_319)
+  - string_literal (node_320)
+  - " (node_321)
+  - string_literal_content (node_322)
+  - " (node_323)
+  - ; (node_324)
+  - switch_section (node_325)
+  - case (node_326)
+  - constant_pattern (node_327)
+  - member_access_expression (node_328)
+  - apeType.C (node_329)
+  - . (node_330)
+  - rcle:
+ (node_331)
+  - : (node_332)
+  - return (node_334)
+  - string_literal (node_335)
+  - " (node_336)
+  - string_literal_content (node_337)
+  - " (node_338)
+  - ; (node_339)
+  - switch_section (node_340)
+  - case (node_341)
+  - constant_pattern (node_342)
+  - member_access_expression (node_343)
+  - apeType.R (node_344)
+  - . (node_345)
+  - ombus:
+ (node_346)
+  - : (node_347)
+  - return (node_349)
+  - string_literal (node_350)
+  - " (node_351)
+  - string_literal_content (node_352)
+  - " (node_353)
+  - ; (node_354)
+  - switch_section (node_355)
+  - case (node_356)
+  - constant_pattern (node_357)
+  - member_access_expression (node_358)
+  - apeType.H (node_359)
+  - . (node_360)
+  - xagon:
+ (node_361)
+  - : (node_362)
+  - return (node_364)
+  - string_literal (node_365)
+  - " (node_366)
+  - string_literal_content (node_367)
+  - " (node_368)
+  - ; (node_369)
+  - switch_section (node_370)
+  - case (node_371)
+  - constant_pattern (node_372)
+  - member_access_expression (node_373)
+  - apeType.P (node_374)
+  - . (node_375)
+  - rallelogram:
+ (node_376)
+  - : (node_377)
+  - return (node_379)
+  - string_literal (node_380)
+  - " (node_381)
+  - string_literal_content (node_382)
+  - " (node_383)
+  - ; (node_384)
+  - switch_section (node_385)
+  - case (node_386)
+  - constant_pattern (node_387)
+  - member_access_expression (node_388)
+  - apeType.T (node_389)
+  - . (node_390)
+  - apezoid:
+ (node_391)
+  - : (node_392)
+  - return (node_394)
+  - string_literal (node_395)
+  - " (node_396)
+  - string_literal_content (node_397)
+  - escape_sequence (node_398)
+  - " (node_399)
+  - ; (node_400)
+  - switch_section (node_401)
+  - case (node_402)
+  - constant_pattern (node_403)
+  - member_access_expression (node_404)
+  - apeType.T (node_405)
+  - . (node_406)
+  - apezoidAlt:
+ (node_407)
+  - : (node_408)
+  - return (node_410)
+  - string_literal (node_411)
+  - " (node_412)
+  - string_literal_content (node_413)
+  - " (node_414)
+  - ; (node_415)
+  - switch_section (node_416)
+  - case (node_417)
+  - constant_pattern (node_418)
+  - member_access_expression (node_419)
+  - apeType.S (node_420)
+  - . (node_421)
+  - broutine:
+ (node_422)
+  - : (node_423)
+  - return (node_425)
+  - string_literal (node_426)
+  - " (node_427)
+  - string_literal_content (node_428)
+  - " (node_429)
+  - ; (node_430)
+  - switch_section (node_431)
+  - default (node_432)
+  - : (node_433)
+  - comment (node_434)
+  - return (node_436)
+  - string_literal (node_437)
+  - " (node_438)
+  - string_literal_content (node_439)
+  - " (node_440)
+  - ; (node_441)
+  - } (node_442)
+  - } (node_443)
+  - modifier (node_445)
+  - public (node_446)
+  - predefined_type (node_447)
+  - oseShape() (node_448)
+  - parameter_list (node_449)
+  - ( (node_450)
+  - ) (node_451)
+  - block (node_452)
+  - { (node_453)
+  - switch_statement (node_454)
+  - switch (node_455)
+  - ( (node_456)
+  - ape)
+ (node_457)
+  - ) (node_458)
+  - switch_body (node_459)
+  - { (node_460)
+  - switch_section (node_461)
+  - case (node_462)
+  - constant_pattern (node_463)
+  - member_access_expression (node_464)
+  - apeType.R (node_465)
+  - . (node_466)
+  - ctangle:
+ (node_467)
+  - : (node_468)
+  - return (node_470)
+  - string_literal (node_471)
+  - " (node_472)
+  - string_literal_content (node_473)
+  - " (node_474)
+  - ; (node_475)
+  - switch_section (node_476)
+  - case (node_477)
+  - constant_pattern (node_478)
+  - member_access_expression (node_479)
+  - apeType.R (node_480)
+  - . (node_481)
+  - unded:
+ (node_482)
+  - : (node_483)
+  - return (node_485)
+  - string_literal (node_486)
+  - " (node_487)
+  - string_literal_content (node_488)
+  - " (node_489)
+  - ; (node_490)
+  - switch_section (node_491)
+  - case (node_492)
+  - constant_pattern (node_493)
+  - member_access_expression (node_494)
+  - apeType.S (node_495)
+  - . (node_496)
+  - adium:
+ (node_497)
+  - : (node_498)
+  - return (node_500)
+  - string_literal (node_501)
+  - " (node_502)
+  - string_literal_content (node_503)
+  - " (node_504)
+  - ; (node_505)
+  - switch_section (node_506)
+  - case (node_507)
+  - constant_pattern (node_508)
+  - member_access_expression (node_509)
+  - apeType.C (node_510)
+  - . (node_511)
+  - linder:
+ (node_512)
+  - : (node_513)
+  - return (node_515)
+  - string_literal (node_516)
+  - " (node_517)
+  - string_literal_content (node_518)
+  - " (node_519)
+  - ; (node_520)
+  - switch_section (node_521)
+  - case (node_522)
+  - constant_pattern (node_523)
+  - member_access_expression (node_524)
+  - apeType.C (node_525)
+  - . (node_526)
+  - rcle:
+ (node_527)
+  - : (node_528)
+  - return (node_530)
+  - string_literal (node_531)
+  - " (node_532)
+  - string_literal_content (node_533)
+  - " (node_534)
+  - ; (node_535)
+  - switch_section (node_536)
+  - case (node_537)
+  - constant_pattern (node_538)
+  - member_access_expression (node_539)
+  - apeType.R (node_540)
+  - . (node_541)
+  - ombus:
+ (node_542)
+  - : (node_543)
+  - return (node_545)
+  - string_literal (node_546)
+  - " (node_547)
+  - string_literal_content (node_548)
+  - " (node_549)
+  - ; (node_550)
+  - switch_section (node_551)
+  - case (node_552)
+  - constant_pattern (node_553)
+  - member_access_expression (node_554)
+  - apeType.H (node_555)
+  - . (node_556)
+  - xagon:
+ (node_557)
+  - : (node_558)
+  - return (node_560)
+  - string_literal (node_561)
+  - " (node_562)
+  - string_literal_content (node_563)
+  - " (node_564)
+  - ; (node_565)
+  - switch_section (node_566)
+  - case (node_567)
+  - constant_pattern (node_568)
+  - member_access_expression (node_569)
+  - apeType.P (node_570)
+  - . (node_571)
+  - rallelogram:
+ (node_572)
+  - : (node_573)
+  - return (node_575)
+  - string_literal (node_576)
+  - " (node_577)
+  - string_literal_content (node_578)
+  - " (node_579)
+  - ; (node_580)
+  - switch_section (node_581)
+  - case (node_582)
+  - constant_pattern (node_583)
+  - member_access_expression (node_584)
+  - apeType.T (node_585)
+  - . (node_586)
+  - apezoid:
+ (node_587)
+  - : (node_588)
+  - return (node_590)
+  - string_literal (node_591)
+  - " (node_592)
+  - escape_sequence (node_593)
+  - string_literal_content (node_594)
+  - " (node_595)
+  - ; (node_596)
+  - switch_section (node_597)
+  - case (node_598)
+  - constant_pattern (node_599)
+  - member_access_expression (node_600)
+  - apeType.T (node_601)
+  - . (node_602)
+  - apezoidAlt:
+ (node_603)
+  - : (node_604)
+  - return (node_606)
+  - string_literal (node_607)
+  - " (node_608)
+  - escape_sequence (node_609)
+  - string_literal_content (node_610)
+  - " (node_611)
+  - ; (node_612)
+  - switch_section (node_613)
+  - case (node_614)
+  - constant_pattern (node_615)
+  - member_access_expression (node_616)
+  - apeType.S (node_617)
+  - . (node_618)
+  - broutine:
+ (node_619)
+  - : (node_620)
+  - return (node_622)
+  - string_literal (node_623)
+  - " (node_624)
+  - string_literal_content (node_625)
+  - " (node_626)
+  - ; (node_627)
+  - switch_section (node_628)
+  - default (node_629)
+  - : (node_630)
+  - comment (node_631)
+  - return (node_633)
+  - string_literal (node_634)
+  - " (node_635)
+  - string_literal_content (node_636)
+  - " (node_637)
+  - ; (node_638)
+  - } (node_639)
+  - } (node_640)
+  - } (node_641)
+  - } (node_642)
+
+NAMESPACES:
+  - rmaidDotNet.Models
+{ (node_1)
+
+CLASSS:
+  - de
+  (node_9)
+    modifiers: ['blic c']
+    base_classes: []
+
+METHODS:
+  - de(s (node_16)
+  - enShape() (node_248)
+    modifiers: ['blic s']
+    return_type: ring O
+    parameters: []
+  - oseShape() (node_444)
+    modifiers: ['blic s']
+    return_type: ring C
+    parameters: []
+
+PARAMETERS:
+  - parameter (node_22)
+  - parameter (node_26)
+  - parameter (node_30)
+  - parameter (node_39)
+  - parameter (node_47)
+
+STATEMENTS:
+  - expression_statement (node_57)
+  - assignment_expression (node_58)
+  - expression_statement (node_80)
+  - assignment_expression (node_81)
+  - expression_statement (node_86)
+  - assignment_expression (node_87)
+  - expression_statement (node_96)
+  - assignment_expression (node_97)
+  - expression_statement (node_102)
+  - assignment_expression (node_103)
+  - expression_statement (node_108)
+  - assignment_expression (node_109)
+  - return_statement (node_273)
+  - return_statement (node_288)
+  - return_statement (node_303)
+  - return_statement (node_318)
+  - return_statement (node_333)
+  - return_statement (node_348)
+  - return_statement (node_363)
+  - return_statement (node_378)
+  - return_statement (node_393)
+  - return_statement (node_409)
+  - return_statement (node_424)
+  - return_statement (node_435)
+  - return_statement (node_469)
+  - return_statement (node_484)
+  - return_statement (node_499)
+  - return_statement (node_514)
+  - return_statement (node_529)
+  - return_statement (node_544)
+  - return_statement (node_559)
+  - return_statement (node_574)
+  - return_statement (node_589)
+  - return_statement (node_605)
+  - return_statement (node_621)
+  - return_statement (node_632)
+
+METHOD_CALLS:
+  - invocation_expression (node_61)
+
+PROPERTYS:
+  - property_declaration (node_115)
+  - property_declaration (node_129)
+  - property_declaration (node_143)
+  - property_declaration (node_162)
+  - property_declaration (node_176)
+  - property_declaration (node_192)
+
+RELATIONSHIPS:
+  compilation_unit parent_child rmaidDotNet.Models
+{
+  rmaidDotNet.Models
+{ parent_child namespace
+  rmaidDotNet.Models
+{ parent_child qualified_name
+  rmaidDotNet.Models
+{ parent_child declaration_list
+  qualified_name parent_child rmaidDotNet.M
+  qualified_name parent_child .
+  qualified_name parent_child dels
+{
+  declaration_list parent_child {
+  declaration_list parent_child de
+ 
+  declaration_list parent_child }
+  de
+  parent_child modifier
+  de
+  parent_child class
+  de
+  parent_child de
+ 
+  de
+  parent_child declaration_list
+  modifier parent_child public
+  declaration_list parent_child {
+  declaration_list parent_child de(s
+  declaration_list parent_child property_declaration
+  declaration_list parent_child property_declaration
+  declaration_list parent_child property_declaration
+  declaration_list parent_child property_declaration
+  declaration_list parent_child property_declaration
+  declaration_list parent_child property_declaration
+  declaration_list parent_child enum_declaration
+  declaration_list parent_child enShape()
+  declaration_list parent_child oseShape()
+  declaration_list parent_child }
+  de(s parent_child modifier
+  de(s parent_child de(s
+  de(s parent_child parameter_list
+  de(s parent_child block
+  modifier parent_child public
+  parameter_list parent_child (
+  parameter_list parent_child parameter
+  parameter_list parent_child ,
+  parameter_list parent_child parameter
+  parameter_list parent_child ,
+  parameter_list parent_child parameter
+  parameter_list parent_child ,
+  parameter_list parent_child parameter
+  parameter_list parent_child ,
+  parameter_list parent_child parameter
+  parameter_list parent_child )
+  parameter parent_child predefined_type
+  parameter parent_child me, 
+  parameter parent_child predefined_type
+  parameter parent_child xt, 
+  parameter parent_child apeType s
+  parameter parent_child ape =
+  parameter parent_child =
+  parameter parent_child member_access_expression
+  member_access_expression parent_child apeType.R
+  member_access_expression parent_child .
+  member_access_expression parent_child ctangle, 
+  parameter parent_child nullable_type
+  parameter parent_child sClass =
+  parameter parent_child =
+  parameter parent_child null_literal
+  nullable_type parent_child predefined_type
+  nullable_type parent_child ?
+  parameter parent_child nullable_type
+  parameter parent_child ickAction =
+  parameter parent_child =
+  parameter parent_child null_literal
+  nullable_type parent_child predefined_type
+  nullable_type parent_child ?
+  block parent_child {
+  block parent_child expression_statement
+  block parent_child expression_statement
+  block parent_child expression_statement
+  block parent_child expression_statement
+  block parent_child expression_statement
+  block parent_child expression_statement
+  block parent_child }
+  expression_statement parent_child assignment_expression
+  expression_statement parent_child ;
+  assignment_expression parent_child me =
+  assignment_expression parent_child =
+  assignment_expression parent_child invocation_expression
+  invocation_expression parent_child member_access_expression
+  invocation_expression parent_child argument_list
+  member_access_expression parent_child me.R
+  member_access_expression parent_child .
+  member_access_expression parent_child place("
+  argument_list parent_child (
+  argument_list parent_child argument
+  argument_list parent_child ,
+  argument_list parent_child argument
+  argument_list parent_child )
+  argument parent_child string_literal
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  argument parent_child string_literal
+  string_literal parent_child "
+  string_literal parent_child "
+  expression_statement parent_child assignment_expression
+  expression_statement parent_child ;
+  assignment_expression parent_child xt =
+  assignment_expression parent_child =
+  assignment_expression parent_child xt;
+
+  expression_statement parent_child assignment_expression
+  expression_statement parent_child ;
+  assignment_expression parent_child pendencies =
+  assignment_expression parent_child =
+  assignment_expression parent_child implicit_object_creation_expression
+  implicit_object_creation_expression parent_child new
+  implicit_object_creation_expression parent_child argument_list
+  argument_list parent_child (
+  argument_list parent_child )
+  expression_statement parent_child assignment_expression
+  expression_statement parent_child ;
+  assignment_expression parent_child ape =
+  assignment_expression parent_child =
+  assignment_expression parent_child ape;
+
+  expression_statement parent_child assignment_expression
+  expression_statement parent_child ;
+  assignment_expression parent_child sClass =
+  assignment_expression parent_child =
+  assignment_expression parent_child sClass;
+
+  expression_statement parent_child assignment_expression
+  expression_statement parent_child ;
+  assignment_expression parent_child ickAction =
+  assignment_expression parent_child =
+  assignment_expression parent_child ickAction;
+
+  property_declaration parent_child modifier
+  property_declaration parent_child predefined_type
+  property_declaration parent_child me {
+  property_declaration parent_child accessor_list
+  modifier parent_child public
+  accessor_list parent_child {
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child }
+  accessor_declaration parent_child get
+  accessor_declaration parent_child ;
+  accessor_declaration parent_child set
+  accessor_declaration parent_child ;
+  property_declaration parent_child modifier
+  property_declaration parent_child predefined_type
+  property_declaration parent_child xt {
+  property_declaration parent_child accessor_list
+  modifier parent_child public
+  accessor_list parent_child {
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child }
+  accessor_declaration parent_child get
+  accessor_declaration parent_child ;
+  accessor_declaration parent_child set
+  accessor_declaration parent_child ;
+  property_declaration parent_child modifier
+  property_declaration parent_child generic_name
+  property_declaration parent_child pendencies {
+  property_declaration parent_child accessor_list
+  modifier parent_child public
+  generic_name parent_child st<N
+  generic_name parent_child type_argument_list
+  type_argument_list parent_child <
+  type_argument_list parent_child de> 
+  type_argument_list parent_child >
+  accessor_list parent_child {
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child }
+  accessor_declaration parent_child get
+  accessor_declaration parent_child ;
+  accessor_declaration parent_child set
+  accessor_declaration parent_child ;
+  property_declaration parent_child modifier
+  property_declaration parent_child apeType S
+  property_declaration parent_child ape {
+  property_declaration parent_child accessor_list
+  modifier parent_child public
+  accessor_list parent_child {
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child }
+  accessor_declaration parent_child get
+  accessor_declaration parent_child ;
+  accessor_declaration parent_child set
+  accessor_declaration parent_child ;
+  property_declaration parent_child modifier
+  property_declaration parent_child nullable_type
+  property_declaration parent_child sClass {
+  property_declaration parent_child accessor_list
+  modifier parent_child public
+  nullable_type parent_child predefined_type
+  nullable_type parent_child ?
+  accessor_list parent_child {
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child }
+  accessor_declaration parent_child get
+  accessor_declaration parent_child ;
+  accessor_declaration parent_child set
+  accessor_declaration parent_child ;
+  property_declaration parent_child modifier
+  property_declaration parent_child nullable_type
+  property_declaration parent_child ickAction {
+  property_declaration parent_child accessor_list
+  modifier parent_child public
+  nullable_type parent_child predefined_type
+  nullable_type parent_child ?
+  accessor_list parent_child {
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child }
+  accessor_declaration parent_child get
+  accessor_declaration parent_child ;
+  accessor_declaration parent_child set
+  accessor_declaration parent_child ;
+  enum_declaration parent_child modifier
+  enum_declaration parent_child enum
+  enum_declaration parent_child apeType
+ 
+  enum_declaration parent_child enum_member_declaration_list
+  modifier parent_child public
+  enum_member_declaration_list parent_child {
+  enum_member_declaration_list parent_child enum_member_declaration
+  enum_member_declaration_list parent_child ,
+  enum_member_declaration_list parent_child enum_member_declaration
+  enum_member_declaration_list parent_child ,
+  enum_member_declaration_list parent_child enum_member_declaration
+  enum_member_declaration_list parent_child ,
+  enum_member_declaration_list parent_child enum_member_declaration
+  enum_member_declaration_list parent_child ,
+  enum_member_declaration_list parent_child enum_member_declaration
+  enum_member_declaration_list parent_child ,
+  enum_member_declaration_list parent_child enum_member_declaration
+  enum_member_declaration_list parent_child ,
+  enum_member_declaration_list parent_child enum_member_declaration
+  enum_member_declaration_list parent_child ,
+  enum_member_declaration_list parent_child enum_member_declaration
+  enum_member_declaration_list parent_child ,
+  enum_member_declaration_list parent_child enum_member_declaration
+  enum_member_declaration_list parent_child ,
+  enum_member_declaration_list parent_child enum_member_declaration
+  enum_member_declaration_list parent_child ,
+  enum_member_declaration_list parent_child enum_member_declaration
+  enum_member_declaration_list parent_child }
+  enum_member_declaration parent_child ctangle,
+
+  enum_member_declaration parent_child unded,
+
+  enum_member_declaration parent_child adium,
+
+  enum_member_declaration parent_child linder,
+
+  enum_member_declaration parent_child rcle,
+
+  enum_member_declaration parent_child ombus,
+
+  enum_member_declaration parent_child xagon,
+
+  enum_member_declaration parent_child rallelogram,
+
+  enum_member_declaration parent_child apezoid,
+
+  enum_member_declaration parent_child apezoidAlt,
+
+  enum_member_declaration parent_child broutine
+ 
+  enShape() parent_child modifier
+  enShape() parent_child predefined_type
+  enShape() parent_child enShape()
+  enShape() parent_child parameter_list
+  enShape() parent_child block
+  modifier parent_child public
+  parameter_list parent_child (
+  parameter_list parent_child )
+  block parent_child {
+  block parent_child switch_statement
+  block parent_child }
+  switch_statement parent_child switch
+  switch_statement parent_child (
+  switch_statement parent_child ape)
+
+  switch_statement parent_child )
+  switch_statement parent_child switch_body
+  switch_body parent_child {
+  switch_body parent_child switch_section
+  switch_body parent_child switch_section
+  switch_body parent_child switch_section
+  switch_body parent_child switch_section
+  switch_body parent_child switch_section
+  switch_body parent_child switch_section
+  switch_body parent_child switch_section
+  switch_body parent_child switch_section
+  switch_body parent_child switch_section
+  switch_body parent_child switch_section
+  switch_body parent_child switch_section
+  switch_body parent_child switch_section
+  switch_body parent_child }
+  switch_section parent_child case
+  switch_section parent_child constant_pattern
+  switch_section parent_child :
+  switch_section parent_child return_statement
+  constant_pattern parent_child member_access_expression
+  member_access_expression parent_child apeType.R
+  member_access_expression parent_child .
+  member_access_expression parent_child ctangle:
+
+  return_statement parent_child return
+  return_statement parent_child string_literal
+  return_statement parent_child ;
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  switch_section parent_child case
+  switch_section parent_child constant_pattern
+  switch_section parent_child :
+  switch_section parent_child return_statement
+  constant_pattern parent_child member_access_expression
+  member_access_expression parent_child apeType.R
+  member_access_expression parent_child .
+  member_access_expression parent_child unded:
+
+  return_statement parent_child return
+  return_statement parent_child string_literal
+  return_statement parent_child ;
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  switch_section parent_child case
+  switch_section parent_child constant_pattern
+  switch_section parent_child :
+  switch_section parent_child return_statement
+  constant_pattern parent_child member_access_expression
+  member_access_expression parent_child apeType.S
+  member_access_expression parent_child .
+  member_access_expression parent_child adium:
+
+  return_statement parent_child return
+  return_statement parent_child string_literal
+  return_statement parent_child ;
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  switch_section parent_child case
+  switch_section parent_child constant_pattern
+  switch_section parent_child :
+  switch_section parent_child return_statement
+  constant_pattern parent_child member_access_expression
+  member_access_expression parent_child apeType.C
+  member_access_expression parent_child .
+  member_access_expression parent_child linder:
+
+  return_statement parent_child return
+  return_statement parent_child string_literal
+  return_statement parent_child ;
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  switch_section parent_child case
+  switch_section parent_child constant_pattern
+  switch_section parent_child :
+  switch_section parent_child return_statement
+  constant_pattern parent_child member_access_expression
+  member_access_expression parent_child apeType.C
+  member_access_expression parent_child .
+  member_access_expression parent_child rcle:
+
+  return_statement parent_child return
+  return_statement parent_child string_literal
+  return_statement parent_child ;
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  switch_section parent_child case
+  switch_section parent_child constant_pattern
+  switch_section parent_child :
+  switch_section parent_child return_statement
+  constant_pattern parent_child member_access_expression
+  member_access_expression parent_child apeType.R
+  member_access_expression parent_child .
+  member_access_expression parent_child ombus:
+
+  return_statement parent_child return
+  return_statement parent_child string_literal
+  return_statement parent_child ;
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  switch_section parent_child case
+  switch_section parent_child constant_pattern
+  switch_section parent_child :
+  switch_section parent_child return_statement
+  constant_pattern parent_child member_access_expression
+  member_access_expression parent_child apeType.H
+  member_access_expression parent_child .
+  member_access_expression parent_child xagon:
+
+  return_statement parent_child return
+  return_statement parent_child string_literal
+  return_statement parent_child ;
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  switch_section parent_child case
+  switch_section parent_child constant_pattern
+  switch_section parent_child :
+  switch_section parent_child return_statement
+  constant_pattern parent_child member_access_expression
+  member_access_expression parent_child apeType.P
+  member_access_expression parent_child .
+  member_access_expression parent_child rallelogram:
+
+  return_statement parent_child return
+  return_statement parent_child string_literal
+  return_statement parent_child ;
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  switch_section parent_child case
+  switch_section parent_child constant_pattern
+  switch_section parent_child :
+  switch_section parent_child return_statement
+  constant_pattern parent_child member_access_expression
+  member_access_expression parent_child apeType.T
+  member_access_expression parent_child .
+  member_access_expression parent_child apezoid:
+
+  return_statement parent_child return
+  return_statement parent_child string_literal
+  return_statement parent_child ;
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child escape_sequence
+  string_literal parent_child "
+  switch_section parent_child case
+  switch_section parent_child constant_pattern
+  switch_section parent_child :
+  switch_section parent_child return_statement
+  constant_pattern parent_child member_access_expression
+  member_access_expression parent_child apeType.T
+  member_access_expression parent_child .
+  member_access_expression parent_child apezoidAlt:
+
+  return_statement parent_child return
+  return_statement parent_child string_literal
+  return_statement parent_child ;
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  switch_section parent_child case
+  switch_section parent_child constant_pattern
+  switch_section parent_child :
+  switch_section parent_child return_statement
+  constant_pattern parent_child member_access_expression
+  member_access_expression parent_child apeType.S
+  member_access_expression parent_child .
+  member_access_expression parent_child broutine:
+
+  return_statement parent_child return
+  return_statement parent_child string_literal
+  return_statement parent_child ;
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  switch_section parent_child default
+  switch_section parent_child :
+  switch_section parent_child comment
+  switch_section parent_child return_statement
+  return_statement parent_child return
+  return_statement parent_child string_literal
+  return_statement parent_child ;
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  oseShape() parent_child modifier
+  oseShape() parent_child predefined_type
+  oseShape() parent_child oseShape()
+  oseShape() parent_child parameter_list
+  oseShape() parent_child block
+  modifier parent_child public
+  parameter_list parent_child (
+  parameter_list parent_child )
+  block parent_child {
+  block parent_child switch_statement
+  block parent_child }
+  switch_statement parent_child switch
+  switch_statement parent_child (
+  switch_statement parent_child ape)
+
+  switch_statement parent_child )
+  switch_statement parent_child switch_body
+  switch_body parent_child {
+  switch_body parent_child switch_section
+  switch_body parent_child switch_section
+  switch_body parent_child switch_section
+  switch_body parent_child switch_section
+  switch_body parent_child switch_section
+  switch_body parent_child switch_section
+  switch_body parent_child switch_section
+  switch_body parent_child switch_section
+  switch_body parent_child switch_section
+  switch_body parent_child switch_section
+  switch_body parent_child switch_section
+  switch_body parent_child switch_section
+  switch_body parent_child }
+  switch_section parent_child case
+  switch_section parent_child constant_pattern
+  switch_section parent_child :
+  switch_section parent_child return_statement
+  constant_pattern parent_child member_access_expression
+  member_access_expression parent_child apeType.R
+  member_access_expression parent_child .
+  member_access_expression parent_child ctangle:
+
+  return_statement parent_child return
+  return_statement parent_child string_literal
+  return_statement parent_child ;
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  switch_section parent_child case
+  switch_section parent_child constant_pattern
+  switch_section parent_child :
+  switch_section parent_child return_statement
+  constant_pattern parent_child member_access_expression
+  member_access_expression parent_child apeType.R
+  member_access_expression parent_child .
+  member_access_expression parent_child unded:
+
+  return_statement parent_child return
+  return_statement parent_child string_literal
+  return_statement parent_child ;
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  switch_section parent_child case
+  switch_section parent_child constant_pattern
+  switch_section parent_child :
+  switch_section parent_child return_statement
+  constant_pattern parent_child member_access_expression
+  member_access_expression parent_child apeType.S
+  member_access_expression parent_child .
+  member_access_expression parent_child adium:
+
+  return_statement parent_child return
+  return_statement parent_child string_literal
+  return_statement parent_child ;
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  switch_section parent_child case
+  switch_section parent_child constant_pattern
+  switch_section parent_child :
+  switch_section parent_child return_statement
+  constant_pattern parent_child member_access_expression
+  member_access_expression parent_child apeType.C
+  member_access_expression parent_child .
+  member_access_expression parent_child linder:
+
+  return_statement parent_child return
+  return_statement parent_child string_literal
+  return_statement parent_child ;
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  switch_section parent_child case
+  switch_section parent_child constant_pattern
+  switch_section parent_child :
+  switch_section parent_child return_statement
+  constant_pattern parent_child member_access_expression
+  member_access_expression parent_child apeType.C
+  member_access_expression parent_child .
+  member_access_expression parent_child rcle:
+
+  return_statement parent_child return
+  return_statement parent_child string_literal
+  return_statement parent_child ;
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  switch_section parent_child case
+  switch_section parent_child constant_pattern
+  switch_section parent_child :
+  switch_section parent_child return_statement
+  constant_pattern parent_child member_access_expression
+  member_access_expression parent_child apeType.R
+  member_access_expression parent_child .
+  member_access_expression parent_child ombus:
+
+  return_statement parent_child return
+  return_statement parent_child string_literal
+  return_statement parent_child ;
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  switch_section parent_child case
+  switch_section parent_child constant_pattern
+  switch_section parent_child :
+  switch_section parent_child return_statement
+  constant_pattern parent_child member_access_expression
+  member_access_expression parent_child apeType.H
+  member_access_expression parent_child .
+  member_access_expression parent_child xagon:
+
+  return_statement parent_child return
+  return_statement parent_child string_literal
+  return_statement parent_child ;
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  switch_section parent_child case
+  switch_section parent_child constant_pattern
+  switch_section parent_child :
+  switch_section parent_child return_statement
+  constant_pattern parent_child member_access_expression
+  member_access_expression parent_child apeType.P
+  member_access_expression parent_child .
+  member_access_expression parent_child rallelogram:
+
+  return_statement parent_child return
+  return_statement parent_child string_literal
+  return_statement parent_child ;
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  switch_section parent_child case
+  switch_section parent_child constant_pattern
+  switch_section parent_child :
+  switch_section parent_child return_statement
+  constant_pattern parent_child member_access_expression
+  member_access_expression parent_child apeType.T
+  member_access_expression parent_child .
+  member_access_expression parent_child apezoid:
+
+  return_statement parent_child return
+  return_statement parent_child string_literal
+  return_statement parent_child ;
+  string_literal parent_child "
+  string_literal parent_child escape_sequence
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  switch_section parent_child case
+  switch_section parent_child constant_pattern
+  switch_section parent_child :
+  switch_section parent_child return_statement
+  constant_pattern parent_child member_access_expression
+  member_access_expression parent_child apeType.T
+  member_access_expression parent_child .
+  member_access_expression parent_child apezoidAlt:
+
+  return_statement parent_child return
+  return_statement parent_child string_literal
+  return_statement parent_child ;
+  string_literal parent_child "
+  string_literal parent_child escape_sequence
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  switch_section parent_child case
+  switch_section parent_child constant_pattern
+  switch_section parent_child :
+  switch_section parent_child return_statement
+  constant_pattern parent_child member_access_expression
+  member_access_expression parent_child apeType.S
+  member_access_expression parent_child .
+  member_access_expression parent_child broutine:
+
+  return_statement parent_child return
+  return_statement parent_child string_literal
+  return_statement parent_child ;
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  switch_section parent_child default
+  switch_section parent_child :
+  switch_section parent_child comment
+  switch_section parent_child return_statement
+  return_statement parent_child return
+  return_statement parent_child string_literal
+  return_statement parent_child ;
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "

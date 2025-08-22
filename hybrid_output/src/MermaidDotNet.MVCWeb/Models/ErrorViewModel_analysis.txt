@@ -1,0 +1,132 @@
+Original File: src/MermaidDotNet.MVCWeb/Models/ErrorViewModel.cs
+==================================================
+
+=== Code Structure Analysis ===
+
+
+EXPRESSIONS:
+  - compilation_unit (node_0)
+  - namespace (node_2)
+  - qualified_name (node_3)
+  - qualified_name (node_4)
+  - MermaidDotNet (node_5)
+  - . (node_6)
+  - MVCWeb (node_7)
+  - . (node_8)
+  - Models (node_9)
+  - declaration_list (node_10)
+  - { (node_11)
+  - modifier (node_13)
+  - public (node_14)
+  - class (node_15)
+  - ErrorViewModel (node_16)
+  - declaration_list (node_17)
+  - { (node_18)
+  - modifier (node_20)
+  - public (node_21)
+  - nullable_type (node_22)
+  - predefined_type (node_23)
+  - ? (node_24)
+  - RequestId (node_25)
+  - accessor_list (node_26)
+  - { (node_27)
+  - accessor_declaration (node_28)
+  - get (node_29)
+  - ; (node_30)
+  - accessor_declaration (node_31)
+  - set (node_32)
+  - ; (node_33)
+  - } (node_34)
+  - modifier (node_36)
+  - public (node_37)
+  - predefined_type (node_38)
+  - ShowRequestId (node_39)
+  - arrow_expression_clause (node_40)
+  - => (node_41)
+  - prefix_unary_expression (node_42)
+  - ! (node_43)
+  - member_access_expression (node_45)
+  - predefined_type (node_46)
+  - . (node_47)
+  - IsNullOrEmpty (node_48)
+  - argument_list (node_49)
+  - ( (node_50)
+  - argument (node_51)
+  - RequestId (node_52)
+  - ) (node_53)
+  - ; (node_54)
+  - } (node_55)
+  - } (node_56)
+
+NAMESPACES:
+  - MermaidDotNet.MVCWeb.Models (node_1)
+
+CLASSS:
+  - ErrorViewModel (node_12)
+    modifiers: ['public']
+    base_classes: []
+
+PROPERTYS:
+  - property_declaration (node_19)
+  - property_declaration (node_35)
+
+METHOD_CALLS:
+  - invocation_expression (node_44)
+
+RELATIONSHIPS:
+  compilation_unit parent_child MermaidDotNet.MVCWeb.Models
+  MermaidDotNet.MVCWeb.Models parent_child namespace
+  MermaidDotNet.MVCWeb.Models parent_child qualified_name
+  MermaidDotNet.MVCWeb.Models parent_child declaration_list
+  qualified_name parent_child qualified_name
+  qualified_name parent_child .
+  qualified_name parent_child Models
+  qualified_name parent_child MermaidDotNet
+  qualified_name parent_child .
+  qualified_name parent_child MVCWeb
+  declaration_list parent_child {
+  declaration_list parent_child ErrorViewModel
+  declaration_list parent_child }
+  ErrorViewModel parent_child modifier
+  ErrorViewModel parent_child class
+  ErrorViewModel parent_child ErrorViewModel
+  ErrorViewModel parent_child declaration_list
+  modifier parent_child public
+  declaration_list parent_child {
+  declaration_list parent_child property_declaration
+  declaration_list parent_child property_declaration
+  declaration_list parent_child }
+  property_declaration parent_child modifier
+  property_declaration parent_child nullable_type
+  property_declaration parent_child RequestId
+  property_declaration parent_child accessor_list
+  modifier parent_child public
+  nullable_type parent_child predefined_type
+  nullable_type parent_child ?
+  accessor_list parent_child {
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child }
+  accessor_declaration parent_child get
+  accessor_declaration parent_child ;
+  accessor_declaration parent_child set
+  accessor_declaration parent_child ;
+  property_declaration parent_child modifier
+  property_declaration parent_child predefined_type
+  property_declaration parent_child ShowRequestId
+  property_declaration parent_child arrow_expression_clause
+  property_declaration parent_child ;
+  modifier parent_child public
+  arrow_expression_clause parent_child =>
+  arrow_expression_clause parent_child prefix_unary_expression
+  prefix_unary_expression parent_child !
+  prefix_unary_expression parent_child invocation_expression
+  invocation_expression parent_child member_access_expression
+  invocation_expression parent_child argument_list
+  member_access_expression parent_child predefined_type
+  member_access_expression parent_child .
+  member_access_expression parent_child IsNullOrEmpty
+  argument_list parent_child (
+  argument_list parent_child argument
+  argument_list parent_child )
+  argument parent_child RequestId

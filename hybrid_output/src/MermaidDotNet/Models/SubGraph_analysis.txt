@@ -1,0 +1,514 @@
+Original File: src/MermaidDotNet/Models/SubGraph.cs
+==================================================
+
+=== Code Structure Analysis ===
+
+
+EXPRESSIONS:
+  - compilation_unit (node_0)
+  - namespace (node_2)
+  - qualified_name (node_3)
+  - rmaidDotNet.M (node_4)
+  - . (node_5)
+  - dels
+{ (node_6)
+  - declaration_list (node_7)
+  - { (node_8)
+  - modifier (node_10)
+  - public (node_11)
+  - class (node_12)
+  - bGraph
+  (node_13)
+  - declaration_list (node_14)
+  - { (node_15)
+  - modifier (node_17)
+  - public (node_18)
+  - predefined_type (node_19)
+  - me { (node_20)
+  - accessor_list (node_21)
+  - { (node_22)
+  - accessor_declaration (node_23)
+  - get (node_24)
+  - ; (node_25)
+  - accessor_declaration (node_26)
+  - set (node_27)
+  - ; (node_28)
+  - } (node_29)
+  - comment (node_30)
+  - modifier (node_32)
+  - public (node_33)
+  - nullable_type (node_34)
+  - predefined_type (node_35)
+  - ? (node_36)
+  - rection { (node_37)
+  - accessor_list (node_38)
+  - { (node_39)
+  - accessor_declaration (node_40)
+  - get (node_41)
+  - ; (node_42)
+  - accessor_declaration (node_43)
+  - set (node_44)
+  - ; (node_45)
+  - } (node_46)
+  - = (node_47)
+  - null_literal (node_48)
+  - ; (node_49)
+  - modifier (node_51)
+  - public (node_52)
+  - generic_name (node_53)
+  - st<N (node_54)
+  - type_argument_list (node_55)
+  - < (node_56)
+  - de>  (node_57)
+  - > (node_58)
+  - des { (node_59)
+  - accessor_list (node_60)
+  - { (node_61)
+  - accessor_declaration (node_62)
+  - get (node_63)
+  - ; (node_64)
+  - accessor_declaration (node_65)
+  - set (node_66)
+  - ; (node_67)
+  - } (node_68)
+  - = (node_69)
+  - implicit_object_creation_expression (node_70)
+  - new (node_71)
+  - argument_list (node_72)
+  - ( (node_73)
+  - ) (node_74)
+  - ; (node_75)
+  - modifier (node_77)
+  - public (node_78)
+  - generic_name (node_79)
+  - st<L (node_80)
+  - type_argument_list (node_81)
+  - < (node_82)
+  - nk>  (node_83)
+  - > (node_84)
+  - nks { (node_85)
+  - accessor_list (node_86)
+  - { (node_87)
+  - accessor_declaration (node_88)
+  - get (node_89)
+  - ; (node_90)
+  - accessor_declaration (node_91)
+  - set (node_92)
+  - ; (node_93)
+  - } (node_94)
+  - = (node_95)
+  - implicit_object_creation_expression (node_96)
+  - new (node_97)
+  - argument_list (node_98)
+  - ( (node_99)
+  - ) (node_100)
+  - ; (node_101)
+  - modifier (node_103)
+  - public (node_104)
+  - bGraph(s (node_105)
+  - parameter_list (node_106)
+  - ( (node_107)
+  - predefined_type (node_109)
+  - me,  (node_110)
+  - , (node_111)
+  - nullable_type (node_113)
+  - predefined_type (node_114)
+  - ? (node_115)
+  - rection = (node_116)
+  - = (node_117)
+  - null_literal (node_118)
+  - ) (node_119)
+  - block (node_120)
+  - { (node_121)
+  - me = (node_124)
+  - = (node_125)
+  - member_access_expression (node_127)
+  - me.R (node_128)
+  - . (node_129)
+  - place(" (node_130)
+  - argument_list (node_131)
+  - ( (node_132)
+  - argument (node_133)
+  - string_literal (node_134)
+  - " (node_135)
+  - string_literal_content (node_136)
+  - " (node_137)
+  - , (node_138)
+  - argument (node_139)
+  - string_literal (node_140)
+  - " (node_141)
+  - " (node_142)
+  - ) (node_143)
+  - ; (node_144)
+  - rection = (node_147)
+  - = (node_148)
+  - rection;
+ (node_149)
+  - ; (node_150)
+  - } (node_151)
+  - modifier (node_153)
+  - public (node_154)
+  - bGraph(s (node_155)
+  - parameter_list (node_156)
+  - ( (node_157)
+  - predefined_type (node_159)
+  - me,  (node_160)
+  - , (node_161)
+  - generic_name (node_163)
+  - st<N (node_164)
+  - type_argument_list (node_165)
+  - < (node_166)
+  - de>  (node_167)
+  - > (node_168)
+  - des,  (node_169)
+  - , (node_170)
+  - generic_name (node_172)
+  - st<L (node_173)
+  - type_argument_list (node_174)
+  - < (node_175)
+  - nk>  (node_176)
+  - > (node_177)
+  - nks,  (node_178)
+  - , (node_179)
+  - nullable_type (node_181)
+  - predefined_type (node_182)
+  - ? (node_183)
+  - rection = (node_184)
+  - = (node_185)
+  - null_literal (node_186)
+  - ) (node_187)
+  - block (node_188)
+  - { (node_189)
+  - me = (node_192)
+  - = (node_193)
+  - member_access_expression (node_195)
+  - me.R (node_196)
+  - . (node_197)
+  - place(" (node_198)
+  - argument_list (node_199)
+  - ( (node_200)
+  - argument (node_201)
+  - string_literal (node_202)
+  - " (node_203)
+  - string_literal_content (node_204)
+  - " (node_205)
+  - , (node_206)
+  - argument (node_207)
+  - string_literal (node_208)
+  - " (node_209)
+  - " (node_210)
+  - ) (node_211)
+  - ; (node_212)
+  - des = (node_215)
+  - = (node_216)
+  - des;
+ (node_217)
+  - ; (node_218)
+  - nks = (node_221)
+  - = (node_222)
+  - nks;
+ (node_223)
+  - ; (node_224)
+  - rection = (node_227)
+  - = (node_228)
+  - rection;
+ (node_229)
+  - ; (node_230)
+  - } (node_231)
+  - } (node_232)
+  - } (node_233)
+
+NAMESPACES:
+  - rmaidDotNet.Models
+{ (node_1)
+
+CLASSS:
+  - bGraph
+  (node_9)
+    modifiers: ['blic c']
+    base_classes: []
+
+PROPERTYS:
+  - property_declaration (node_16)
+  - property_declaration (node_31)
+  - property_declaration (node_50)
+  - property_declaration (node_76)
+
+METHODS:
+  - bGraph(s (node_102)
+  - bGraph(s (node_152)
+
+PARAMETERS:
+  - parameter (node_108)
+  - parameter (node_112)
+  - parameter (node_158)
+  - parameter (node_162)
+  - parameter (node_171)
+  - parameter (node_180)
+
+STATEMENTS:
+  - expression_statement (node_122)
+  - assignment_expression (node_123)
+  - expression_statement (node_145)
+  - assignment_expression (node_146)
+  - expression_statement (node_190)
+  - assignment_expression (node_191)
+  - expression_statement (node_213)
+  - assignment_expression (node_214)
+  - expression_statement (node_219)
+  - assignment_expression (node_220)
+  - expression_statement (node_225)
+  - assignment_expression (node_226)
+
+METHOD_CALLS:
+  - invocation_expression (node_126)
+  - invocation_expression (node_194)
+
+RELATIONSHIPS:
+  compilation_unit parent_child rmaidDotNet.Models
+{
+  rmaidDotNet.Models
+{ parent_child namespace
+  rmaidDotNet.Models
+{ parent_child qualified_name
+  rmaidDotNet.Models
+{ parent_child declaration_list
+  qualified_name parent_child rmaidDotNet.M
+  qualified_name parent_child .
+  qualified_name parent_child dels
+{
+  declaration_list parent_child {
+  declaration_list parent_child bGraph
+ 
+  declaration_list parent_child }
+  bGraph
+  parent_child modifier
+  bGraph
+  parent_child class
+  bGraph
+  parent_child bGraph
+ 
+  bGraph
+  parent_child declaration_list
+  modifier parent_child public
+  declaration_list parent_child {
+  declaration_list parent_child property_declaration
+  declaration_list parent_child comment
+  declaration_list parent_child property_declaration
+  declaration_list parent_child property_declaration
+  declaration_list parent_child property_declaration
+  declaration_list parent_child bGraph(s
+  declaration_list parent_child bGraph(s
+  declaration_list parent_child }
+  property_declaration parent_child modifier
+  property_declaration parent_child predefined_type
+  property_declaration parent_child me {
+  property_declaration parent_child accessor_list
+  modifier parent_child public
+  accessor_list parent_child {
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child }
+  accessor_declaration parent_child get
+  accessor_declaration parent_child ;
+  accessor_declaration parent_child set
+  accessor_declaration parent_child ;
+  property_declaration parent_child modifier
+  property_declaration parent_child nullable_type
+  property_declaration parent_child rection {
+  property_declaration parent_child accessor_list
+  property_declaration parent_child =
+  property_declaration parent_child null_literal
+  property_declaration parent_child ;
+  modifier parent_child public
+  nullable_type parent_child predefined_type
+  nullable_type parent_child ?
+  accessor_list parent_child {
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child }
+  accessor_declaration parent_child get
+  accessor_declaration parent_child ;
+  accessor_declaration parent_child set
+  accessor_declaration parent_child ;
+  property_declaration parent_child modifier
+  property_declaration parent_child generic_name
+  property_declaration parent_child des {
+  property_declaration parent_child accessor_list
+  property_declaration parent_child =
+  property_declaration parent_child implicit_object_creation_expression
+  property_declaration parent_child ;
+  modifier parent_child public
+  generic_name parent_child st<N
+  generic_name parent_child type_argument_list
+  type_argument_list parent_child <
+  type_argument_list parent_child de> 
+  type_argument_list parent_child >
+  accessor_list parent_child {
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child }
+  accessor_declaration parent_child get
+  accessor_declaration parent_child ;
+  accessor_declaration parent_child set
+  accessor_declaration parent_child ;
+  implicit_object_creation_expression parent_child new
+  implicit_object_creation_expression parent_child argument_list
+  argument_list parent_child (
+  argument_list parent_child )
+  property_declaration parent_child modifier
+  property_declaration parent_child generic_name
+  property_declaration parent_child nks {
+  property_declaration parent_child accessor_list
+  property_declaration parent_child =
+  property_declaration parent_child implicit_object_creation_expression
+  property_declaration parent_child ;
+  modifier parent_child public
+  generic_name parent_child st<L
+  generic_name parent_child type_argument_list
+  type_argument_list parent_child <
+  type_argument_list parent_child nk> 
+  type_argument_list parent_child >
+  accessor_list parent_child {
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child accessor_declaration
+  accessor_list parent_child }
+  accessor_declaration parent_child get
+  accessor_declaration parent_child ;
+  accessor_declaration parent_child set
+  accessor_declaration parent_child ;
+  implicit_object_creation_expression parent_child new
+  implicit_object_creation_expression parent_child argument_list
+  argument_list parent_child (
+  argument_list parent_child )
+  bGraph(s parent_child modifier
+  bGraph(s parent_child bGraph(s
+  bGraph(s parent_child parameter_list
+  bGraph(s parent_child block
+  modifier parent_child public
+  parameter_list parent_child (
+  parameter_list parent_child parameter
+  parameter_list parent_child ,
+  parameter_list parent_child parameter
+  parameter_list parent_child )
+  parameter parent_child predefined_type
+  parameter parent_child me, 
+  parameter parent_child nullable_type
+  parameter parent_child rection =
+  parameter parent_child =
+  parameter parent_child null_literal
+  nullable_type parent_child predefined_type
+  nullable_type parent_child ?
+  block parent_child {
+  block parent_child expression_statement
+  block parent_child expression_statement
+  block parent_child }
+  expression_statement parent_child assignment_expression
+  expression_statement parent_child ;
+  assignment_expression parent_child me =
+  assignment_expression parent_child =
+  assignment_expression parent_child invocation_expression
+  invocation_expression parent_child member_access_expression
+  invocation_expression parent_child argument_list
+  member_access_expression parent_child me.R
+  member_access_expression parent_child .
+  member_access_expression parent_child place("
+  argument_list parent_child (
+  argument_list parent_child argument
+  argument_list parent_child ,
+  argument_list parent_child argument
+  argument_list parent_child )
+  argument parent_child string_literal
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  argument parent_child string_literal
+  string_literal parent_child "
+  string_literal parent_child "
+  expression_statement parent_child assignment_expression
+  expression_statement parent_child ;
+  assignment_expression parent_child rection =
+  assignment_expression parent_child =
+  assignment_expression parent_child rection;
+
+  bGraph(s parent_child modifier
+  bGraph(s parent_child bGraph(s
+  bGraph(s parent_child parameter_list
+  bGraph(s parent_child block
+  modifier parent_child public
+  parameter_list parent_child (
+  parameter_list parent_child parameter
+  parameter_list parent_child ,
+  parameter_list parent_child parameter
+  parameter_list parent_child ,
+  parameter_list parent_child parameter
+  parameter_list parent_child ,
+  parameter_list parent_child parameter
+  parameter_list parent_child )
+  parameter parent_child predefined_type
+  parameter parent_child me, 
+  parameter parent_child generic_name
+  parameter parent_child des, 
+  generic_name parent_child st<N
+  generic_name parent_child type_argument_list
+  type_argument_list parent_child <
+  type_argument_list parent_child de> 
+  type_argument_list parent_child >
+  parameter parent_child generic_name
+  parameter parent_child nks, 
+  generic_name parent_child st<L
+  generic_name parent_child type_argument_list
+  type_argument_list parent_child <
+  type_argument_list parent_child nk> 
+  type_argument_list parent_child >
+  parameter parent_child nullable_type
+  parameter parent_child rection =
+  parameter parent_child =
+  parameter parent_child null_literal
+  nullable_type parent_child predefined_type
+  nullable_type parent_child ?
+  block parent_child {
+  block parent_child expression_statement
+  block parent_child expression_statement
+  block parent_child expression_statement
+  block parent_child expression_statement
+  block parent_child }
+  expression_statement parent_child assignment_expression
+  expression_statement parent_child ;
+  assignment_expression parent_child me =
+  assignment_expression parent_child =
+  assignment_expression parent_child invocation_expression
+  invocation_expression parent_child member_access_expression
+  invocation_expression parent_child argument_list
+  member_access_expression parent_child me.R
+  member_access_expression parent_child .
+  member_access_expression parent_child place("
+  argument_list parent_child (
+  argument_list parent_child argument
+  argument_list parent_child ,
+  argument_list parent_child argument
+  argument_list parent_child )
+  argument parent_child string_literal
+  string_literal parent_child "
+  string_literal parent_child string_literal_content
+  string_literal parent_child "
+  argument parent_child string_literal
+  string_literal parent_child "
+  string_literal parent_child "
+  expression_statement parent_child assignment_expression
+  expression_statement parent_child ;
+  assignment_expression parent_child des =
+  assignment_expression parent_child =
+  assignment_expression parent_child des;
+
+  expression_statement parent_child assignment_expression
+  expression_statement parent_child ;
+  assignment_expression parent_child nks =
+  assignment_expression parent_child =
+  assignment_expression parent_child nks;
+
+  expression_statement parent_child assignment_expression
+  expression_statement parent_child ;
+  assignment_expression parent_child rection =
+  assignment_expression parent_child =
+  assignment_expression parent_child rection;

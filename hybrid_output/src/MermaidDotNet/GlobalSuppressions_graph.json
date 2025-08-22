@@ -1,0 +1,3033 @@
+{
+  "nodes": [
+    {
+      "id": "node_0",
+      "node_type": "expression",
+      "name": "compilation_unit",
+      "text": "This file is used by Code Analysis to maintain SuppressMessage\n// attributes that are applied to this project.\n// Project-level suppressions either have no target or are given\n// a specific target and scoped to a namespace, type, member, etc.\n\nusing System.Diagnostics.CodeAnalysis;\n\n[assembly: SuppressMessage(\"Style\", \"IDE0066:Convert switch statement to expression\", Justification = \"This suggestion doesn't improve readability/maintainability\", Scope = \"member\", Target = \"~M:MermaidDotNet.Models.Node.CloseShape~System.String\")]\n[assembly: SuppressMessage(\"Style\", \"IDE0066:Convert switch statement to expression\", Justification = \"This suggestion doesn't improve readability/maintainability\", Scope = \"member\", Target = \"~M:MermaidDotNet.Models.Node.OpenShape~System.String\")]",
+      "start_point": [
+        0,
+        3
+      ],
+      "end_point": [
+        9,
+        0
+      ],
+      "parent_id": null,
+      "children_ids": [
+        "node_1",
+        "node_2",
+        "node_3",
+        "node_4",
+        "node_5",
+        "node_15",
+        "node_63"
+      ],
+      "metadata": {
+        "tree_sitter_type": "compilation_unit",
+        "has_children": true,
+        "child_count": 7
+      }
+    },
+    {
+      "id": "node_1",
+      "node_type": "expression",
+      "name": "comment",
+      "text": "This file is used by Code Analysis to maintain SuppressMessage\n/",
+      "start_point": [
+        0,
+        3
+      ],
+      "end_point": [
+        0,
+        68
+      ],
+      "parent_id": "node_0",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "comment",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_2",
+      "node_type": "expression",
+      "name": "comment",
+      "text": "attributes that are applied to this project.\n/",
+      "start_point": [
+        1,
+        0
+      ],
+      "end_point": [
+        1,
+        47
+      ],
+      "parent_id": "node_0",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "comment",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_3",
+      "node_type": "expression",
+      "name": "comment",
+      "text": "Project-level suppressions either have no target or are given\n/",
+      "start_point": [
+        2,
+        0
+      ],
+      "end_point": [
+        2,
+        64
+      ],
+      "parent_id": "node_0",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "comment",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_4",
+      "node_type": "expression",
+      "name": "comment",
+      "text": "a specific target and scoped to a namespace, type, member, etc.",
+      "start_point": [
+        3,
+        0
+      ],
+      "end_point": [
+        3,
+        66
+      ],
+      "parent_id": "node_0",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "comment",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_5",
+      "node_type": "using",
+      "name": "using_directive",
+      "text": "ing System.Diagnostics.CodeAnalysis;",
+      "start_point": [
+        5,
+        0
+      ],
+      "end_point": [
+        5,
+        38
+      ],
+      "parent_id": "node_0",
+      "children_ids": [
+        "node_6",
+        "node_7",
+        "node_14"
+      ],
+      "metadata": {
+        "tree_sitter_type": "using_directive",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_6",
+      "node_type": "expression",
+      "name": "using",
+      "text": "ing S",
+      "start_point": [
+        5,
+        0
+      ],
+      "end_point": [
+        5,
+        5
+      ],
+      "parent_id": "node_5",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "using",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_7",
+      "node_type": "expression",
+      "name": "qualified_name",
+      "text": "stem.Diagnostics.CodeAnalysis;",
+      "start_point": [
+        5,
+        6
+      ],
+      "end_point": [
+        5,
+        37
+      ],
+      "parent_id": "node_5",
+      "children_ids": [
+        "node_8",
+        "node_12",
+        "node_13"
+      ],
+      "metadata": {
+        "tree_sitter_type": "qualified_name",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_8",
+      "node_type": "expression",
+      "name": "qualified_name",
+      "text": "stem.Diagnostics.C",
+      "start_point": [
+        5,
+        6
+      ],
+      "end_point": [
+        5,
+        24
+      ],
+      "parent_id": "node_7",
+      "children_ids": [
+        "node_9",
+        "node_10",
+        "node_11"
+      ],
+      "metadata": {
+        "tree_sitter_type": "qualified_name",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_9",
+      "node_type": "expression",
+      "name": "stem.D",
+      "text": "stem.D",
+      "start_point": [
+        5,
+        6
+      ],
+      "end_point": [
+        5,
+        12
+      ],
+      "parent_id": "node_8",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_10",
+      "node_type": "expression",
+      "name": ".",
+      "text": "i",
+      "start_point": [
+        5,
+        12
+      ],
+      "end_point": [
+        5,
+        13
+      ],
+      "parent_id": "node_8",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ".",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_11",
+      "node_type": "expression",
+      "name": "agnostics.C",
+      "text": "agnostics.C",
+      "start_point": [
+        5,
+        13
+      ],
+      "end_point": [
+        5,
+        24
+      ],
+      "parent_id": "node_8",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_12",
+      "node_type": "expression",
+      "name": ".",
+      "text": "o",
+      "start_point": [
+        5,
+        24
+      ],
+      "end_point": [
+        5,
+        25
+      ],
+      "parent_id": "node_7",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ".",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_13",
+      "node_type": "expression",
+      "name": "deAnalysis;\n",
+      "text": "deAnalysis;",
+      "start_point": [
+        5,
+        25
+      ],
+      "end_point": [
+        5,
+        37
+      ],
+      "parent_id": "node_7",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_14",
+      "node_type": "expression",
+      "name": ";",
+      "text": "",
+      "start_point": [
+        5,
+        37
+      ],
+      "end_point": [
+        5,
+        38
+      ],
+      "parent_id": "node_5",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ";",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_15",
+      "node_type": "expression",
+      "name": "global_attribute",
+      "text": "ssembly: SuppressMessage(\"Style\", \"IDE0066:Convert switch statement to expression\", Justification = \"This suggestion doesn't improve readability/maintainability\", Scope = \"member\", Target = \"~M:MermaidDotNet.Models.Node.CloseShape~System.String\")]\n[",
+      "start_point": [
+        7,
+        0
+      ],
+      "end_point": [
+        7,
+        249
+      ],
+      "parent_id": "node_0",
+      "children_ids": [
+        "node_16",
+        "node_17",
+        "node_18",
+        "node_19",
+        "node_62"
+      ],
+      "metadata": {
+        "tree_sitter_type": "global_attribute",
+        "has_children": true,
+        "child_count": 5
+      }
+    },
+    {
+      "id": "node_16",
+      "node_type": "expression",
+      "name": "[",
+      "text": "s",
+      "start_point": [
+        7,
+        0
+      ],
+      "end_point": [
+        7,
+        1
+      ],
+      "parent_id": "node_15",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "[",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_17",
+      "node_type": "expression",
+      "name": "assembly",
+      "text": "sembly:",
+      "start_point": [
+        7,
+        1
+      ],
+      "end_point": [
+        7,
+        9
+      ],
+      "parent_id": "node_15",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "assembly",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_18",
+      "node_type": "expression",
+      "name": ":",
+      "text": "S",
+      "start_point": [
+        7,
+        9
+      ],
+      "end_point": [
+        7,
+        10
+      ],
+      "parent_id": "node_15",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ":",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_19",
+      "node_type": "expression",
+      "name": "attribute",
+      "text": "ppressMessage(\"Style\", \"IDE0066:Convert switch statement to expression\", Justification = \"This suggestion doesn't improve readability/maintainability\", Scope = \"member\", Target = \"~M:MermaidDotNet.Models.Node.CloseShape~System.String\")]",
+      "start_point": [
+        7,
+        11
+      ],
+      "end_point": [
+        7,
+        248
+      ],
+      "parent_id": "node_15",
+      "children_ids": [
+        "node_20",
+        "node_21"
+      ],
+      "metadata": {
+        "tree_sitter_type": "attribute",
+        "has_children": true,
+        "child_count": 2
+      }
+    },
+    {
+      "id": "node_20",
+      "node_type": "expression",
+      "name": "ppressMessage(\"",
+      "text": "ppressMessage(\"",
+      "start_point": [
+        7,
+        11
+      ],
+      "end_point": [
+        7,
+        26
+      ],
+      "parent_id": "node_19",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_21",
+      "node_type": "expression",
+      "name": "attribute_argument_list",
+      "text": "Style\", \"IDE0066:Convert switch statement to expression\", Justification = \"This suggestion doesn't improve readability/maintainability\", Scope = \"member\", Target = \"~M:MermaidDotNet.Models.Node.CloseShape~System.String\")]",
+      "start_point": [
+        7,
+        26
+      ],
+      "end_point": [
+        7,
+        248
+      ],
+      "parent_id": "node_19",
+      "children_ids": [
+        "node_22",
+        "node_23",
+        "node_28",
+        "node_29",
+        "node_34",
+        "node_35",
+        "node_43",
+        "node_44",
+        "node_52",
+        "node_53",
+        "node_61"
+      ],
+      "metadata": {
+        "tree_sitter_type": "attribute_argument_list",
+        "has_children": true,
+        "child_count": 11
+      }
+    },
+    {
+      "id": "node_22",
+      "node_type": "expression",
+      "name": "(",
+      "text": "S",
+      "start_point": [
+        7,
+        26
+      ],
+      "end_point": [
+        7,
+        27
+      ],
+      "parent_id": "node_21",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "(",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_23",
+      "node_type": "expression",
+      "name": "attribute_argument",
+      "text": "tyle\",",
+      "start_point": [
+        7,
+        27
+      ],
+      "end_point": [
+        7,
+        34
+      ],
+      "parent_id": "node_21",
+      "children_ids": [
+        "node_24"
+      ],
+      "metadata": {
+        "tree_sitter_type": "attribute_argument",
+        "has_children": true,
+        "child_count": 1
+      }
+    },
+    {
+      "id": "node_24",
+      "node_type": "expression",
+      "name": "string_literal",
+      "text": "tyle\",",
+      "start_point": [
+        7,
+        27
+      ],
+      "end_point": [
+        7,
+        34
+      ],
+      "parent_id": "node_23",
+      "children_ids": [
+        "node_25",
+        "node_26",
+        "node_27"
+      ],
+      "metadata": {
+        "tree_sitter_type": "string_literal",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_25",
+      "node_type": "expression",
+      "name": "\"",
+      "text": "t",
+      "start_point": [
+        7,
+        27
+      ],
+      "end_point": [
+        7,
+        28
+      ],
+      "parent_id": "node_24",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "\"",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_26",
+      "node_type": "expression",
+      "name": "string_literal_content",
+      "text": "yle\",",
+      "start_point": [
+        7,
+        28
+      ],
+      "end_point": [
+        7,
+        33
+      ],
+      "parent_id": "node_24",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "string_literal_content",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_27",
+      "node_type": "expression",
+      "name": "\"",
+      "text": "",
+      "start_point": [
+        7,
+        33
+      ],
+      "end_point": [
+        7,
+        34
+      ],
+      "parent_id": "node_24",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "\"",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_28",
+      "node_type": "expression",
+      "name": ",",
+      "text": "\"",
+      "start_point": [
+        7,
+        34
+      ],
+      "end_point": [
+        7,
+        35
+      ],
+      "parent_id": "node_21",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ",",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_29",
+      "node_type": "expression",
+      "name": "attribute_argument",
+      "text": "DE0066:Convert switch statement to expression\",",
+      "start_point": [
+        7,
+        36
+      ],
+      "end_point": [
+        7,
+        84
+      ],
+      "parent_id": "node_21",
+      "children_ids": [
+        "node_30"
+      ],
+      "metadata": {
+        "tree_sitter_type": "attribute_argument",
+        "has_children": true,
+        "child_count": 1
+      }
+    },
+    {
+      "id": "node_30",
+      "node_type": "expression",
+      "name": "string_literal",
+      "text": "DE0066:Convert switch statement to expression\",",
+      "start_point": [
+        7,
+        36
+      ],
+      "end_point": [
+        7,
+        84
+      ],
+      "parent_id": "node_29",
+      "children_ids": [
+        "node_31",
+        "node_32",
+        "node_33"
+      ],
+      "metadata": {
+        "tree_sitter_type": "string_literal",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_31",
+      "node_type": "expression",
+      "name": "\"",
+      "text": "D",
+      "start_point": [
+        7,
+        36
+      ],
+      "end_point": [
+        7,
+        37
+      ],
+      "parent_id": "node_30",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "\"",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_32",
+      "node_type": "expression",
+      "name": "string_literal_content",
+      "text": "E0066:Convert switch statement to expression\",",
+      "start_point": [
+        7,
+        37
+      ],
+      "end_point": [
+        7,
+        83
+      ],
+      "parent_id": "node_30",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "string_literal_content",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_33",
+      "node_type": "expression",
+      "name": "\"",
+      "text": "",
+      "start_point": [
+        7,
+        83
+      ],
+      "end_point": [
+        7,
+        84
+      ],
+      "parent_id": "node_30",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "\"",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_34",
+      "node_type": "expression",
+      "name": ",",
+      "text": "J",
+      "start_point": [
+        7,
+        84
+      ],
+      "end_point": [
+        7,
+        85
+      ],
+      "parent_id": "node_21",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ",",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_35",
+      "node_type": "expression",
+      "name": "attribute_argument",
+      "text": "stification = \"This suggestion doesn't improve readability/maintainability\",",
+      "start_point": [
+        7,
+        86
+      ],
+      "end_point": [
+        7,
+        163
+      ],
+      "parent_id": "node_21",
+      "children_ids": [
+        "node_36"
+      ],
+      "metadata": {
+        "tree_sitter_type": "attribute_argument",
+        "has_children": true,
+        "child_count": 1
+      }
+    },
+    {
+      "id": "node_36",
+      "node_type": "statement",
+      "name": "assignment_expression",
+      "text": "stification = \"This suggestion doesn't improve readability/maintainability\",",
+      "start_point": [
+        7,
+        86
+      ],
+      "end_point": [
+        7,
+        163
+      ],
+      "parent_id": "node_35",
+      "children_ids": [
+        "node_37",
+        "node_38",
+        "node_39"
+      ],
+      "metadata": {
+        "tree_sitter_type": "assignment_expression",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_37",
+      "node_type": "expression",
+      "name": "stification =",
+      "text": "stification =",
+      "start_point": [
+        7,
+        86
+      ],
+      "end_point": [
+        7,
+        99
+      ],
+      "parent_id": "node_36",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_38",
+      "node_type": "expression",
+      "name": "=",
+      "text": "\"",
+      "start_point": [
+        7,
+        100
+      ],
+      "end_point": [
+        7,
+        101
+      ],
+      "parent_id": "node_36",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "=",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_39",
+      "node_type": "expression",
+      "name": "string_literal",
+      "text": "his suggestion doesn't improve readability/maintainability\",",
+      "start_point": [
+        7,
+        102
+      ],
+      "end_point": [
+        7,
+        163
+      ],
+      "parent_id": "node_36",
+      "children_ids": [
+        "node_40",
+        "node_41",
+        "node_42"
+      ],
+      "metadata": {
+        "tree_sitter_type": "string_literal",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_40",
+      "node_type": "expression",
+      "name": "\"",
+      "text": "h",
+      "start_point": [
+        7,
+        102
+      ],
+      "end_point": [
+        7,
+        103
+      ],
+      "parent_id": "node_39",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "\"",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_41",
+      "node_type": "expression",
+      "name": "string_literal_content",
+      "text": "is suggestion doesn't improve readability/maintainability\",",
+      "start_point": [
+        7,
+        103
+      ],
+      "end_point": [
+        7,
+        162
+      ],
+      "parent_id": "node_39",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "string_literal_content",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_42",
+      "node_type": "expression",
+      "name": "\"",
+      "text": "",
+      "start_point": [
+        7,
+        162
+      ],
+      "end_point": [
+        7,
+        163
+      ],
+      "parent_id": "node_39",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "\"",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_43",
+      "node_type": "expression",
+      "name": ",",
+      "text": "S",
+      "start_point": [
+        7,
+        163
+      ],
+      "end_point": [
+        7,
+        164
+      ],
+      "parent_id": "node_21",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ",",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_44",
+      "node_type": "expression",
+      "name": "attribute_argument",
+      "text": "ope = \"member\",",
+      "start_point": [
+        7,
+        165
+      ],
+      "end_point": [
+        7,
+        181
+      ],
+      "parent_id": "node_21",
+      "children_ids": [
+        "node_45"
+      ],
+      "metadata": {
+        "tree_sitter_type": "attribute_argument",
+        "has_children": true,
+        "child_count": 1
+      }
+    },
+    {
+      "id": "node_45",
+      "node_type": "statement",
+      "name": "assignment_expression",
+      "text": "ope = \"member\",",
+      "start_point": [
+        7,
+        165
+      ],
+      "end_point": [
+        7,
+        181
+      ],
+      "parent_id": "node_44",
+      "children_ids": [
+        "node_46",
+        "node_47",
+        "node_48"
+      ],
+      "metadata": {
+        "tree_sitter_type": "assignment_expression",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_46",
+      "node_type": "expression",
+      "name": "ope =",
+      "text": "ope =",
+      "start_point": [
+        7,
+        165
+      ],
+      "end_point": [
+        7,
+        170
+      ],
+      "parent_id": "node_45",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_47",
+      "node_type": "expression",
+      "name": "=",
+      "text": "\"",
+      "start_point": [
+        7,
+        171
+      ],
+      "end_point": [
+        7,
+        172
+      ],
+      "parent_id": "node_45",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "=",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_48",
+      "node_type": "expression",
+      "name": "string_literal",
+      "text": "ember\",",
+      "start_point": [
+        7,
+        173
+      ],
+      "end_point": [
+        7,
+        181
+      ],
+      "parent_id": "node_45",
+      "children_ids": [
+        "node_49",
+        "node_50",
+        "node_51"
+      ],
+      "metadata": {
+        "tree_sitter_type": "string_literal",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_49",
+      "node_type": "expression",
+      "name": "\"",
+      "text": "e",
+      "start_point": [
+        7,
+        173
+      ],
+      "end_point": [
+        7,
+        174
+      ],
+      "parent_id": "node_48",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "\"",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_50",
+      "node_type": "expression",
+      "name": "string_literal_content",
+      "text": "mber\",",
+      "start_point": [
+        7,
+        174
+      ],
+      "end_point": [
+        7,
+        180
+      ],
+      "parent_id": "node_48",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "string_literal_content",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_51",
+      "node_type": "expression",
+      "name": "\"",
+      "text": "",
+      "start_point": [
+        7,
+        180
+      ],
+      "end_point": [
+        7,
+        181
+      ],
+      "parent_id": "node_48",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "\"",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_52",
+      "node_type": "expression",
+      "name": ",",
+      "text": "T",
+      "start_point": [
+        7,
+        181
+      ],
+      "end_point": [
+        7,
+        182
+      ],
+      "parent_id": "node_21",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ",",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_53",
+      "node_type": "expression",
+      "name": "attribute_argument",
+      "text": "rget = \"~M:MermaidDotNet.Models.Node.CloseShape~System.String\")]",
+      "start_point": [
+        7,
+        183
+      ],
+      "end_point": [
+        7,
+        247
+      ],
+      "parent_id": "node_21",
+      "children_ids": [
+        "node_54"
+      ],
+      "metadata": {
+        "tree_sitter_type": "attribute_argument",
+        "has_children": true,
+        "child_count": 1
+      }
+    },
+    {
+      "id": "node_54",
+      "node_type": "statement",
+      "name": "assignment_expression",
+      "text": "rget = \"~M:MermaidDotNet.Models.Node.CloseShape~System.String\")]",
+      "start_point": [
+        7,
+        183
+      ],
+      "end_point": [
+        7,
+        247
+      ],
+      "parent_id": "node_53",
+      "children_ids": [
+        "node_55",
+        "node_56",
+        "node_57"
+      ],
+      "metadata": {
+        "tree_sitter_type": "assignment_expression",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_55",
+      "node_type": "expression",
+      "name": "rget =",
+      "text": "rget =",
+      "start_point": [
+        7,
+        183
+      ],
+      "end_point": [
+        7,
+        189
+      ],
+      "parent_id": "node_54",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_56",
+      "node_type": "expression",
+      "name": "=",
+      "text": "\"",
+      "start_point": [
+        7,
+        190
+      ],
+      "end_point": [
+        7,
+        191
+      ],
+      "parent_id": "node_54",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "=",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_57",
+      "node_type": "expression",
+      "name": "string_literal",
+      "text": "M:MermaidDotNet.Models.Node.CloseShape~System.String\")]",
+      "start_point": [
+        7,
+        192
+      ],
+      "end_point": [
+        7,
+        247
+      ],
+      "parent_id": "node_54",
+      "children_ids": [
+        "node_58",
+        "node_59",
+        "node_60"
+      ],
+      "metadata": {
+        "tree_sitter_type": "string_literal",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_58",
+      "node_type": "expression",
+      "name": "\"",
+      "text": "M",
+      "start_point": [
+        7,
+        192
+      ],
+      "end_point": [
+        7,
+        193
+      ],
+      "parent_id": "node_57",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "\"",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_59",
+      "node_type": "expression",
+      "name": "string_literal_content",
+      "text": ":MermaidDotNet.Models.Node.CloseShape~System.String\")",
+      "start_point": [
+        7,
+        193
+      ],
+      "end_point": [
+        7,
+        246
+      ],
+      "parent_id": "node_57",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "string_literal_content",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_60",
+      "node_type": "expression",
+      "name": "\"",
+      "text": "]",
+      "start_point": [
+        7,
+        246
+      ],
+      "end_point": [
+        7,
+        247
+      ],
+      "parent_id": "node_57",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "\"",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_61",
+      "node_type": "expression",
+      "name": ")",
+      "text": "",
+      "start_point": [
+        7,
+        247
+      ],
+      "end_point": [
+        7,
+        248
+      ],
+      "parent_id": "node_21",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ")",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_62",
+      "node_type": "expression",
+      "name": "]",
+      "text": "[",
+      "start_point": [
+        7,
+        248
+      ],
+      "end_point": [
+        7,
+        249
+      ],
+      "parent_id": "node_15",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "]",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_63",
+      "node_type": "expression",
+      "name": "global_attribute",
+      "text": "ssembly: SuppressMessage(\"Style\", \"IDE0066:Convert switch statement to expression\", Justification = \"This suggestion doesn't improve readability/maintainability\", Scope = \"member\", Target = \"~M:MermaidDotNet.Models.Node.OpenShape~System.String\")]",
+      "start_point": [
+        8,
+        0
+      ],
+      "end_point": [
+        8,
+        248
+      ],
+      "parent_id": "node_0",
+      "children_ids": [
+        "node_64",
+        "node_65",
+        "node_66",
+        "node_67",
+        "node_110"
+      ],
+      "metadata": {
+        "tree_sitter_type": "global_attribute",
+        "has_children": true,
+        "child_count": 5
+      }
+    },
+    {
+      "id": "node_64",
+      "node_type": "expression",
+      "name": "[",
+      "text": "s",
+      "start_point": [
+        8,
+        0
+      ],
+      "end_point": [
+        8,
+        1
+      ],
+      "parent_id": "node_63",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "[",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_65",
+      "node_type": "expression",
+      "name": "assembly",
+      "text": "sembly:",
+      "start_point": [
+        8,
+        1
+      ],
+      "end_point": [
+        8,
+        9
+      ],
+      "parent_id": "node_63",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "assembly",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_66",
+      "node_type": "expression",
+      "name": ":",
+      "text": "S",
+      "start_point": [
+        8,
+        9
+      ],
+      "end_point": [
+        8,
+        10
+      ],
+      "parent_id": "node_63",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ":",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_67",
+      "node_type": "expression",
+      "name": "attribute",
+      "text": "ppressMessage(\"Style\", \"IDE0066:Convert switch statement to expression\", Justification = \"This suggestion doesn't improve readability/maintainability\", Scope = \"member\", Target = \"~M:MermaidDotNet.Models.Node.OpenShape~System.String\")]",
+      "start_point": [
+        8,
+        11
+      ],
+      "end_point": [
+        8,
+        247
+      ],
+      "parent_id": "node_63",
+      "children_ids": [
+        "node_68",
+        "node_69"
+      ],
+      "metadata": {
+        "tree_sitter_type": "attribute",
+        "has_children": true,
+        "child_count": 2
+      }
+    },
+    {
+      "id": "node_68",
+      "node_type": "expression",
+      "name": "ppressMessage(\"",
+      "text": "ppressMessage(\"",
+      "start_point": [
+        8,
+        11
+      ],
+      "end_point": [
+        8,
+        26
+      ],
+      "parent_id": "node_67",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_69",
+      "node_type": "expression",
+      "name": "attribute_argument_list",
+      "text": "Style\", \"IDE0066:Convert switch statement to expression\", Justification = \"This suggestion doesn't improve readability/maintainability\", Scope = \"member\", Target = \"~M:MermaidDotNet.Models.Node.OpenShape~System.String\")]",
+      "start_point": [
+        8,
+        26
+      ],
+      "end_point": [
+        8,
+        247
+      ],
+      "parent_id": "node_67",
+      "children_ids": [
+        "node_70",
+        "node_71",
+        "node_76",
+        "node_77",
+        "node_82",
+        "node_83",
+        "node_91",
+        "node_92",
+        "node_100",
+        "node_101",
+        "node_109"
+      ],
+      "metadata": {
+        "tree_sitter_type": "attribute_argument_list",
+        "has_children": true,
+        "child_count": 11
+      }
+    },
+    {
+      "id": "node_70",
+      "node_type": "expression",
+      "name": "(",
+      "text": "S",
+      "start_point": [
+        8,
+        26
+      ],
+      "end_point": [
+        8,
+        27
+      ],
+      "parent_id": "node_69",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "(",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_71",
+      "node_type": "expression",
+      "name": "attribute_argument",
+      "text": "tyle\",",
+      "start_point": [
+        8,
+        27
+      ],
+      "end_point": [
+        8,
+        34
+      ],
+      "parent_id": "node_69",
+      "children_ids": [
+        "node_72"
+      ],
+      "metadata": {
+        "tree_sitter_type": "attribute_argument",
+        "has_children": true,
+        "child_count": 1
+      }
+    },
+    {
+      "id": "node_72",
+      "node_type": "expression",
+      "name": "string_literal",
+      "text": "tyle\",",
+      "start_point": [
+        8,
+        27
+      ],
+      "end_point": [
+        8,
+        34
+      ],
+      "parent_id": "node_71",
+      "children_ids": [
+        "node_73",
+        "node_74",
+        "node_75"
+      ],
+      "metadata": {
+        "tree_sitter_type": "string_literal",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_73",
+      "node_type": "expression",
+      "name": "\"",
+      "text": "t",
+      "start_point": [
+        8,
+        27
+      ],
+      "end_point": [
+        8,
+        28
+      ],
+      "parent_id": "node_72",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "\"",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_74",
+      "node_type": "expression",
+      "name": "string_literal_content",
+      "text": "yle\",",
+      "start_point": [
+        8,
+        28
+      ],
+      "end_point": [
+        8,
+        33
+      ],
+      "parent_id": "node_72",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "string_literal_content",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_75",
+      "node_type": "expression",
+      "name": "\"",
+      "text": "",
+      "start_point": [
+        8,
+        33
+      ],
+      "end_point": [
+        8,
+        34
+      ],
+      "parent_id": "node_72",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "\"",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_76",
+      "node_type": "expression",
+      "name": ",",
+      "text": "\"",
+      "start_point": [
+        8,
+        34
+      ],
+      "end_point": [
+        8,
+        35
+      ],
+      "parent_id": "node_69",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ",",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_77",
+      "node_type": "expression",
+      "name": "attribute_argument",
+      "text": "DE0066:Convert switch statement to expression\",",
+      "start_point": [
+        8,
+        36
+      ],
+      "end_point": [
+        8,
+        84
+      ],
+      "parent_id": "node_69",
+      "children_ids": [
+        "node_78"
+      ],
+      "metadata": {
+        "tree_sitter_type": "attribute_argument",
+        "has_children": true,
+        "child_count": 1
+      }
+    },
+    {
+      "id": "node_78",
+      "node_type": "expression",
+      "name": "string_literal",
+      "text": "DE0066:Convert switch statement to expression\",",
+      "start_point": [
+        8,
+        36
+      ],
+      "end_point": [
+        8,
+        84
+      ],
+      "parent_id": "node_77",
+      "children_ids": [
+        "node_79",
+        "node_80",
+        "node_81"
+      ],
+      "metadata": {
+        "tree_sitter_type": "string_literal",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_79",
+      "node_type": "expression",
+      "name": "\"",
+      "text": "D",
+      "start_point": [
+        8,
+        36
+      ],
+      "end_point": [
+        8,
+        37
+      ],
+      "parent_id": "node_78",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "\"",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_80",
+      "node_type": "expression",
+      "name": "string_literal_content",
+      "text": "E0066:Convert switch statement to expression\",",
+      "start_point": [
+        8,
+        37
+      ],
+      "end_point": [
+        8,
+        83
+      ],
+      "parent_id": "node_78",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "string_literal_content",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_81",
+      "node_type": "expression",
+      "name": "\"",
+      "text": "",
+      "start_point": [
+        8,
+        83
+      ],
+      "end_point": [
+        8,
+        84
+      ],
+      "parent_id": "node_78",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "\"",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_82",
+      "node_type": "expression",
+      "name": ",",
+      "text": "J",
+      "start_point": [
+        8,
+        84
+      ],
+      "end_point": [
+        8,
+        85
+      ],
+      "parent_id": "node_69",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ",",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_83",
+      "node_type": "expression",
+      "name": "attribute_argument",
+      "text": "stification = \"This suggestion doesn't improve readability/maintainability\",",
+      "start_point": [
+        8,
+        86
+      ],
+      "end_point": [
+        8,
+        163
+      ],
+      "parent_id": "node_69",
+      "children_ids": [
+        "node_84"
+      ],
+      "metadata": {
+        "tree_sitter_type": "attribute_argument",
+        "has_children": true,
+        "child_count": 1
+      }
+    },
+    {
+      "id": "node_84",
+      "node_type": "statement",
+      "name": "assignment_expression",
+      "text": "stification = \"This suggestion doesn't improve readability/maintainability\",",
+      "start_point": [
+        8,
+        86
+      ],
+      "end_point": [
+        8,
+        163
+      ],
+      "parent_id": "node_83",
+      "children_ids": [
+        "node_85",
+        "node_86",
+        "node_87"
+      ],
+      "metadata": {
+        "tree_sitter_type": "assignment_expression",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_85",
+      "node_type": "expression",
+      "name": "stification =",
+      "text": "stification =",
+      "start_point": [
+        8,
+        86
+      ],
+      "end_point": [
+        8,
+        99
+      ],
+      "parent_id": "node_84",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_86",
+      "node_type": "expression",
+      "name": "=",
+      "text": "\"",
+      "start_point": [
+        8,
+        100
+      ],
+      "end_point": [
+        8,
+        101
+      ],
+      "parent_id": "node_84",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "=",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_87",
+      "node_type": "expression",
+      "name": "string_literal",
+      "text": "his suggestion doesn't improve readability/maintainability\",",
+      "start_point": [
+        8,
+        102
+      ],
+      "end_point": [
+        8,
+        163
+      ],
+      "parent_id": "node_84",
+      "children_ids": [
+        "node_88",
+        "node_89",
+        "node_90"
+      ],
+      "metadata": {
+        "tree_sitter_type": "string_literal",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_88",
+      "node_type": "expression",
+      "name": "\"",
+      "text": "h",
+      "start_point": [
+        8,
+        102
+      ],
+      "end_point": [
+        8,
+        103
+      ],
+      "parent_id": "node_87",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "\"",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_89",
+      "node_type": "expression",
+      "name": "string_literal_content",
+      "text": "is suggestion doesn't improve readability/maintainability\",",
+      "start_point": [
+        8,
+        103
+      ],
+      "end_point": [
+        8,
+        162
+      ],
+      "parent_id": "node_87",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "string_literal_content",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_90",
+      "node_type": "expression",
+      "name": "\"",
+      "text": "",
+      "start_point": [
+        8,
+        162
+      ],
+      "end_point": [
+        8,
+        163
+      ],
+      "parent_id": "node_87",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "\"",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_91",
+      "node_type": "expression",
+      "name": ",",
+      "text": "S",
+      "start_point": [
+        8,
+        163
+      ],
+      "end_point": [
+        8,
+        164
+      ],
+      "parent_id": "node_69",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ",",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_92",
+      "node_type": "expression",
+      "name": "attribute_argument",
+      "text": "ope = \"member\",",
+      "start_point": [
+        8,
+        165
+      ],
+      "end_point": [
+        8,
+        181
+      ],
+      "parent_id": "node_69",
+      "children_ids": [
+        "node_93"
+      ],
+      "metadata": {
+        "tree_sitter_type": "attribute_argument",
+        "has_children": true,
+        "child_count": 1
+      }
+    },
+    {
+      "id": "node_93",
+      "node_type": "statement",
+      "name": "assignment_expression",
+      "text": "ope = \"member\",",
+      "start_point": [
+        8,
+        165
+      ],
+      "end_point": [
+        8,
+        181
+      ],
+      "parent_id": "node_92",
+      "children_ids": [
+        "node_94",
+        "node_95",
+        "node_96"
+      ],
+      "metadata": {
+        "tree_sitter_type": "assignment_expression",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_94",
+      "node_type": "expression",
+      "name": "ope =",
+      "text": "ope =",
+      "start_point": [
+        8,
+        165
+      ],
+      "end_point": [
+        8,
+        170
+      ],
+      "parent_id": "node_93",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_95",
+      "node_type": "expression",
+      "name": "=",
+      "text": "\"",
+      "start_point": [
+        8,
+        171
+      ],
+      "end_point": [
+        8,
+        172
+      ],
+      "parent_id": "node_93",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "=",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_96",
+      "node_type": "expression",
+      "name": "string_literal",
+      "text": "ember\",",
+      "start_point": [
+        8,
+        173
+      ],
+      "end_point": [
+        8,
+        181
+      ],
+      "parent_id": "node_93",
+      "children_ids": [
+        "node_97",
+        "node_98",
+        "node_99"
+      ],
+      "metadata": {
+        "tree_sitter_type": "string_literal",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_97",
+      "node_type": "expression",
+      "name": "\"",
+      "text": "e",
+      "start_point": [
+        8,
+        173
+      ],
+      "end_point": [
+        8,
+        174
+      ],
+      "parent_id": "node_96",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "\"",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_98",
+      "node_type": "expression",
+      "name": "string_literal_content",
+      "text": "mber\",",
+      "start_point": [
+        8,
+        174
+      ],
+      "end_point": [
+        8,
+        180
+      ],
+      "parent_id": "node_96",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "string_literal_content",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_99",
+      "node_type": "expression",
+      "name": "\"",
+      "text": "",
+      "start_point": [
+        8,
+        180
+      ],
+      "end_point": [
+        8,
+        181
+      ],
+      "parent_id": "node_96",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "\"",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_100",
+      "node_type": "expression",
+      "name": ",",
+      "text": "T",
+      "start_point": [
+        8,
+        181
+      ],
+      "end_point": [
+        8,
+        182
+      ],
+      "parent_id": "node_69",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ",",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_101",
+      "node_type": "expression",
+      "name": "attribute_argument",
+      "text": "rget = \"~M:MermaidDotNet.Models.Node.OpenShape~System.String\")]",
+      "start_point": [
+        8,
+        183
+      ],
+      "end_point": [
+        8,
+        246
+      ],
+      "parent_id": "node_69",
+      "children_ids": [
+        "node_102"
+      ],
+      "metadata": {
+        "tree_sitter_type": "attribute_argument",
+        "has_children": true,
+        "child_count": 1
+      }
+    },
+    {
+      "id": "node_102",
+      "node_type": "statement",
+      "name": "assignment_expression",
+      "text": "rget = \"~M:MermaidDotNet.Models.Node.OpenShape~System.String\")]",
+      "start_point": [
+        8,
+        183
+      ],
+      "end_point": [
+        8,
+        246
+      ],
+      "parent_id": "node_101",
+      "children_ids": [
+        "node_103",
+        "node_104",
+        "node_105"
+      ],
+      "metadata": {
+        "tree_sitter_type": "assignment_expression",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_103",
+      "node_type": "expression",
+      "name": "rget =",
+      "text": "rget =",
+      "start_point": [
+        8,
+        183
+      ],
+      "end_point": [
+        8,
+        189
+      ],
+      "parent_id": "node_102",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "identifier",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_104",
+      "node_type": "expression",
+      "name": "=",
+      "text": "\"",
+      "start_point": [
+        8,
+        190
+      ],
+      "end_point": [
+        8,
+        191
+      ],
+      "parent_id": "node_102",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "=",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_105",
+      "node_type": "expression",
+      "name": "string_literal",
+      "text": "M:MermaidDotNet.Models.Node.OpenShape~System.String\")]",
+      "start_point": [
+        8,
+        192
+      ],
+      "end_point": [
+        8,
+        246
+      ],
+      "parent_id": "node_102",
+      "children_ids": [
+        "node_106",
+        "node_107",
+        "node_108"
+      ],
+      "metadata": {
+        "tree_sitter_type": "string_literal",
+        "has_children": true,
+        "child_count": 3
+      }
+    },
+    {
+      "id": "node_106",
+      "node_type": "expression",
+      "name": "\"",
+      "text": "M",
+      "start_point": [
+        8,
+        192
+      ],
+      "end_point": [
+        8,
+        193
+      ],
+      "parent_id": "node_105",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "\"",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_107",
+      "node_type": "expression",
+      "name": "string_literal_content",
+      "text": ":MermaidDotNet.Models.Node.OpenShape~System.String\")",
+      "start_point": [
+        8,
+        193
+      ],
+      "end_point": [
+        8,
+        245
+      ],
+      "parent_id": "node_105",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "string_literal_content",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_108",
+      "node_type": "expression",
+      "name": "\"",
+      "text": "]",
+      "start_point": [
+        8,
+        245
+      ],
+      "end_point": [
+        8,
+        246
+      ],
+      "parent_id": "node_105",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "\"",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_109",
+      "node_type": "expression",
+      "name": ")",
+      "text": "",
+      "start_point": [
+        8,
+        246
+      ],
+      "end_point": [
+        8,
+        247
+      ],
+      "parent_id": "node_69",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": ")",
+        "has_children": false,
+        "child_count": 0
+      }
+    },
+    {
+      "id": "node_110",
+      "node_type": "expression",
+      "name": "]",
+      "text": "",
+      "start_point": [
+        8,
+        247
+      ],
+      "end_point": [
+        8,
+        248
+      ],
+      "parent_id": "node_63",
+      "children_ids": [],
+      "metadata": {
+        "tree_sitter_type": "]",
+        "has_children": false,
+        "child_count": 0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "node_0",
+      "target": "node_1",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_0",
+      "target": "node_2",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_0",
+      "target": "node_3",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_0",
+      "target": "node_4",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_0",
+      "target": "node_5",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_0",
+      "target": "node_15",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_0",
+      "target": "node_63",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_5",
+      "target": "node_6",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_5",
+      "target": "node_7",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_5",
+      "target": "node_14",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_7",
+      "target": "node_8",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_7",
+      "target": "node_12",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_7",
+      "target": "node_13",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_8",
+      "target": "node_9",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_8",
+      "target": "node_10",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_8",
+      "target": "node_11",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_15",
+      "target": "node_16",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_15",
+      "target": "node_17",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_15",
+      "target": "node_18",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_15",
+      "target": "node_19",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_15",
+      "target": "node_62",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_19",
+      "target": "node_20",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_19",
+      "target": "node_21",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_21",
+      "target": "node_22",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_21",
+      "target": "node_23",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_21",
+      "target": "node_28",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_21",
+      "target": "node_29",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_21",
+      "target": "node_34",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_21",
+      "target": "node_35",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_21",
+      "target": "node_43",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_21",
+      "target": "node_44",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_21",
+      "target": "node_52",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_21",
+      "target": "node_53",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_21",
+      "target": "node_61",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_23",
+      "target": "node_24",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_24",
+      "target": "node_25",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_24",
+      "target": "node_26",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_24",
+      "target": "node_27",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_29",
+      "target": "node_30",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_30",
+      "target": "node_31",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_30",
+      "target": "node_32",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_30",
+      "target": "node_33",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_35",
+      "target": "node_36",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_36",
+      "target": "node_37",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_36",
+      "target": "node_38",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_36",
+      "target": "node_39",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_39",
+      "target": "node_40",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_39",
+      "target": "node_41",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_39",
+      "target": "node_42",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_44",
+      "target": "node_45",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_45",
+      "target": "node_46",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_45",
+      "target": "node_47",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_45",
+      "target": "node_48",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_48",
+      "target": "node_49",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_48",
+      "target": "node_50",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_48",
+      "target": "node_51",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_53",
+      "target": "node_54",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_54",
+      "target": "node_55",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_54",
+      "target": "node_56",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_54",
+      "target": "node_57",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_57",
+      "target": "node_58",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_57",
+      "target": "node_59",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_57",
+      "target": "node_60",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_63",
+      "target": "node_64",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_63",
+      "target": "node_65",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_63",
+      "target": "node_66",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_63",
+      "target": "node_67",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_63",
+      "target": "node_110",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_67",
+      "target": "node_68",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_67",
+      "target": "node_69",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_69",
+      "target": "node_70",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_69",
+      "target": "node_71",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_69",
+      "target": "node_76",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_69",
+      "target": "node_77",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_69",
+      "target": "node_82",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_69",
+      "target": "node_83",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_69",
+      "target": "node_91",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_69",
+      "target": "node_92",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_69",
+      "target": "node_100",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_69",
+      "target": "node_101",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_69",
+      "target": "node_109",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_71",
+      "target": "node_72",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_72",
+      "target": "node_73",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_72",
+      "target": "node_74",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_72",
+      "target": "node_75",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_77",
+      "target": "node_78",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_78",
+      "target": "node_79",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_78",
+      "target": "node_80",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_78",
+      "target": "node_81",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_83",
+      "target": "node_84",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_84",
+      "target": "node_85",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_84",
+      "target": "node_86",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_84",
+      "target": "node_87",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_87",
+      "target": "node_88",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_87",
+      "target": "node_89",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_87",
+      "target": "node_90",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_92",
+      "target": "node_93",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_93",
+      "target": "node_94",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_93",
+      "target": "node_95",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_93",
+      "target": "node_96",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_96",
+      "target": "node_97",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_96",
+      "target": "node_98",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_96",
+      "target": "node_99",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_101",
+      "target": "node_102",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_102",
+      "target": "node_103",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_102",
+      "target": "node_104",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_102",
+      "target": "node_105",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_105",
+      "target": "node_106",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_105",
+      "target": "node_107",
+      "relationship": "parent_child"
+    },
+    {
+      "source": "node_105",
+      "target": "node_108",
+      "relationship": "parent_child"
+    }
+  ]
+}

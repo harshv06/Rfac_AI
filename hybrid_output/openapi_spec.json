@@ -1,0 +1,13 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Generated API from C# Repository",
+    "version": "1.0.0",
+    "description": "API specification generated from C# code analysis"
+  },
+  "paths": {},
+  "components": {
+    "schemas": {},
+    "securitySchemes": {}
+  }
+}
