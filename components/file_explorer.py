@@ -31,15 +31,15 @@ def show_file_explorer(results_data):
 
 def show_code_preview(file_content, language="csharp"):
     """Show syntax-highlighted code preview"""
-    
+    key=1
     try:
         from streamlit_ace import st_ace
-        
+        key=key+1
         st_ace(
             value=file_content,
             language=language,
             theme='github',
-            key="code_preview",
+            key='code_preview',
             height=400,
             auto_update=False,
             wrap=True,
