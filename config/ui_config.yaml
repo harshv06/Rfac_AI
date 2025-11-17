@@ -1,7 +1,7 @@
 app:
-  title: "Hybrid C# Code Analyzer"
-  description: "Professional Code Analysis & Conversion Tool"
-  version: "1.0.0"
+  title: "Hybrid C# Code Analyzer Pro"
+  description: "Professional Code Analysis & AI-Powered Conversion Tool"
+  version: "2.0.0"
 
 ui:
   theme:
@@ -9,25 +9,30 @@ ui:
     background_color: "#ffffff"
     secondary_background: "#f0f2f6"
     text_color: "#262730"
+    success_color: "#28a745"
+    warning_color: "#ffc107"
+    error_color: "#dc3545"
 
   layout:
-    sidebar_width: 300
-    main_width: 1200
-    chart_height: 400
+    sidebar_width: 350
+    main_width: 1400
+    chart_height: 450
+    code_editor_height: 600
 
   features:
     enable_file_upload: true
     enable_github_integration: true
     enable_analytics: true
     enable_code_preview: true
-    max_file_size_mb: 50
+    enable_ai_conversion: true
+    max_file_size_mb: 100
 
 analysis:
   default_target_language: "python"
   default_output_format: "json+text"
 
   parser:
-    max_nodes: 50000
+    max_nodes: 100000
     include_comments: false
     process_generated_files: false
     skip_directories:
@@ -38,6 +43,7 @@ analysis:
       - ".git"
       - "Debug"
       - "Release"
+      - "TestResults"
 
   webapi:
     extract_routes: true
@@ -50,3 +56,39 @@ analysis:
     include_timestamps: true
     json_indent: 2
     filename_template: "{filename}_{type}_{timestamp}"
+
+# Groq API Configuration
+groq:
+  api_url: "https://api.groq.com/openai/v1/chat/completions"
+  model: "mixtral-8x7b-32768" # or "llama2-70b-4096"
+  max_tokens: 32768
+  temperature: 0.1
+  timeout: 120
+
+  # Model options for different use cases
+  models:
+    fast: "llama2-70b-4096" # For quick conversions
+    balanced: "mixtral-8x7b-32768" # For balanced quality/speed
+    precise: "mixtral-8x7b-32768" # For complex conversions
+
+conversion:
+  frameworks:
+    python:
+      - "FastAPI"
+      - "Django REST"
+      - "Flask"
+    java:
+      - "Spring Boot"
+      - "Quarkus"
+      - "Micronaut"
+    node:
+      - "Express.js"
+      - "NestJS"
+      - "Fastify"
+    go:
+      - "Gin"
+      - "Fiber"
+      - "Echo"
+
+  chunk_size: 8000 # Characters per chunk for large files
+  parallel_conversion: true
